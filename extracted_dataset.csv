@@ -1,0 +1,2701 @@
+sheet_row,Age,Gender,BMI,Fitness_Score,Resting_Heart_Rate,Caloric_Expenditure,Weekly_PE_Time,Activity_Distribution,Activity_Intensity,Session_Frequency,Facility_Utilization_Rate
+2,12,Female,16.4,67,99,154.8,8.1,Team Sports,Low,5,0.64
+3,9,Male,22.4,101,70,236.4,7,Team Sports,Low,3,0.92
+4,16,Male,33.4,95,75,175.1,7,Strength,Low,4,0.56
+5,13,Male,26.7,93,92,428.5,7,Aerobic,Vigorous,2,0.52
+6,10,Female,25.8,71,97,465.9,5.6,Mixed,Vigorous,5,0.8
+7,12,Female,20.4,102,93,314.8,4.3,Aerobic,Moderate,2,0.67
+8,15,Male,22.4,108,94,391.1,7.6,Team Sports,Moderate,2,0.66
+9,8,Male,32.9,79,76,148.6,3.7,Strength,Vigorous,1,0.84
+10,12,Male,28.3,57,65,343.4,5.9,Aerobic,Low,3,0.93
+11,16,Female,30.7,106,75,381.1,4.9,Mixed,Moderate,2,0.66
+12,16,Male,24.1,69,82,281.1,3.5,Mixed,Moderate,2,0.66
+13,13,Female,27.6,74,80,197.3,9.8,Mixed,Low,4,0.77
+14,10,Male,20,68,97,450.9,3.3,Mixed,Low,4,0.83
+15,9,Male,29.1,54,96,397.2,3.8,Aerobic,Low,4,0.6
+16,13,Male,23.6,76,55,459.9,2.5,Mixed,Low,2,0.96
+17,13,Male,23.9,89,93,427.4,8.4,Team Sports,Low,5,0.83
+18,8,Male,28,75,57,496.1,6.3,Mixed,Vigorous,3,0.81
+19,11,Male,33.7,76,56,176.9,6.5,Team Sports,Low,2,0.95
+20,10,Female,16.3,111,83,134.7,8.4,Aerobic,Moderate,1,0.95
+21,7,Male,31.5,99,93,234.8,4.1,Team Sports,Vigorous,5,0.57
+22,13,Female,20.8,91,63,151.6,2.7,Aerobic,Moderate,5,0.57
+23,17,Male,23.9,78,65,309.3,2.8,Mixed,Low,3,0.88
+24,11,Male,15.4,88,92,353.2,7.6,Strength,Moderate,5,0.98
+25,7,Female,21,109,58,331.3,6.5,Team Sports,Low,3,0.83
+26,17,Male,25.1,90,59,203.7,2.9,Team Sports,Moderate,5,0.71
+27,10,Female,16.1,82,66,463.5,2.3,Strength,Moderate,3,0.84
+28,6,Female,24.8,65,61,108.5,2.1,Aerobic,Low,4,0.61
+29,17,Male,33.5,72,55,239.2,6.7,Aerobic,Moderate,4,1
+30,15,Female,17.1,56,68,387.6,1,Mixed,Vigorous,5,0.72
+31,11,Female,30.3,75,92,406.8,1.2,Team Sports,Moderate,5,0.97
+32,17,Male,23.2,61,90,266.4,4.5,Aerobic,Vigorous,3,0.72
+33,14,Female,28.1,54,78,106.8,7.2,Mixed,Vigorous,3,0.96
+34,6,Male,20.2,118,55,347.2,7.3,Aerobic,Moderate,2,0.67
+35,16,Male,18.2,98,74,125.2,4.9,Strength,Vigorous,4,0.88
+36,16,Male,18.2,75,73,143.1,7.2,Strength,Vigorous,2,0.98
+37,15,Male,16.4,54,74,360.1,5.7,Strength,Moderate,2,0.82
+38,17,Female,18.7,71,65,225,9.8,Mixed,Low,1,0.84
+39,17,Male,28.3,62,65,239.2,2.5,Team Sports,Low,3,0.55
+40,8,Male,32.6,77,55,294.7,6.4,Strength,Vigorous,1,0.74
+41,17,Female,31.3,82,86,491.4,5.4,Strength,Vigorous,1,0.94
+42,12,Male,28.7,72,70,486.2,2.8,Aerobic,Low,2,0.62
+43,9,Male,17.2,67,53,266.5,7.7,Strength,Vigorous,1,0.89
+44,14,Female,20.8,79,83,206.2,3.5,Team Sports,Low,3,0.84
+45,8,Female,21.2,75,77,221,4.4,Mixed,Moderate,2,0.61
+46,10,Female,20,65,87,207.5,4.4,Strength,Vigorous,3,0.64
+47,8,Female,25.3,88,90,312.9,3.2,Mixed,Moderate,5,0.71
+48,12,Female,25.7,82,77,342.7,4.9,Mixed,Low,1,0.56
+49,10,Female,22.1,75,66,295.5,5.3,Team Sports,Low,2,0.96
+50,14,Female,22.1,97,63,263.2,7.7,Aerobic,Moderate,4,0.87
+51,12,Male,31.6,114,56,184.5,7.9,Aerobic,Vigorous,3,0.68
+52,7,Female,30.8,87,71,293,2.4,Mixed,Moderate,1,0.65
+53,9,Female,21.2,51,50,236.4,6.3,Strength,Moderate,3,0.84
+54,14,Female,33.3,55,78,316.6,9.1,Mixed,Vigorous,3,0.71
+55,17,Male,34.1,95,80,370.1,2,Aerobic,Low,5,0.61
+56,7,Male,21.5,99,79,353.3,5.3,Strength,Moderate,3,0.72
+57,15,Female,22.1,87,64,285,7.8,Aerobic,Moderate,5,0.94
+58,14,Female,25.1,67,67,322.4,6.5,Team Sports,Low,5,0.53
+59,15,Female,33.8,76,84,213.9,1.9,Aerobic,Moderate,5,0.68
+60,10,Male,32.5,90,99,109.7,4.6,Strength,Low,1,0.98
+61,7,Male,17.1,66,79,350,5.6,Strength,Vigorous,3,0.51
+62,9,Female,22.9,111,83,201,10,Mixed,Low,3,0.95
+63,17,Male,26.1,78,91,367.6,2.6,Strength,Low,5,0.69
+64,17,Female,25.1,107,60,398.8,9.8,Team Sports,Moderate,3,0.59
+65,12,Male,18.9,119,76,466.4,4.4,Aerobic,Low,3,0.51
+66,17,Male,32.2,71,73,483.2,2.8,Mixed,Low,5,0.54
+67,13,Female,28.5,55,84,104.2,4.7,Mixed,Moderate,4,0.59
+68,8,Female,31.8,75,88,496.1,6.5,Strength,Low,4,0.51
+69,6,Female,32.2,88,57,373.2,2.9,Team Sports,Moderate,5,0.67
+70,9,Female,30,61,67,357.4,3.6,Mixed,Vigorous,1,0.52
+71,7,Male,23.8,63,62,106.1,8.7,Team Sports,Low,3,0.85
+72,13,Male,27.2,71,94,444.5,10,Team Sports,Vigorous,3,0.91
+73,9,Male,18.2,100,73,158.2,3.9,Aerobic,Low,4,0.94
+74,7,Female,28.5,72,72,434.9,2.3,Aerobic,Low,5,0.77
+75,11,Male,18.6,97,61,106.2,8.1,Aerobic,Vigorous,1,0.97
+76,11,Female,28.9,99,98,358.4,6.4,Team Sports,Vigorous,5,0.5
+77,15,Male,19.6,62,79,273.9,1.9,Aerobic,Moderate,4,0.57
+78,9,Female,17.4,59,80,180.3,9.5,Mixed,Moderate,4,0.65
+79,11,Female,18.3,104,77,143,1.7,Mixed,Vigorous,3,0.89
+80,7,Male,15,58,71,276.1,6.6,Strength,Low,2,0.94
+81,15,Female,29.4,101,93,149.3,4.8,Team Sports,Moderate,1,0.81
+82,17,Female,29.6,51,77,294.6,6,Aerobic,Low,1,0.69
+83,7,Male,25.3,74,62,350.1,2.9,Mixed,Moderate,2,0.83
+84,15,Female,18.2,62,74,431,7.2,Team Sports,Moderate,4,0.59
+85,9,Female,16.7,100,93,371.5,9.6,Team Sports,Moderate,5,0.73
+86,13,Female,15.4,107,95,126.1,5.1,Aerobic,Vigorous,1,0.75
+87,12,Male,18.3,83,56,223,5.7,Team Sports,Low,2,0.55
+88,17,Male,32.8,84,94,215.2,3.2,Aerobic,Vigorous,3,0.52
+89,14,Female,19.8,52,55,466,9,Aerobic,Moderate,3,0.88
+90,13,Male,22.1,108,73,447.1,9.7,Aerobic,Vigorous,4,0.77
+91,10,Female,17.1,119,68,248.1,8.1,Team Sports,Vigorous,1,0.67
+92,7,Female,19.4,97,68,128.5,5.9,Team Sports,Vigorous,5,0.72
+93,10,Female,25.4,113,85,457.6,9.6,Aerobic,Low,1,0.98
+94,13,Female,27.2,68,58,455.3,2.4,Team Sports,Vigorous,3,0.69
+95,15,Female,19.9,116,97,441.9,5.3,Aerobic,Vigorous,1,0.55
+96,14,Male,16.2,54,85,438,5.8,Strength,Vigorous,3,0.73
+97,17,Female,22.8,116,87,292.1,5.4,Team Sports,Vigorous,2,0.82
+98,17,Male,19.7,60,89,171,8.2,Team Sports,Vigorous,2,0.51
+99,17,Male,19.4,117,78,291,7,Strength,Vigorous,3,0.67
+100,14,Female,34.2,118,73,297.8,2.1,Strength,Vigorous,5,0.7
+101,6,Female,27.3,50,97,296,4.1,Strength,Moderate,5,0.73
+102,14,Male,26.1,112,54,315.5,4.1,Aerobic,Vigorous,1,0.65
+103,12,Male,23.3,78,91,203.1,6.1,Aerobic,Vigorous,3,0.83
+104,14,Male,23.6,61,94,246.5,3.6,Mixed,Low,4,0.97
+105,13,Female,25.8,90,75,273.7,2.1,Strength,Moderate,5,0.96
+106,6,Male,28.9,51,63,152.4,6.9,Mixed,Vigorous,5,0.83
+107,17,Female,29,86,88,282.1,8.7,Aerobic,Low,2,0.75
+108,13,Female,18.4,94,78,424.2,9.4,Team Sports,Vigorous,5,0.91
+109,13,Female,25,97,55,431.2,9.8,Strength,Vigorous,5,0.92
+110,16,Male,23.2,73,56,264.6,8,Team Sports,Vigorous,5,0.91
+111,8,Female,32.4,71,86,307.5,2.3,Aerobic,Vigorous,3,0.58
+112,6,Female,27.6,60,67,113.5,8.7,Strength,Vigorous,3,0.51
+113,13,Female,25.7,107,72,369.8,4.6,Mixed,Low,2,0.99
+114,8,Female,17.3,95,93,261.8,7.6,Mixed,Vigorous,1,0.98
+115,8,Female,27.1,78,87,278.2,5.8,Aerobic,Low,5,0.78
+116,6,Male,17.3,84,50,449.5,8.5,Team Sports,Vigorous,1,1
+117,16,Female,21.7,64,53,284.7,4.8,Aerobic,Low,3,0.89
+118,10,Female,17.9,109,93,108.5,1.6,Team Sports,Moderate,5,0.76
+119,15,Male,28.8,91,96,191,6,Aerobic,Vigorous,1,0.69
+120,12,Female,19.1,92,84,290.2,2.5,Mixed,Moderate,1,0.8
+121,15,Male,22.8,98,72,269.8,9.7,Team Sports,Moderate,4,0.76
+122,14,Female,32.9,113,76,444.1,5.7,Aerobic,Moderate,3,1
+123,17,Male,19.1,81,75,316.9,6,Strength,Vigorous,2,0.75
+124,12,Male,25.2,113,57,375.9,9.2,Mixed,Moderate,2,0.92
+125,14,Female,23.4,51,92,287.7,6.6,Mixed,Low,4,0.91
+126,13,Female,15.4,73,65,275.9,3.7,Strength,Vigorous,1,0.54
+127,17,Female,30.9,115,90,278.5,3.7,Aerobic,Moderate,4,0.54
+128,7,Male,16.4,87,52,264.4,5.5,Team Sports,Vigorous,4,0.83
+129,6,Male,24.5,80,81,315.4,8.8,Mixed,Moderate,3,0.63
+130,12,Male,26.2,75,54,200.2,8.2,Aerobic,Low,5,0.83
+131,12,Female,27.6,78,69,456.4,9.7,Strength,Vigorous,1,0.57
+132,13,Male,28.8,116,63,233.2,1.6,Team Sports,Vigorous,2,0.7
+133,10,Male,20.1,74,81,159,3.4,Aerobic,Moderate,2,0.55
+134,8,Female,15.2,97,75,138.6,1.7,Aerobic,Low,4,0.64
+135,17,Male,29.5,114,96,105.4,7.8,Mixed,Vigorous,4,0.54
+136,13,Male,25.7,102,55,269.1,2.3,Mixed,Moderate,4,0.99
+137,11,Female,31.7,116,85,175,1.9,Team Sports,Low,1,0.7
+138,16,Male,31.4,67,89,108.7,6.1,Aerobic,Low,4,0.95
+139,8,Female,31.9,58,54,308,4.7,Strength,Low,4,0.99
+140,6,Female,24.7,87,62,372,7.4,Strength,Low,5,0.95
+141,8,Female,21.7,70,81,134.3,5.4,Team Sports,Vigorous,1,0.73
+142,10,Female,30.8,114,65,284.4,4.8,Aerobic,Vigorous,3,0.89
+143,8,Female,24,70,50,397.5,4.8,Mixed,Low,3,0.58
+144,6,Male,18.7,76,62,494.3,8.8,Aerobic,Moderate,5,0.55
+145,10,Male,32.1,119,60,366.9,4.6,Mixed,Moderate,2,0.94
+146,15,Female,32.7,93,57,197.9,4,Strength,Low,3,0.52
+147,12,Female,24.3,77,74,386.6,4,Team Sports,Low,1,0.99
+148,12,Male,16.5,94,89,339.2,2.8,Team Sports,Moderate,2,0.84
+149,16,Female,22.8,66,81,184.7,8.7,Team Sports,Low,4,0.71
+150,14,Female,31.1,89,73,440.4,2.3,Mixed,Low,1,0.57
+151,15,Female,33,52,77,271,9.2,Strength,Vigorous,2,0.86
+152,15,Male,19.1,115,63,484.8,3.6,Strength,Vigorous,3,0.78
+153,17,Male,16.3,95,94,389.2,9.1,Team Sports,Low,4,0.86
+154,8,Female,32.5,79,52,357.8,8.1,Team Sports,Low,4,0.71
+155,12,Female,22.8,118,85,391.3,6.2,Mixed,Vigorous,1,0.53
+156,6,Male,25.8,58,76,291.2,7,Mixed,Low,4,0.66
+157,9,Male,34.4,60,69,302.1,3.9,Aerobic,Vigorous,2,0.66
+158,9,Female,16.3,118,96,440.5,6.2,Mixed,Vigorous,5,0.5
+159,10,Female,28,115,64,372.4,3.6,Aerobic,Moderate,3,0.5
+160,12,Male,16.5,80,76,458.9,4.6,Team Sports,Vigorous,1,0.67
+161,12,Male,22.5,82,94,456.3,7.9,Strength,Moderate,5,0.86
+162,16,Male,31.1,88,90,490.6,3.2,Mixed,Moderate,5,0.81
+163,9,Female,23.7,95,77,380.1,8.5,Strength,Vigorous,1,0.62
+164,12,Male,34.9,86,74,300.9,4.4,Mixed,Low,2,0.8
+165,16,Female,26.2,109,91,166.5,5.8,Mixed,Vigorous,3,0.82
+166,8,Male,21.4,80,93,382.2,9.5,Aerobic,Moderate,1,0.76
+167,11,Male,19.4,60,95,216.6,7.1,Mixed,Vigorous,5,0.76
+168,17,Male,22,51,82,213.2,6.8,Team Sports,Vigorous,5,0.68
+169,7,Male,22.5,76,95,195.3,7.4,Strength,Moderate,1,0.56
+170,15,Female,16.4,51,63,450,9.3,Mixed,Vigorous,5,0.69
+171,14,Female,22.4,70,57,447.2,3.2,Strength,Vigorous,1,0.67
+172,10,Male,24.3,107,97,352.4,6.5,Strength,Moderate,1,0.8
+173,11,Female,29.5,54,63,289.2,4.6,Strength,Low,3,0.93
+174,17,Male,28.1,101,50,368.8,1.1,Mixed,Moderate,1,0.69
+175,17,Male,29.2,94,65,342.9,2.1,Aerobic,Moderate,5,0.85
+176,17,Male,15.2,69,67,266.3,3.9,Strength,Vigorous,4,0.91
+177,17,Male,19.4,110,56,251.9,6.1,Strength,Moderate,3,0.61
+178,9,Female,28.2,87,64,253.1,8.9,Mixed,Vigorous,5,0.95
+179,16,Male,24.7,69,73,335.7,8.1,Mixed,Vigorous,5,0.54
+180,15,Male,15.1,74,98,359.1,6,Team Sports,Vigorous,3,0.95
+181,12,Female,31.1,51,62,280.7,1.7,Team Sports,Moderate,3,0.58
+182,17,Male,30.5,81,58,487.5,3.6,Aerobic,Moderate,5,0.67
+183,14,Male,26,75,64,133.5,4.3,Aerobic,Vigorous,4,0.8
+184,12,Male,16.3,119,84,238.8,6.6,Aerobic,Low,2,0.95
+185,6,Female,30.3,90,73,267.6,1.6,Aerobic,Low,5,0.63
+186,6,Male,26.7,116,82,106.8,5.8,Strength,Moderate,3,0.88
+187,14,Female,30.6,50,65,246,9.1,Mixed,Vigorous,1,0.86
+188,16,Male,30,100,57,209.5,7.3,Team Sports,Vigorous,1,0.58
+189,14,Male,31.1,54,78,302.4,8.2,Strength,Moderate,3,0.74
+190,9,Female,25.4,62,72,234.6,7.1,Mixed,Low,3,0.74
+191,14,Male,17.8,68,94,390.5,2.9,Mixed,Moderate,2,0.65
+192,8,Male,28.4,61,80,304,2,Strength,Moderate,3,0.89
+193,12,Female,27.4,97,89,151.9,8.5,Strength,Vigorous,1,0.96
+194,11,Female,29.8,74,98,400,7.3,Team Sports,Moderate,4,0.86
+195,13,Female,18.4,106,63,139.7,6.2,Aerobic,Low,3,0.99
+196,16,Female,18.9,84,79,435.6,2.7,Aerobic,Moderate,2,0.53
+197,14,Female,32.8,54,88,472.6,6.4,Team Sports,Vigorous,4,0.52
+198,10,Male,30,71,76,229,1.3,Team Sports,Low,2,0.95
+199,6,Female,33.2,106,96,470.5,2.1,Aerobic,Vigorous,4,0.95
+200,8,Male,30.2,96,65,417.2,3.8,Strength,Moderate,3,0.55
+201,15,Male,26.9,103,55,469,5,Aerobic,Moderate,1,0.68
+202,17,Male,28.1,52,82,366.5,2.1,Mixed,Moderate,4,0.92
+203,13,Female,32.8,102,93,194.3,2.1,Mixed,Vigorous,5,0.56
+204,16,Female,26.6,80,67,457.8,7.5,Team Sports,Moderate,2,0.63
+205,11,Male,27.6,118,65,173.7,6.1,Aerobic,Low,4,0.84
+206,13,Female,18.1,82,61,185.2,5.8,Aerobic,Low,2,0.99
+207,14,Female,24.5,99,69,208.4,5.1,Mixed,Vigorous,1,0.9
+208,9,Female,29.3,65,94,221.7,9.8,Aerobic,Vigorous,2,0.89
+209,6,Female,20.4,88,89,305.8,1.4,Team Sports,Vigorous,2,0.67
+210,6,Male,19,95,78,385.4,2.6,Team Sports,Moderate,5,0.83
+211,15,Male,21.3,96,79,470.5,6.8,Mixed,Low,2,0.56
+212,9,Female,19.8,93,75,135.4,2.2,Aerobic,Low,4,1
+213,17,Male,19.3,58,71,481.7,6.3,Aerobic,Low,2,0.74
+214,12,Female,23.5,99,82,468.5,6.1,Mixed,Vigorous,3,0.82
+215,7,Female,33.2,109,88,121.6,9.7,Strength,Vigorous,2,0.94
+216,8,Male,25.1,64,96,244.1,9,Strength,Moderate,3,0.5
+217,6,Male,18.8,85,78,425.3,9.5,Aerobic,Vigorous,2,0.99
+218,10,Male,16.5,112,71,344.6,2,Team Sports,Low,2,0.68
+219,6,Female,28.9,118,94,411.6,8.8,Strength,Moderate,4,0.67
+220,13,Male,22.7,90,62,387.6,2.2,Aerobic,Vigorous,3,0.57
+221,6,Female,31.4,73,58,298.7,6.7,Strength,Vigorous,3,0.93
+222,16,Male,28.2,98,73,116.5,7.5,Mixed,Low,5,0.94
+223,6,Male,30.9,67,64,333.7,2.4,Strength,Moderate,2,0.51
+224,7,Female,20.4,56,85,119.4,6.7,Strength,Vigorous,2,0.53
+225,7,Female,28.8,53,62,341.5,1.5,Mixed,Vigorous,4,0.96
+226,17,Female,20.3,118,76,420.2,3.6,Team Sports,Moderate,5,0.56
+227,11,Female,33.8,109,93,334,9.3,Aerobic,Moderate,5,0.81
+228,12,Female,27.7,104,86,498.8,2.5,Team Sports,Vigorous,4,0.81
+229,10,Female,21.5,65,56,282.3,1.6,Team Sports,Vigorous,3,0.93
+230,6,Female,20.4,78,57,399.5,5,Strength,Low,1,0.79
+231,6,Female,18.8,72,86,366.9,8.7,Aerobic,Moderate,4,0.72
+232,8,Male,28.9,63,90,496.6,1.7,Strength,Vigorous,3,0.99
+233,7,Female,19.4,98,63,385.3,4.2,Mixed,Vigorous,5,0.61
+234,10,Female,26.9,82,61,165.6,9.1,Team Sports,Vigorous,4,0.63
+235,17,Male,20.3,74,85,482.2,2.1,Team Sports,Vigorous,1,0.54
+236,15,Female,28.2,70,89,367.1,3.8,Mixed,Low,2,0.99
+237,11,Male,31.3,66,66,123.7,8,Aerobic,Moderate,4,0.85
+238,12,Male,30.6,72,89,363,5.9,Team Sports,Vigorous,1,0.51
+239,9,Female,30.2,106,78,453.2,8.5,Team Sports,Moderate,1,0.85
+240,12,Male,18.8,107,76,330.8,2,Aerobic,Moderate,4,0.7
+241,16,Female,16.8,63,50,241.6,9.3,Strength,Vigorous,3,0.98
+242,13,Male,29,69,83,428.4,9.4,Mixed,Vigorous,4,0.64
+243,16,Male,22.4,79,53,413,2.4,Aerobic,Vigorous,5,0.86
+244,6,Male,23.6,68,73,317.7,1.3,Mixed,Low,1,0.81
+245,11,Female,15.6,102,70,161.7,9.9,Mixed,Vigorous,1,0.51
+246,13,Female,20.2,105,82,200.4,5.3,Team Sports,Moderate,2,0.94
+247,10,Male,15.7,72,56,395.4,6.1,Aerobic,Moderate,1,0.57
+248,9,Male,32.6,111,50,422.4,6.5,Mixed,Low,2,0.83
+249,7,Female,19.9,82,90,211.7,8.1,Strength,Vigorous,1,0.89
+250,11,Female,26.1,67,52,247.2,8.3,Mixed,Vigorous,1,0.82
+251,11,Male,15.8,82,93,131.1,2.7,Team Sports,Low,4,0.55
+252,16,Male,28.3,81,64,385.4,3.1,Strength,Low,4,0.99
+253,6,Female,21.5,110,80,101.4,8.9,Strength,Vigorous,5,0.62
+254,14,Female,33,103,65,118.6,8.4,Aerobic,Vigorous,3,0.81
+255,17,Female,32.8,66,59,101.7,6.6,Strength,Moderate,5,0.9
+256,16,Female,21.5,68,78,358.1,10,Aerobic,Vigorous,1,0.97
+257,11,Female,33,119,55,267,7.6,Aerobic,Vigorous,5,0.8
+258,8,Male,34.9,83,78,219,2.9,Strength,Moderate,4,0.63
+259,9,Female,31.5,74,66,465.1,8.6,Aerobic,Moderate,1,0.92
+260,17,Male,31.9,117,71,177.1,4.7,Aerobic,Moderate,1,0.58
+261,16,Female,20,60,73,255.7,1.3,Strength,Moderate,5,0.51
+262,9,Male,26.5,65,66,476.1,3.9,Team Sports,Low,2,0.95
+263,8,Female,16.3,110,70,270.8,7.9,Mixed,Moderate,3,0.79
+264,15,Female,16.9,56,99,321.9,9.6,Aerobic,Low,5,0.53
+265,8,Male,35,65,60,132.1,3.5,Aerobic,Moderate,5,0.79
+266,8,Male,21.5,65,56,416.1,3.2,Strength,Moderate,3,0.57
+267,9,Female,30,89,91,269.1,6.1,Mixed,Moderate,1,0.52
+268,12,Female,31.1,61,88,420.2,8.3,Mixed,Vigorous,1,0.56
+269,9,Female,32.2,84,54,201.5,7.7,Aerobic,Low,2,0.89
+270,14,Female,35,70,93,269,6,Strength,Moderate,5,0.88
+271,6,Female,19.8,99,97,414.6,6.7,Team Sports,Vigorous,3,0.8
+272,13,Male,15.8,92,70,489.6,3.2,Mixed,Low,5,0.6
+273,12,Male,23.2,66,67,123.9,4.9,Team Sports,Low,4,0.87
+274,7,Female,17.6,81,84,425,3.3,Strength,Vigorous,5,0.7
+275,13,Male,15.4,90,69,220.3,9,Team Sports,Low,5,0.76
+276,6,Male,22.2,55,64,320.3,2,Strength,Vigorous,4,0.95
+277,16,Male,30.7,76,54,216,7.1,Aerobic,Moderate,4,0.73
+278,17,Female,26.3,69,62,345.4,3.3,Team Sports,Vigorous,3,0.81
+279,14,Male,21.3,74,61,241.5,5.3,Aerobic,Low,1,0.98
+280,14,Female,28.1,115,70,233.4,3.7,Aerobic,Low,2,0.73
+281,7,Male,19.6,58,86,115.2,3.9,Strength,Moderate,4,0.78
+282,12,Female,15.3,102,55,158.8,3.3,Team Sports,Vigorous,1,0.79
+283,15,Male,30.3,110,56,466.8,7.8,Mixed,Moderate,3,0.62
+284,8,Female,27.5,87,75,499.3,4.3,Team Sports,Vigorous,5,0.87
+285,12,Female,30.2,52,91,412.2,7.5,Mixed,Vigorous,3,0.86
+286,17,Male,15.8,119,97,214.7,5.1,Aerobic,Vigorous,3,0.61
+287,15,Female,31.7,104,57,261,5.9,Aerobic,Moderate,4,0.51
+288,14,Female,27.4,50,58,395.8,5.9,Strength,Moderate,2,1
+289,9,Female,26.3,119,76,487.4,9.8,Mixed,Low,4,0.79
+290,17,Female,27.5,94,53,282.2,4.3,Team Sports,Moderate,5,0.59
+291,6,Female,32.3,96,70,431.8,2.9,Strength,Vigorous,4,0.64
+292,7,Female,26.7,75,80,490,9.2,Strength,Vigorous,5,0.81
+293,6,Female,26.6,63,70,449.4,2.6,Strength,Vigorous,4,0.57
+294,17,Female,34.8,103,89,190.9,8.5,Team Sports,Moderate,2,0.52
+295,10,Male,30.1,95,74,103.2,2.4,Strength,Low,1,0.9
+296,10,Male,23.8,80,88,296.8,6.9,Team Sports,Moderate,2,0.86
+297,16,Female,29.1,108,64,312.5,2.4,Strength,Low,4,0.65
+298,12,Female,22.8,78,84,180.5,9.3,Mixed,Moderate,3,0.53
+299,14,Male,19.6,66,98,213.9,6.1,Aerobic,Vigorous,1,0.74
+300,14,Male,26.9,63,92,406.1,4,Mixed,Low,3,0.64
+301,8,Male,33.6,85,90,288.1,2.3,Mixed,Moderate,2,0.7
+302,8,Female,33.6,107,86,226.9,4.3,Strength,Vigorous,1,0.64
+303,8,Male,21.8,73,91,349.1,7.3,Mixed,Low,4,0.59
+304,9,Female,25.6,112,96,361.1,4.5,Mixed,Low,3,0.69
+305,13,Female,19.2,74,77,407.8,3.2,Mixed,Vigorous,4,0.98
+306,11,Male,34.9,108,63,162.7,6.2,Strength,Vigorous,5,0.63
+307,13,Female,34.6,81,53,396.6,4.8,Team Sports,Moderate,1,0.67
+308,6,Female,28,67,69,339.8,2.5,Aerobic,Moderate,3,0.66
+309,13,Female,31.1,86,83,123,2.4,Aerobic,Vigorous,2,0.74
+310,9,Female,29.3,75,61,411,7.4,Team Sports,Moderate,2,0.92
+311,16,Male,26.9,58,82,253.2,9.8,Team Sports,Vigorous,2,0.7
+312,6,Male,16.1,113,73,232.2,3.1,Mixed,Vigorous,2,0.9
+313,13,Female,24.1,69,69,279.2,8,Aerobic,Moderate,3,0.56
+314,9,Female,28.5,103,54,238.5,1.8,Team Sports,Moderate,5,0.95
+315,11,Male,28.6,79,87,235.3,4.4,Mixed,Low,2,0.59
+316,13,Female,22.5,102,79,423.2,5.6,Aerobic,Low,2,0.52
+317,9,Male,33.8,112,73,149.8,3.4,Strength,Moderate,2,0.58
+318,8,Female,18.3,60,92,488.2,5.8,Strength,Moderate,5,0.6
+319,14,Female,25,80,89,322,8.9,Aerobic,Moderate,1,0.75
+320,8,Male,28.8,98,56,173.2,9.5,Aerobic,Low,2,0.72
+321,14,Male,28.9,68,85,152.5,1.9,Strength,Moderate,2,0.86
+322,7,Male,28,61,87,336.6,3.4,Strength,Low,2,0.53
+323,7,Male,20.5,64,65,353.2,9.8,Aerobic,Low,1,0.75
+324,7,Female,18.1,80,64,121.2,3.4,Mixed,Low,2,0.67
+325,11,Male,27.7,92,95,197.2,7.2,Team Sports,Low,1,0.82
+326,8,Female,27,86,72,418.2,3.3,Team Sports,Vigorous,1,0.52
+327,14,Male,18.6,78,61,119.8,4.2,Aerobic,Moderate,4,0.52
+328,9,Male,29.1,75,78,442,2.7,Team Sports,Moderate,4,0.71
+329,6,Female,24.1,51,93,363.3,8.7,Strength,Vigorous,2,0.91
+330,9,Male,28.4,64,97,273.8,8.9,Strength,Moderate,3,0.84
+331,6,Male,31.7,53,64,238.6,3.7,Team Sports,Low,4,0.51
+332,10,Male,18.4,99,78,107.7,8.4,Aerobic,Vigorous,4,0.59
+333,9,Male,15.4,87,94,430.1,4.2,Strength,Low,3,0.61
+334,13,Female,30.6,72,92,157.1,1.9,Mixed,Vigorous,5,0.71
+335,13,Female,27.2,108,98,223.8,7.8,Mixed,Low,2,0.79
+336,12,Male,29,77,70,327.6,6.4,Strength,Moderate,5,0.61
+337,8,Male,31.8,115,64,198.4,3.5,Strength,Moderate,5,0.69
+338,6,Male,31.1,57,63,298.9,3.3,Team Sports,Moderate,1,0.79
+339,6,Female,34.2,78,91,423.7,9.8,Aerobic,Vigorous,1,0.69
+340,17,Female,25.7,60,93,288.2,8.8,Team Sports,Moderate,2,0.57
+341,16,Female,24.8,67,65,479.6,8.3,Aerobic,Vigorous,3,0.75
+342,8,Female,23,104,64,439,2.2,Mixed,Low,1,0.66
+343,11,Male,18.1,99,91,233.2,7.8,Mixed,Moderate,4,0.93
+344,12,Male,26.5,63,53,260,2.9,Aerobic,Low,2,0.89
+345,11,Male,20.5,58,76,269.3,9.8,Team Sports,Moderate,5,0.6
+346,11,Female,33.4,60,72,350.5,1.5,Strength,Low,2,0.58
+347,11,Male,26.7,112,78,214.7,4.2,Aerobic,Vigorous,1,0.67
+348,8,Female,26.9,116,90,487.7,4.9,Team Sports,Moderate,3,0.71
+349,11,Female,22.1,102,58,343.5,8.4,Mixed,Vigorous,5,0.97
+350,13,Male,16,88,92,259.8,7.9,Strength,Vigorous,3,0.65
+351,16,Male,15.6,105,92,358,4.4,Mixed,Low,2,0.93
+352,16,Male,23.5,77,56,258.2,6.1,Aerobic,Moderate,3,0.75
+353,7,Female,16.7,88,91,427.1,8.5,Mixed,Vigorous,3,0.94
+354,10,Female,27.1,74,53,327.1,1.2,Mixed,Low,2,0.85
+355,6,Male,32.6,70,54,116.8,8.2,Aerobic,Low,5,0.85
+356,17,Male,32.7,59,54,170.7,9.5,Strength,Low,3,0.76
+357,6,Female,28.2,92,60,446,1.3,Aerobic,Moderate,3,0.92
+358,10,Male,19.2,64,90,325.2,1.4,Team Sports,Moderate,2,0.63
+359,17,Female,32.3,97,77,480.1,4.1,Aerobic,Low,4,0.95
+360,8,Female,32.7,70,65,129,1.8,Aerobic,Moderate,3,0.82
+361,9,Male,18.9,109,90,218.1,5.3,Strength,Low,1,0.72
+362,8,Male,29.7,99,79,177.4,7.6,Team Sports,Moderate,5,0.99
+363,6,Male,20.7,72,53,321.5,6.1,Mixed,Moderate,3,0.93
+364,6,Male,31.1,62,51,253.1,2.8,Mixed,Low,2,0.89
+365,17,Female,34.9,118,95,162.9,6.9,Mixed,Low,1,0.64
+366,17,Female,15.6,53,52,357.1,7.2,Mixed,Moderate,2,0.99
+367,10,Female,32.9,58,99,314.5,9.4,Strength,Low,3,0.87
+368,11,Male,27.5,84,70,209.9,2.3,Team Sports,Low,1,0.8
+369,8,Female,34.5,70,55,291.9,7.2,Strength,Low,5,0.96
+370,17,Male,24.3,107,92,398.3,9.2,Aerobic,Low,5,0.58
+371,14,Male,31.9,67,67,182.1,5.5,Team Sports,Moderate,5,0.57
+372,10,Male,16.2,92,93,217.2,4.3,Team Sports,Vigorous,4,0.78
+373,13,Male,21.7,55,54,238.4,2.5,Mixed,Moderate,2,0.53
+374,6,Male,16.3,116,58,398.7,8.8,Mixed,Low,3,0.83
+375,10,Male,34.5,61,69,438.8,4.5,Mixed,Low,1,0.62
+376,8,Female,31.3,61,77,250.6,9.3,Mixed,Moderate,2,0.56
+377,17,Male,32.1,115,75,218.6,8.6,Aerobic,Low,3,0.7
+378,6,Female,33.8,51,67,455.8,4.4,Mixed,Moderate,4,0.73
+379,9,Female,16.7,64,68,499.7,6.2,Strength,Vigorous,3,0.59
+380,10,Male,22.7,72,52,368.1,1.2,Team Sports,Low,2,0.52
+381,12,Male,16.4,78,58,496,3.4,Aerobic,Vigorous,3,0.71
+382,6,Male,19.2,56,85,364,7.4,Aerobic,Vigorous,1,0.88
+383,8,Female,19.6,77,80,393.4,7.1,Team Sports,Low,4,0.94
+384,7,Male,24.4,63,98,255.5,4.2,Team Sports,Low,1,0.55
+385,14,Female,20.4,93,66,273.2,8.3,Team Sports,Moderate,4,0.76
+386,15,Male,17,79,72,157.7,3.1,Aerobic,Moderate,4,0.63
+387,11,Male,18.3,81,83,429.1,5.2,Strength,Low,3,0.69
+388,15,Female,17.9,119,90,472.4,5.3,Strength,Moderate,1,0.97
+389,8,Female,34.5,55,90,349.4,4.1,Team Sports,Vigorous,4,0.68
+390,13,Male,30.2,76,54,237.5,9.6,Aerobic,Vigorous,4,0.68
+391,13,Female,34.4,73,64,161.6,7.3,Mixed,Low,3,0.6
+392,7,Female,23.8,83,96,206.1,5.9,Aerobic,Moderate,2,0.98
+393,11,Female,20.6,89,52,202.2,5.6,Team Sports,Low,2,0.73
+394,12,Female,31,96,68,345.4,2.4,Aerobic,Vigorous,5,0.79
+395,7,Female,21.5,73,77,478,4.3,Aerobic,Low,5,0.73
+396,16,Male,21,114,52,119.3,7.1,Aerobic,Low,4,0.63
+397,15,Male,19.7,67,87,100.4,9.3,Mixed,Low,2,0.91
+398,7,Female,17.6,93,53,340.1,8.3,Team Sports,Low,4,0.51
+399,15,Male,20.1,106,73,213.6,3.7,Team Sports,Vigorous,1,0.85
+400,6,Male,22.1,77,80,452.2,4.9,Team Sports,Low,2,0.8
+401,13,Female,28.5,72,94,230.9,1.7,Strength,Low,2,0.57
+402,6,Male,16.3,83,94,215.9,1.9,Strength,Moderate,2,0.58
+403,14,Female,19.2,60,60,207.8,5.2,Team Sports,Low,5,0.83
+404,16,Female,31.2,84,86,157.9,5.8,Aerobic,Moderate,3,0.66
+405,11,Male,17.9,91,50,332.6,3.4,Aerobic,Low,3,0.63
+406,12,Female,21.9,77,58,167.3,6.8,Team Sports,Moderate,5,0.53
+407,15,Female,32.3,73,66,269.9,7.3,Mixed,Low,5,0.88
+408,12,Female,18.1,57,50,284.4,3.7,Mixed,Moderate,5,0.94
+409,15,Female,16.7,102,52,108.2,7.8,Aerobic,Low,3,0.91
+410,8,Female,24.7,53,96,106.7,2.9,Aerobic,Low,4,0.73
+411,7,Male,21,54,75,308.1,5.9,Strength,Moderate,5,0.77
+412,14,Male,26.3,98,80,378.4,8.2,Mixed,Low,4,0.62
+413,13,Female,31.1,79,75,476.9,5.8,Aerobic,Low,4,0.59
+414,17,Female,17.7,112,72,171.6,9.2,Aerobic,Low,1,0.91
+415,15,Male,26.6,96,79,141.3,1.5,Team Sports,Low,3,0.9
+416,12,Female,25.1,75,59,120.8,6.3,Strength,Vigorous,4,0.89
+417,14,Male,17.9,106,57,274.4,6.1,Mixed,Low,3,0.73
+418,9,Female,27.5,86,93,349.3,6.9,Mixed,Vigorous,3,0.93
+419,9,Female,20.5,56,74,436.2,8.5,Strength,Vigorous,1,0.96
+420,6,Female,24.8,89,71,373.1,7.5,Aerobic,Low,3,0.66
+421,13,Female,16.6,88,64,183.3,8.1,Mixed,Moderate,4,0.61
+422,17,Female,24.2,111,90,284.7,3.6,Mixed,Moderate,2,0.73
+423,8,Female,21.1,102,59,464.1,4.5,Mixed,Low,4,0.59
+424,12,Female,31.4,53,69,230.7,6.6,Team Sports,Vigorous,4,0.94
+425,17,Male,16.1,74,90,299.5,6,Strength,Moderate,3,0.67
+426,7,Male,23.4,56,96,483.4,9.6,Mixed,Low,4,0.79
+427,7,Male,24.2,77,72,393.9,2.7,Strength,Low,2,0.8
+428,12,Female,29.5,118,50,399.1,4.2,Aerobic,Vigorous,3,0.76
+429,11,Female,26.5,116,51,200.9,6.2,Strength,Moderate,5,0.58
+430,8,Female,28.3,69,68,265.9,8.8,Team Sports,Low,4,1
+431,14,Female,30.5,60,63,132.9,9.4,Team Sports,Moderate,4,0.59
+432,15,Female,32.2,116,57,342.6,4,Strength,Low,1,0.88
+433,11,Female,21.3,56,87,141.5,1.6,Team Sports,Low,5,0.9
+434,15,Female,25.8,72,61,434.4,4.8,Mixed,Low,5,0.57
+435,15,Male,31.8,110,75,425.8,4.5,Team Sports,Vigorous,2,0.97
+436,11,Female,34.8,83,76,313.4,9.9,Aerobic,Vigorous,5,0.74
+437,6,Male,32.8,68,78,156.5,4.9,Strength,Vigorous,1,0.81
+438,9,Male,22.4,107,64,110.2,3.8,Strength,Moderate,2,0.82
+439,15,Female,18.9,58,95,418.7,4.3,Aerobic,Vigorous,5,0.75
+440,11,Female,24.8,97,50,340.1,4.6,Aerobic,Vigorous,2,0.57
+441,11,Male,29.8,90,92,384.4,8.4,Aerobic,Moderate,5,0.88
+442,16,Male,24.9,97,77,221.5,1.7,Aerobic,Moderate,5,0.79
+443,17,Female,24.7,94,52,303.8,3.8,Mixed,Moderate,5,0.56
+444,10,Female,31.8,74,67,398.9,9.7,Team Sports,Moderate,4,0.85
+445,6,Male,22.2,74,83,285,2.4,Team Sports,Vigorous,5,0.85
+446,13,Female,32.2,68,81,340.6,7.7,Mixed,Vigorous,4,0.77
+447,10,Female,23.1,88,78,415.9,4.2,Aerobic,Moderate,3,0.55
+448,17,Female,21.6,76,74,186.1,6.2,Strength,Vigorous,1,0.68
+449,17,Male,24.1,112,75,126.4,1.9,Strength,Low,2,0.53
+450,17,Male,30.2,117,88,312.7,3.8,Strength,Vigorous,2,0.74
+451,10,Male,17.5,68,57,124.9,5.5,Aerobic,Low,3,0.95
+452,12,Female,18.9,77,68,406.6,3.1,Mixed,Moderate,5,0.5
+453,9,Female,34,82,96,387.7,5.9,Mixed,Moderate,1,0.63
+454,11,Male,18.5,59,91,452.7,3,Mixed,Vigorous,3,0.9
+455,9,Male,26.4,79,71,355.8,6.9,Team Sports,Moderate,3,0.5
+456,8,Male,26.6,71,78,126.9,9.1,Team Sports,Vigorous,2,0.51
+457,12,Female,24.8,52,82,201.3,1.8,Team Sports,Vigorous,4,0.81
+458,13,Male,27.9,97,87,423.2,2.9,Team Sports,Vigorous,4,0.89
+459,9,Male,19.6,51,94,166.9,8.6,Strength,Vigorous,5,0.89
+460,7,Female,26.1,103,95,379.4,6.7,Strength,Low,5,0.89
+461,17,Female,22.4,55,84,412.1,1.7,Mixed,Low,3,0.68
+462,15,Female,28.2,89,92,232,5.4,Team Sports,Moderate,5,0.94
+463,8,Male,17.8,51,52,228.9,2.9,Mixed,Low,4,0.51
+464,6,Female,26.4,51,68,323.1,2.8,Aerobic,Moderate,1,0.66
+465,13,Female,18.7,104,59,444.5,9.5,Team Sports,Moderate,2,0.67
+466,8,Male,20.6,109,76,189.6,7.9,Team Sports,Vigorous,4,0.58
+467,17,Female,19.4,55,64,476.5,7.3,Mixed,Vigorous,5,0.67
+468,15,Male,18.7,68,60,339.6,3.2,Mixed,Vigorous,2,0.79
+469,12,Male,31.5,76,96,496.9,2.1,Aerobic,Vigorous,2,0.76
+470,15,Female,20.7,50,75,135.8,8.8,Mixed,Vigorous,3,0.66
+471,10,Female,33.5,82,73,150.6,1.1,Team Sports,Vigorous,5,0.87
+472,15,Female,34.4,89,62,430.7,4.5,Strength,Low,3,0.86
+473,10,Female,26.4,81,81,445.9,3.5,Aerobic,Moderate,2,0.64
+474,12,Female,17.9,118,86,278.2,6.1,Aerobic,Moderate,3,0.66
+475,14,Female,22.5,66,53,385.6,3.3,Team Sports,Vigorous,5,0.64
+476,17,Male,31,57,62,447,3.8,Strength,Low,4,0.56
+477,10,Male,22.3,106,58,117.3,8.7,Mixed,Vigorous,1,0.88
+478,6,Female,16.7,91,98,329.6,6.4,Mixed,Low,4,0.52
+479,15,Male,26.1,58,83,441.4,2.3,Strength,Low,2,0.58
+480,15,Female,31.9,84,86,259.3,7.5,Strength,Moderate,4,0.55
+481,6,Male,30.9,102,97,221,2.9,Team Sports,Moderate,3,0.91
+482,7,Male,18.5,103,56,418.3,4.9,Mixed,Low,5,0.52
+483,11,Male,28.5,74,50,234.3,6.8,Team Sports,Moderate,4,0.83
+484,14,Female,19.4,116,61,101.3,3.4,Mixed,Low,4,0.52
+485,13,Male,19.4,111,70,483.8,4.5,Mixed,Low,5,0.89
+486,10,Female,32.5,104,60,336.8,7.6,Strength,Low,3,0.96
+487,6,Male,20,95,93,427.8,9.4,Team Sports,Moderate,1,0.74
+488,12,Male,20.3,73,93,430.1,5.8,Strength,Vigorous,4,0.9
+489,10,Male,15,95,93,126.6,1.1,Team Sports,Moderate,2,0.85
+490,11,Male,32.4,71,63,168.3,4,Mixed,Vigorous,3,0.9
+491,12,Male,30.9,60,83,224.4,4.6,Aerobic,Moderate,3,0.88
+492,8,Female,27.5,97,83,228.3,4.1,Aerobic,Moderate,4,0.6
+493,17,Female,30,57,74,363.5,4.9,Team Sports,Vigorous,5,0.75
+494,15,Male,18,88,53,349.3,6.7,Team Sports,Low,4,0.98
+495,8,Male,24.2,84,75,297.8,2.1,Strength,Vigorous,4,0.67
+496,10,Male,22,98,65,184.5,3.5,Mixed,Low,5,0.99
+497,11,Male,16.9,95,59,252.8,5.6,Aerobic,Low,2,0.79
+498,14,Female,24.7,87,94,317.4,3.8,Strength,Moderate,5,0.73
+499,17,Male,33.4,57,51,287.2,9.9,Team Sports,Moderate,4,0.83
+500,10,Female,15.8,103,84,150.9,4.9,Mixed,Moderate,1,0.91
+501,6,Male,20.8,86,68,359.8,8.8,Strength,Moderate,5,0.7
+502,9,Female,19.2,89,55,129.2,9.1,Strength,Moderate,2,0.52
+503,10,Male,19.8,83,68,251.3,8.5,Team Sports,Vigorous,5,0.85
+504,17,Male,33.2,66,57,384,1.4,Mixed,Vigorous,5,0.98
+505,15,Female,24.4,82,63,108,9.5,Aerobic,Vigorous,3,0.81
+506,15,Male,24.3,96,59,328,2.2,Strength,Vigorous,3,0.59
+507,10,Male,30.2,101,52,233.8,1.3,Team Sports,Moderate,4,0.62
+508,12,Male,18.1,58,87,103.5,4.7,Strength,Vigorous,4,0.95
+509,9,Female,24.7,82,78,176.2,2.8,Team Sports,Vigorous,5,0.51
+510,6,Male,23.6,109,64,476.4,2.7,Team Sports,Low,1,0.77
+511,10,Male,26.9,70,72,308.5,3.6,Team Sports,Moderate,4,0.58
+512,12,Female,35,107,72,498.9,3.2,Mixed,Vigorous,5,0.64
+513,15,Female,30.4,118,67,309.9,7.2,Aerobic,Vigorous,5,0.65
+514,15,Female,23,59,95,317.6,2.7,Mixed,Vigorous,5,0.61
+515,11,Male,31.6,55,68,256.7,5.9,Aerobic,Moderate,5,0.9
+516,10,Male,18.4,62,77,224,9.9,Team Sports,Vigorous,5,0.67
+517,9,Male,15.6,114,75,200.6,4.9,Aerobic,Low,3,0.67
+518,7,Female,19.1,69,59,237.4,6.8,Mixed,Moderate,2,0.73
+519,9,Male,21.8,106,96,283.9,9.7,Strength,Low,2,0.95
+520,15,Male,25.2,95,53,176.8,2.2,Mixed,Moderate,5,0.84
+521,15,Female,27.3,57,51,190,4.8,Mixed,Vigorous,4,0.53
+522,8,Female,33.2,59,52,208.6,8.7,Mixed,Moderate,1,0.52
+523,15,Female,25.2,116,56,279.7,9.4,Mixed,Moderate,5,0.78
+524,6,Female,25,60,65,361.1,6.4,Mixed,Moderate,1,0.94
+525,13,Female,16,61,80,442.5,2.3,Aerobic,Low,3,0.66
+526,10,Male,15.7,59,59,214.9,9.1,Aerobic,Moderate,2,0.62
+527,9,Female,26,74,68,173.5,2.6,Strength,Vigorous,3,0.87
+528,13,Male,23.8,98,77,251.5,4.2,Mixed,Moderate,4,0.8
+529,12,Male,31.8,98,66,457.8,4.4,Mixed,Moderate,4,0.78
+530,7,Female,18.2,60,77,103.9,5,Strength,Vigorous,5,0.57
+531,6,Female,15.5,111,68,371.1,8.1,Strength,Vigorous,4,0.59
+532,17,Female,24,85,86,290.9,8.2,Team Sports,Low,4,0.64
+533,16,Male,19.7,88,72,164.4,7.5,Strength,Vigorous,3,0.6
+534,9,Female,16,102,69,228.4,1.2,Strength,Vigorous,1,0.99
+535,13,Female,29.5,105,62,190,6.1,Strength,Vigorous,2,0.51
+536,17,Female,17.2,50,62,451.1,7.7,Team Sports,Moderate,4,0.81
+537,7,Female,27.2,105,92,292.7,5,Aerobic,Low,4,0.76
+538,8,Female,20.6,53,60,325.2,9.5,Team Sports,Vigorous,3,0.66
+539,17,Male,18.5,79,97,337.5,8.4,Aerobic,Vigorous,2,0.94
+540,6,Male,22.6,61,64,355.8,6.7,Strength,Vigorous,3,0.84
+541,6,Male,31,84,66,298.2,1.6,Team Sports,Moderate,1,1
+542,8,Female,22.8,101,99,107.1,6.9,Team Sports,Moderate,3,0.58
+543,16,Female,30,80,77,233.9,9.2,Aerobic,Low,2,0.54
+544,10,Female,17.5,117,68,173.5,4.4,Team Sports,Low,2,0.57
+545,17,Male,30.5,101,53,372.1,8.5,Team Sports,Moderate,4,0.63
+546,8,Female,19.7,56,71,122.7,3.8,Mixed,Vigorous,1,0.71
+547,6,Female,28.5,71,71,325.5,6.1,Aerobic,Vigorous,5,0.93
+548,6,Female,26.3,105,86,184.3,6.8,Team Sports,Low,4,0.64
+549,13,Male,33.6,107,88,479.5,7.1,Team Sports,Vigorous,3,0.96
+550,15,Female,22.7,113,83,234.2,8.9,Strength,Moderate,3,0.73
+551,16,Male,16.3,61,82,230.1,3.1,Mixed,Low,2,0.82
+552,17,Female,15.4,56,93,469.4,3.4,Mixed,Moderate,2,0.63
+553,17,Male,31.5,104,91,266.9,7.3,Strength,Moderate,2,0.58
+554,7,Male,25.5,111,89,485.1,2.6,Strength,Vigorous,5,0.93
+555,8,Male,30.5,104,82,109.7,5.2,Strength,Moderate,5,0.55
+556,7,Female,19.7,85,61,222.5,1.2,Strength,Moderate,4,0.89
+557,8,Female,21.9,73,51,366.5,2.3,Mixed,Vigorous,5,0.79
+558,12,Male,15.6,93,77,456.3,7.1,Team Sports,Moderate,2,0.93
+559,6,Male,34.2,66,59,202.6,7.7,Team Sports,Vigorous,4,0.86
+560,15,Female,28.4,51,71,472.2,2,Strength,Moderate,4,0.64
+561,13,Female,33.7,62,66,337.6,3,Aerobic,Vigorous,1,0.79
+562,15,Male,20.3,80,75,420.4,1.9,Strength,Vigorous,5,0.51
+563,15,Female,27.2,77,52,258.9,4.9,Team Sports,Low,3,0.74
+564,15,Female,28.6,109,56,184.9,2.1,Aerobic,Moderate,3,0.54
+565,7,Female,21.4,76,93,464.5,4.9,Strength,Moderate,1,0.71
+566,8,Female,32,64,57,473.3,7.6,Aerobic,Low,2,0.55
+567,14,Male,33.9,82,69,299,7.2,Strength,Vigorous,1,0.98
+568,12,Female,32.7,69,61,102.6,3.5,Mixed,Vigorous,2,0.76
+569,9,Female,29.8,91,84,143.9,7.1,Team Sports,Low,5,0.96
+570,15,Male,20.5,61,66,329.2,9.3,Strength,Low,5,0.51
+571,10,Male,20.6,72,77,109.5,4.1,Aerobic,Vigorous,4,0.82
+572,7,Female,34.3,63,90,258.8,4,Team Sports,Vigorous,4,0.65
+573,16,Female,15.2,74,59,221.3,6.1,Strength,Low,4,0.72
+574,13,Female,29.3,80,71,385.7,3.2,Strength,Moderate,4,0.94
+575,9,Female,29.1,103,87,122.2,6.9,Strength,Vigorous,3,0.99
+576,14,Male,27.5,54,82,295.5,8.5,Strength,Low,4,0.62
+577,10,Male,34.8,62,71,331.6,5.1,Mixed,Moderate,4,0.97
+578,14,Male,21.2,77,93,346.9,7.1,Team Sports,Moderate,4,0.84
+579,9,Female,21.8,92,86,262.1,6.9,Mixed,Moderate,2,0.98
+580,15,Female,16.6,96,62,221.7,1.3,Team Sports,Moderate,4,0.78
+581,10,Female,23.9,87,76,373,2.7,Strength,Low,1,0.98
+582,14,Female,20.2,116,64,439,9,Team Sports,Vigorous,4,0.95
+583,13,Male,21.9,111,71,377.4,9.5,Aerobic,Moderate,4,0.56
+584,8,Male,31.7,88,79,472.8,8,Team Sports,Moderate,3,0.66
+585,6,Female,33.7,86,92,386.9,9.3,Aerobic,Low,4,0.62
+586,8,Male,18.7,57,89,405.8,3.8,Aerobic,Moderate,2,0.79
+587,9,Female,22.5,101,86,167.2,3.2,Mixed,Low,5,0.9
+588,7,Female,33.6,82,83,267.8,4.5,Team Sports,Low,4,0.88
+589,6,Male,16.2,91,93,294,1.5,Strength,Vigorous,4,0.86
+590,12,Female,16.8,76,83,202.5,8.3,Team Sports,Moderate,4,0.69
+591,13,Female,18.3,57,97,311.4,9.9,Mixed,Vigorous,3,0.57
+592,12,Male,26.9,72,84,216.3,8.4,Aerobic,Low,5,0.61
+593,10,Female,18,113,91,375,6,Aerobic,Moderate,3,0.87
+594,17,Female,34.4,69,68,288.1,3.7,Mixed,Low,3,0.57
+595,6,Male,23.9,65,57,283.5,2.8,Mixed,Low,3,0.61
+596,12,Female,25,66,88,493.5,4.3,Team Sports,Low,2,0.71
+597,12,Male,19.9,68,82,257,7,Aerobic,Moderate,5,0.54
+598,14,Female,24.4,57,93,244.9,5,Mixed,Low,2,0.61
+599,8,Male,28.2,87,77,227.4,9.4,Team Sports,Low,2,0.57
+600,14,Male,30,87,86,457.9,8.7,Team Sports,Moderate,5,0.98
+601,6,Male,30.1,102,97,298.7,1.9,Strength,Vigorous,2,0.6
+602,6,Female,26.6,80,74,340,2.2,Aerobic,Low,5,0.93
+603,9,Male,33.1,93,85,172.3,7.1,Team Sports,Vigorous,4,0.56
+604,14,Male,31.3,109,66,316.4,3.1,Mixed,Vigorous,3,0.93
+605,11,Male,30.1,66,73,209.9,8.1,Aerobic,Vigorous,2,0.8
+606,16,Male,16.1,88,70,392.3,6.3,Mixed,Vigorous,5,0.92
+607,8,Male,15.1,91,51,433,3.1,Mixed,Vigorous,1,0.93
+608,6,Female,19.2,97,80,385.9,5.3,Team Sports,Vigorous,2,0.8
+609,9,Female,28.3,61,93,392.1,4.7,Team Sports,Moderate,2,0.96
+610,17,Female,23.2,67,82,305,8.9,Strength,Moderate,5,0.79
+611,14,Female,23,55,79,384.8,1.3,Mixed,Vigorous,1,0.86
+612,8,Female,32.7,92,61,269.1,9.1,Team Sports,Moderate,1,0.71
+613,17,Female,32.9,84,93,360.6,6.9,Strength,Moderate,4,0.96
+614,14,Female,33.2,103,61,203.6,7.6,Aerobic,Vigorous,2,0.91
+615,12,Male,21.3,111,98,127.9,1,Strength,Vigorous,3,0.58
+616,17,Female,28.8,118,73,265.4,6.7,Strength,Low,2,0.79
+617,9,Male,20.4,65,73,284.7,6.3,Mixed,Moderate,3,0.95
+618,8,Male,18.8,57,60,202.6,5.8,Aerobic,Vigorous,3,0.9
+619,15,Female,18.7,80,62,391.1,8.1,Mixed,Moderate,5,0.98
+620,10,Male,21.8,59,76,129.4,6,Mixed,Moderate,2,0.62
+621,10,Male,23.6,105,57,189.1,8.7,Strength,Moderate,5,0.68
+622,8,Male,31.6,119,59,399.4,3.1,Strength,Low,4,0.75
+623,17,Male,17.4,69,57,274.8,8.3,Team Sports,Vigorous,3,0.62
+624,14,Female,29.7,54,69,382.1,2.6,Strength,Moderate,1,0.7
+625,9,Female,25.6,72,57,327,8.3,Team Sports,Vigorous,3,0.77
+626,16,Female,20.8,58,58,480.3,9.5,Mixed,Moderate,4,0.6
+627,10,Female,24.9,107,56,339.1,4,Strength,Vigorous,3,0.63
+628,9,Female,21,108,63,105.9,5.8,Aerobic,Vigorous,5,0.56
+629,10,Female,26.9,103,77,241.2,6.9,Aerobic,Vigorous,2,0.86
+630,12,Female,23.7,95,51,157.2,1.7,Mixed,Moderate,1,0.68
+631,14,Female,18.3,71,92,469.9,5.4,Mixed,Low,5,0.61
+632,12,Female,17.3,113,57,141.6,4.2,Strength,Vigorous,2,0.75
+633,10,Female,25.9,57,62,255.1,8.9,Team Sports,Low,1,0.53
+634,15,Male,33,69,70,190.4,8.9,Strength,Vigorous,4,0.96
+635,15,Female,21.9,100,96,438.7,7.3,Team Sports,Low,3,0.65
+636,12,Male,29.7,88,77,223.4,6.9,Strength,Vigorous,1,0.94
+637,15,Male,28.2,86,84,496.8,7.6,Aerobic,Low,4,0.75
+638,10,Male,33.6,99,72,115.4,4.3,Aerobic,Vigorous,2,0.93
+639,8,Male,31.4,83,95,151.3,4.6,Team Sports,Vigorous,1,0.62
+640,12,Female,26.3,82,64,189.9,6,Strength,Low,4,0.59
+641,16,Male,28.1,80,51,424.4,9.4,Mixed,Vigorous,2,0.92
+642,16,Female,33,103,61,451.4,7.5,Team Sports,Moderate,5,0.61
+643,7,Female,23,93,85,128.6,6,Aerobic,Vigorous,3,0.87
+644,17,Male,21.5,83,52,113,7.9,Team Sports,Vigorous,4,0.67
+645,14,Female,15.2,111,54,397.8,4.3,Strength,Moderate,5,0.87
+646,15,Male,31.5,72,52,153.3,7.6,Mixed,Moderate,2,0.95
+647,15,Male,31,95,96,153.2,4.7,Mixed,Moderate,1,0.99
+648,17,Female,17.1,105,68,108.9,3.5,Team Sports,Low,3,0.68
+649,6,Female,26.5,56,51,119.9,6.5,Strength,Moderate,2,0.68
+650,11,Male,24.3,110,93,205.5,7.2,Strength,Low,4,0.99
+651,12,Female,17.4,52,86,126,5.1,Mixed,Moderate,3,0.93
+652,13,Female,34.6,87,66,247.6,6.1,Aerobic,Low,5,0.52
+653,15,Female,19.3,83,63,433.1,7.2,Strength,Moderate,3,0.79
+654,14,Male,16.3,93,77,230.5,7.9,Mixed,Moderate,5,0.59
+655,7,Male,26.9,79,76,391.1,9.1,Mixed,Vigorous,2,1
+656,16,Female,29.8,66,59,137.6,4.2,Strength,Moderate,1,0.57
+657,15,Female,15.6,108,52,363.8,9.6,Strength,Vigorous,3,0.78
+658,7,Female,28.2,59,85,226.7,6.7,Team Sports,Moderate,1,0.83
+659,10,Female,25.6,67,87,399.9,8.1,Aerobic,Moderate,1,0.97
+660,10,Female,17.1,94,74,154.5,7.3,Team Sports,Vigorous,3,0.92
+661,11,Male,18.5,108,71,459.2,2.9,Team Sports,Vigorous,3,0.62
+662,8,Female,26.4,111,97,197,1.6,Mixed,Low,1,0.79
+663,13,Male,20.9,108,88,241.3,7.5,Mixed,Vigorous,4,0.98
+664,6,Female,33.8,98,96,480.1,5.6,Aerobic,Low,4,0.87
+665,11,Male,31.4,112,79,331.4,7.3,Team Sports,Moderate,3,0.84
+666,9,Female,34.7,81,70,246.3,5.3,Team Sports,Vigorous,1,0.88
+667,6,Male,20.2,59,79,479.8,3.8,Mixed,Vigorous,1,0.66
+668,12,Female,34.4,60,77,231.6,3.6,Mixed,Moderate,2,0.86
+669,14,Male,23.6,119,80,137.9,7.6,Strength,Moderate,1,0.62
+670,9,Male,22,111,75,498.7,3.5,Team Sports,Moderate,4,0.71
+671,9,Male,16,96,92,207.1,7.4,Aerobic,Moderate,2,0.94
+672,11,Male,16.1,83,71,440.5,4.5,Team Sports,Vigorous,4,0.51
+673,17,Male,28.8,66,70,166.2,7.9,Mixed,Moderate,5,0.71
+674,8,Male,24.2,103,50,392.5,2.3,Strength,Moderate,3,0.63
+675,17,Female,19.5,89,86,309.8,2.8,Team Sports,Vigorous,5,0.6
+676,11,Male,27.3,68,62,492.4,7.2,Aerobic,Low,3,0.92
+677,12,Female,20.1,116,70,321.1,6,Mixed,Vigorous,4,0.85
+678,16,Female,26.6,102,95,110,2.8,Strength,Low,4,0.56
+679,15,Female,22.2,113,58,341.6,9.1,Team Sports,Moderate,5,0.75
+680,15,Female,31.5,96,66,158.1,3.5,Aerobic,Vigorous,3,0.73
+681,8,Female,31.4,55,96,419.4,4.8,Mixed,Moderate,3,0.57
+682,12,Male,24.5,65,70,442.6,2.8,Aerobic,Vigorous,2,0.9
+683,8,Male,22,67,80,292.8,4.5,Team Sports,Low,1,0.68
+684,7,Male,22.3,101,88,413.3,5.4,Mixed,Vigorous,2,0.88
+685,17,Female,31.1,97,71,158,3.7,Team Sports,Moderate,4,0.6
+686,15,Male,21.6,92,61,296.8,7.9,Strength,Vigorous,5,0.66
+687,9,Male,19.2,88,55,257.6,4.5,Team Sports,Moderate,3,0.55
+688,17,Male,16.7,98,65,344.5,7.6,Strength,Vigorous,2,0.57
+689,13,Male,24.3,61,75,117.8,2.9,Team Sports,Low,5,0.94
+690,14,Male,24.6,59,54,400.8,4.4,Aerobic,Vigorous,5,0.55
+691,12,Female,31.8,104,58,131.7,1.1,Aerobic,Vigorous,1,0.55
+692,6,Male,19.4,50,95,362.6,7.8,Mixed,Vigorous,3,0.97
+693,8,Female,22.6,98,89,107.4,6.6,Aerobic,Vigorous,5,0.82
+694,17,Female,31.2,85,63,432.8,8.4,Aerobic,Low,3,0.55
+695,14,Female,31.5,70,93,169.9,5.1,Strength,Moderate,2,0.99
+696,17,Female,22.7,86,91,306.2,8.2,Aerobic,Vigorous,5,0.57
+697,6,Female,24.2,73,79,204.6,6.8,Strength,Vigorous,5,0.88
+698,14,Male,21.1,104,75,389.1,1,Strength,Vigorous,2,0.52
+699,13,Male,33.7,74,94,228.5,3.3,Strength,Low,3,0.81
+700,6,Male,17.4,56,78,389.8,5.4,Team Sports,Moderate,3,0.77
+701,11,Female,33.7,73,68,213.9,6.6,Strength,Moderate,5,0.6
+702,10,Male,28.7,60,96,401,1.6,Team Sports,Vigorous,2,0.82
+703,11,Male,25.6,61,57,112.2,7.3,Strength,Vigorous,4,0.81
+704,15,Female,15.7,84,72,213.3,5.9,Team Sports,Moderate,3,0.9
+705,17,Female,24.5,112,91,299.5,5.7,Mixed,Vigorous,4,0.94
+706,10,Female,23.2,117,84,118,3.6,Mixed,Vigorous,5,0.76
+707,11,Female,18.2,106,80,174.4,6.4,Team Sports,Vigorous,4,0.75
+708,10,Male,28.1,62,84,473.8,1.2,Mixed,Low,4,0.81
+709,16,Female,34.4,72,81,490.7,1.6,Aerobic,Low,3,0.86
+710,17,Female,26.2,88,54,395.9,7.6,Strength,Moderate,5,0.68
+711,10,Male,29.3,61,65,200.9,3.9,Team Sports,Low,4,0.75
+712,9,Male,16.4,83,66,204.2,4.1,Mixed,Low,3,0.79
+713,8,Female,23.4,80,81,358.3,2.9,Mixed,Moderate,4,0.99
+714,8,Male,17.3,111,87,147,5,Aerobic,Low,3,0.79
+715,9,Female,27.3,62,81,479.3,1.5,Strength,Moderate,5,0.61
+716,14,Female,33.8,80,69,189.9,3.7,Aerobic,Vigorous,2,0.79
+717,7,Male,28.2,51,97,499.9,5.7,Team Sports,Moderate,3,0.91
+718,14,Male,16.5,64,51,298.3,5.2,Mixed,Moderate,3,0.93
+719,6,Female,22.1,106,69,408.6,10,Mixed,Moderate,4,0.9
+720,6,Female,26,83,96,100.9,4.5,Mixed,Vigorous,5,0.94
+721,10,Female,23.1,117,67,455.5,4.5,Aerobic,Vigorous,1,0.67
+722,11,Male,31.7,78,50,208,5.5,Aerobic,Vigorous,1,0.75
+723,11,Female,31.3,115,78,367.2,2.7,Strength,Moderate,2,0.89
+724,8,Female,27.2,65,78,422.5,8.9,Team Sports,Moderate,5,0.63
+725,12,Female,22.5,88,68,165.7,6.2,Strength,Moderate,3,0.69
+726,14,Female,20.1,86,93,277,2.7,Strength,Moderate,1,0.92
+727,16,Female,17.1,70,89,297.5,8.1,Mixed,Moderate,2,0.89
+728,17,Male,22.1,93,55,224.8,1.3,Aerobic,Moderate,5,0.99
+729,15,Female,23.3,68,93,292.7,9.8,Team Sports,Moderate,2,1
+730,13,Female,28.5,57,88,227,8.8,Strength,Low,1,0.62
+731,11,Female,28.2,115,99,244.3,6.2,Team Sports,Vigorous,4,0.95
+732,17,Female,16.4,90,95,367.7,2,Mixed,Low,4,0.55
+733,13,Male,22.9,119,57,353,2.9,Strength,Vigorous,5,0.85
+734,17,Male,18.6,110,73,192.9,3.5,Aerobic,Moderate,2,0.61
+735,10,Male,18.1,75,69,459,3.2,Strength,Low,3,0.65
+736,13,Female,31.5,119,63,445.1,5.5,Mixed,Moderate,1,0.97
+737,15,Female,15.8,78,54,303.6,9.5,Strength,Low,4,0.63
+738,17,Male,23.4,115,90,273.3,5,Mixed,Low,4,0.84
+739,9,Male,18.4,68,89,250.7,7,Strength,Moderate,2,0.59
+740,15,Male,32.6,117,83,382.9,7.2,Team Sports,Low,4,0.55
+741,13,Female,26.1,107,65,368.7,8.8,Aerobic,Low,2,0.67
+742,15,Female,19.6,119,94,178.5,1.3,Mixed,Vigorous,1,0.81
+743,17,Male,25,106,56,368.6,4.6,Team Sports,Moderate,2,0.62
+744,7,Male,29.6,86,65,201,8.1,Mixed,Moderate,4,0.65
+745,17,Male,34.2,110,56,107.4,8.3,Strength,Low,2,0.85
+746,17,Female,19.4,79,76,379.7,9.3,Mixed,Moderate,4,0.55
+747,10,Female,32.7,74,63,357.9,7.3,Mixed,Vigorous,5,0.72
+748,14,Female,33.7,114,63,264.3,3.2,Aerobic,Vigorous,4,0.97
+749,9,Male,33.3,55,93,310.3,5.6,Team Sports,Moderate,4,0.7
+750,16,Male,27.7,67,82,478.9,1.3,Strength,Moderate,4,0.72
+751,11,Female,27.6,59,82,338.1,6.8,Aerobic,Vigorous,5,0.87
+752,6,Male,23.1,60,93,363.2,6,Mixed,Moderate,3,0.89
+753,14,Female,30,114,69,125.6,7,Aerobic,Low,4,0.88
+754,6,Male,25.6,114,96,166.4,9.4,Mixed,Moderate,3,1
+755,10,Male,28.5,101,85,220.4,7.2,Strength,Low,1,0.54
+756,9,Male,23.6,116,56,315.8,3.9,Mixed,Vigorous,2,0.99
+757,17,Male,29.6,80,81,410.6,2.8,Aerobic,Moderate,3,0.98
+758,8,Female,31.5,66,97,228.5,8.7,Aerobic,Vigorous,1,0.93
+759,11,Male,17.9,104,52,242.6,2.7,Mixed,Moderate,2,0.73
+760,7,Female,31.7,85,88,202.5,2.5,Team Sports,Low,4,0.94
+761,8,Female,25.8,75,78,201.8,2.9,Aerobic,Moderate,4,0.61
+762,10,Female,31.9,102,73,479.5,5.6,Team Sports,Vigorous,4,0.9
+763,14,Male,23.6,66,71,354.2,2.1,Team Sports,Low,5,0.59
+764,7,Female,22.6,74,55,162.4,9.4,Team Sports,Moderate,5,0.91
+765,15,Female,33.3,51,97,388.9,9.7,Team Sports,Vigorous,5,0.81
+766,13,Female,20,54,73,388.8,9.8,Aerobic,Vigorous,5,0.55
+767,7,Male,31.9,53,89,366.6,1.4,Aerobic,Moderate,1,0.95
+768,16,Male,24.7,85,72,153.9,9.5,Team Sports,Vigorous,1,0.79
+769,10,Female,25.3,55,87,263.2,10,Aerobic,Low,4,0.83
+770,12,Male,21.2,70,59,142.7,9.5,Team Sports,Moderate,2,0.64
+771,13,Female,26.5,75,65,426.6,7,Team Sports,Low,5,0.94
+772,6,Female,21.5,104,60,362.1,7.3,Team Sports,Vigorous,2,0.77
+773,11,Male,15.8,88,81,302.9,2.1,Mixed,Vigorous,1,0.71
+774,6,Female,20.4,82,94,237.2,8.9,Strength,Vigorous,5,0.77
+775,7,Male,15.1,63,55,173.7,1.5,Aerobic,Low,1,0.85
+776,6,Male,34.6,105,73,142.6,3.9,Aerobic,Vigorous,1,0.85
+777,16,Female,34.3,70,82,487.7,9.9,Team Sports,Moderate,3,0.68
+778,10,Male,22.9,95,61,179.9,4.8,Mixed,Moderate,1,0.69
+779,15,Male,29.6,65,76,123.9,2.2,Mixed,Vigorous,4,0.78
+780,14,Female,21.9,65,87,484.7,9.7,Aerobic,Moderate,1,0.96
+781,11,Female,28.4,78,67,319.6,9.9,Team Sports,Low,5,0.87
+782,16,Male,31.1,57,94,418.7,2.7,Aerobic,Low,4,0.7
+783,16,Male,33.9,52,88,117.5,8.8,Team Sports,Vigorous,1,0.67
+784,6,Female,23,68,62,326.8,4.5,Team Sports,Moderate,4,0.76
+785,6,Male,30.7,115,89,259.3,4.4,Strength,Moderate,1,0.93
+786,7,Male,20.3,71,79,408.8,3.4,Team Sports,Vigorous,4,0.5
+787,14,Male,34.8,95,98,115.4,1.4,Strength,Low,2,0.86
+788,8,Male,15.5,62,90,260.7,3.4,Aerobic,Vigorous,3,0.65
+789,6,Male,27.1,82,62,419.6,1.5,Aerobic,Moderate,4,0.6
+790,10,Male,28.2,54,83,309.1,9.3,Mixed,Moderate,5,0.51
+791,12,Male,28.8,76,85,320,7,Strength,Vigorous,3,0.95
+792,11,Female,17.4,73,79,138.9,9,Aerobic,Low,3,0.96
+793,17,Female,33.8,116,74,152.9,7.5,Strength,Low,1,0.53
+794,6,Female,18.6,112,51,370.8,2.2,Aerobic,Vigorous,4,0.76
+795,10,Female,27.5,97,85,370,9.5,Strength,Moderate,3,0.58
+796,10,Female,19.5,112,67,491.6,9.1,Strength,Low,5,0.88
+797,11,Male,21.1,61,54,384.8,4.1,Team Sports,Vigorous,5,0.83
+798,8,Male,25.9,77,68,297.3,2,Aerobic,Moderate,5,0.65
+799,10,Male,23.3,93,91,442.9,7.3,Mixed,Low,1,0.56
+800,12,Male,18.2,92,67,141.8,7.6,Team Sports,Low,2,0.92
+801,10,Female,18.4,66,81,279.7,9.1,Mixed,Vigorous,4,0.84
+802,10,Male,23.4,89,70,214.8,1.5,Strength,Moderate,3,0.5
+803,10,Male,30.1,98,59,141.9,2.3,Team Sports,Low,4,0.81
+804,15,Female,33,106,86,405.4,6.4,Strength,Vigorous,3,0.91
+805,15,Male,16.7,113,98,304.3,6.6,Aerobic,Low,1,0.8
+806,8,Male,22.9,106,71,322.7,1.3,Aerobic,Moderate,4,0.71
+807,6,Female,17,119,62,264.5,4.6,Mixed,Low,1,0.79
+808,10,Male,15.3,92,66,284.1,6.3,Aerobic,Moderate,1,0.81
+809,14,Male,28.2,72,58,146.4,7.6,Mixed,Low,4,0.82
+810,6,Male,27,76,73,369.2,3.8,Strength,Low,4,0.98
+811,8,Male,18.3,107,93,273,5.4,Team Sports,Vigorous,3,0.59
+812,9,Male,19.7,86,63,426.7,8.3,Aerobic,Low,5,0.81
+813,6,Female,15.5,55,95,178.5,9.6,Strength,Moderate,1,0.59
+814,6,Female,31.7,114,57,182,3.1,Team Sports,Vigorous,2,0.6
+815,13,Female,34.5,55,86,358.3,3.3,Strength,Moderate,3,0.83
+816,7,Female,17.7,99,68,438.4,9.5,Mixed,Moderate,3,0.96
+817,17,Female,19.6,71,77,288.9,4.6,Strength,Vigorous,5,0.58
+818,13,Female,32.4,74,95,390.8,7.5,Mixed,Moderate,5,0.98
+819,12,Male,33.5,100,90,499.7,6.5,Mixed,Low,1,0.66
+820,15,Female,23.4,97,79,496.1,3.6,Aerobic,Vigorous,3,0.7
+821,15,Female,16,119,56,397.7,6.9,Mixed,Low,3,0.58
+822,7,Male,15.8,114,75,395.8,6.9,Mixed,Low,2,0.81
+823,11,Male,26.5,109,89,199,6.3,Strength,Moderate,1,0.8
+824,11,Female,22.9,95,95,433.4,1.9,Mixed,Moderate,1,0.72
+825,8,Male,15.6,85,95,262,10,Mixed,Low,5,0.74
+826,16,Female,26.7,107,60,484.8,4.6,Strength,Vigorous,1,0.81
+827,7,Male,15.2,87,63,132.6,6.7,Team Sports,Low,2,0.79
+828,17,Female,30.7,60,70,274.3,9,Aerobic,Low,1,0.69
+829,6,Male,21.1,61,57,322.3,4.8,Strength,Moderate,4,0.94
+830,11,Male,15.8,91,52,262.1,8,Mixed,Moderate,4,0.83
+831,17,Female,26.8,88,77,184.2,9.7,Strength,Low,2,0.6
+832,10,Female,23,60,78,337.2,4.2,Team Sports,Low,5,0.66
+833,16,Female,34.5,85,72,402.4,4.6,Strength,Moderate,3,0.89
+834,14,Female,25.9,101,67,357.9,9.2,Strength,Low,1,0.55
+835,6,Female,20.5,80,84,193.8,2.4,Strength,Moderate,5,0.88
+836,12,Male,29.2,82,62,392.6,1.3,Strength,Low,5,0.68
+837,10,Female,20.4,62,61,202.8,9.2,Mixed,Vigorous,1,0.78
+838,10,Female,33.1,67,96,170.1,8.4,Strength,Vigorous,3,0.64
+839,7,Male,22.5,90,99,376.3,9.8,Team Sports,Low,1,0.99
+840,16,Male,26,107,54,437.1,1.5,Strength,Moderate,3,0.95
+841,8,Female,16,105,88,292.6,2.4,Strength,Low,2,0.96
+842,12,Male,23.5,73,60,312.6,1.9,Mixed,Low,3,0.59
+843,11,Male,31.6,80,60,221.1,7.2,Mixed,Moderate,5,0.92
+844,17,Female,31.1,104,96,297.8,6.5,Strength,Low,2,0.77
+845,7,Male,19.5,59,91,152.8,4.2,Mixed,Moderate,4,0.85
+846,11,Male,19.5,109,96,482.3,1.5,Mixed,Low,2,0.61
+847,7,Female,31.3,51,80,420.1,6.8,Strength,Moderate,3,0.86
+848,7,Female,33.6,64,80,367.2,6.1,Mixed,Low,2,0.96
+849,7,Male,16.9,52,62,315.3,2,Aerobic,Vigorous,2,0.63
+850,16,Male,24,92,63,416.9,9.2,Aerobic,Moderate,4,0.62
+851,8,Female,21.7,80,98,297.9,2.8,Aerobic,Vigorous,3,0.55
+852,7,Male,32.4,119,94,220,7.7,Mixed,Moderate,5,0.63
+853,9,Male,16.7,116,91,164.1,9,Aerobic,Moderate,2,0.77
+854,14,Male,19.2,105,74,359,6.2,Team Sports,Moderate,1,0.92
+855,11,Female,30,112,82,471.8,3.2,Aerobic,Moderate,5,0.64
+856,6,Male,16,64,82,161.4,3.8,Team Sports,Low,2,0.81
+857,13,Male,24.9,59,64,172,9,Mixed,Low,5,0.74
+858,17,Female,23.8,87,65,273.4,3.7,Aerobic,Moderate,1,0.64
+859,12,Male,21.7,96,93,422.8,7.7,Team Sports,Low,5,0.76
+860,15,Male,22.9,106,87,217.6,9.9,Mixed,Moderate,5,0.58
+861,8,Female,25.6,99,55,201.6,10,Aerobic,Moderate,1,0.82
+862,6,Female,18.2,64,93,348,5.8,Strength,Vigorous,1,0.56
+863,10,Female,26.4,67,74,314.2,8.4,Aerobic,Moderate,1,0.87
+864,9,Female,31.1,51,64,124.1,9.9,Aerobic,Moderate,4,0.59
+865,15,Male,30.2,92,53,132.6,4.4,Aerobic,Low,1,1
+866,13,Male,18.1,75,53,357.2,3.3,Strength,Moderate,5,0.91
+867,6,Female,18,87,79,286,2,Team Sports,Moderate,1,0.67
+868,15,Female,20.4,91,83,488.4,2.3,Team Sports,Vigorous,2,0.71
+869,6,Male,22.2,54,76,371.4,8.7,Strength,Low,1,0.63
+870,17,Female,23.2,60,80,104,6.3,Aerobic,Low,1,0.88
+871,9,Male,28.6,114,81,292.4,8.9,Aerobic,Vigorous,3,0.69
+872,13,Female,16.1,83,93,265.8,8.1,Aerobic,Moderate,5,0.88
+873,10,Male,15.7,50,88,142.7,7.1,Team Sports,Vigorous,5,0.51
+874,7,Female,22.8,51,58,469.3,6.5,Team Sports,Low,2,0.57
+875,11,Female,28.9,69,90,422,1.4,Strength,Vigorous,4,0.68
+876,10,Male,18.9,110,57,192,8.9,Mixed,Low,3,0.55
+877,7,Female,27.8,70,63,202.4,4.8,Strength,Vigorous,2,0.8
+878,16,Male,20.2,117,82,112.8,6,Team Sports,Moderate,2,0.53
+879,16,Male,32.7,61,72,218.7,1.2,Aerobic,Moderate,5,0.93
+880,16,Male,32.9,71,70,333.8,9.4,Aerobic,Low,3,0.88
+881,8,Male,20.9,69,61,268.3,9.1,Aerobic,Vigorous,5,0.61
+882,14,Male,19.6,50,51,487.7,5.9,Aerobic,Low,4,0.74
+883,12,Female,23.2,79,62,122.4,6.2,Mixed,Moderate,5,0.73
+884,12,Female,19.8,73,53,336.6,7.3,Strength,Low,1,0.86
+885,16,Male,28.4,63,69,443.3,3.4,Strength,Moderate,5,0.7
+886,11,Female,31.5,85,99,292.3,3,Team Sports,Low,1,0.52
+887,13,Male,28.5,118,97,101.2,7.1,Strength,Vigorous,2,0.64
+888,9,Female,31.5,73,63,197.1,1.9,Mixed,Moderate,4,0.73
+889,13,Female,22.9,109,79,229.5,5.1,Mixed,Low,1,0.99
+890,9,Female,18.1,104,78,486.4,5.4,Mixed,Moderate,4,0.94
+891,13,Female,29.8,73,57,464.7,4.4,Aerobic,Vigorous,5,0.59
+892,14,Male,22.2,73,61,479.7,2.7,Team Sports,Moderate,5,0.86
+893,8,Male,28.4,103,90,430.3,4.2,Mixed,Vigorous,2,0.97
+894,8,Female,20.4,75,87,240.7,4,Strength,Moderate,5,0.5
+895,16,Female,16.6,115,75,462.4,5.5,Strength,Vigorous,1,0.86
+896,7,Male,34.9,87,99,492.7,7.1,Strength,Moderate,2,0.73
+897,15,Female,18.1,114,51,240,9.7,Mixed,Vigorous,4,0.84
+898,8,Male,34.8,100,89,204.2,2.3,Mixed,Low,2,0.8
+899,8,Male,34.5,84,63,318.8,8.9,Strength,Low,4,0.99
+900,10,Male,30.9,92,55,174.9,3.6,Mixed,Moderate,3,0.64
+901,10,Female,28.2,78,91,113,6.3,Strength,Vigorous,1,0.89
+902,7,Male,26.6,86,89,478.3,5.9,Aerobic,Low,1,0.62
+903,17,Female,32.3,107,80,470.3,6,Mixed,Moderate,4,0.72
+904,15,Male,20.8,103,66,165.1,7.5,Aerobic,Low,5,0.99
+905,11,Female,24.4,88,74,263.1,4.4,Aerobic,Vigorous,5,0.88
+906,10,Female,27.4,91,81,432.4,3.9,Mixed,Moderate,3,0.66
+907,11,Female,23.2,77,61,364.4,8.7,Strength,Vigorous,4,0.81
+908,6,Male,23.5,78,98,257.9,3,Team Sports,Vigorous,3,0.52
+909,10,Male,21.6,92,62,397.7,2.6,Aerobic,Vigorous,4,0.63
+910,14,Female,26.3,52,68,458.8,1.1,Mixed,Low,3,0.86
+911,17,Female,32,59,93,470.5,2.9,Aerobic,Moderate,4,0.79
+912,15,Female,19,108,97,251.5,5.7,Strength,Vigorous,1,0.73
+913,7,Male,33.7,63,74,169.4,5.8,Mixed,Low,3,0.85
+914,6,Male,28.8,96,80,465.1,3.3,Team Sports,Vigorous,3,0.7
+915,15,Male,31.5,91,86,137,1.7,Mixed,Low,4,0.51
+916,16,Male,26.1,81,74,388.7,7.7,Aerobic,Moderate,2,0.72
+917,14,Female,30.6,81,65,156.2,7.8,Mixed,Moderate,2,0.95
+918,15,Female,15.3,91,87,255.8,10,Mixed,Moderate,1,0.93
+919,14,Male,31.4,81,92,264.6,9.1,Aerobic,Moderate,5,0.7
+920,14,Male,15.8,75,98,163.5,9.3,Team Sports,Vigorous,5,0.51
+921,11,Female,32.8,50,72,469.1,8.2,Strength,Low,1,0.82
+922,13,Male,34.8,105,63,101.1,6.5,Mixed,Moderate,5,0.87
+923,16,Male,20.9,51,55,457.5,2.2,Team Sports,Vigorous,4,0.65
+924,6,Male,19.2,79,74,453.5,6.6,Strength,Moderate,2,0.74
+925,15,Male,30.3,101,72,226.8,1.5,Aerobic,Moderate,1,1
+926,9,Male,20.1,58,92,381.7,9,Team Sports,Moderate,4,0.79
+927,6,Male,32.3,71,61,201.1,5.3,Team Sports,Low,1,0.68
+928,13,Female,17.1,83,62,403.5,7.3,Mixed,Low,2,0.81
+929,6,Male,17.5,98,85,324.4,1.5,Aerobic,Low,5,0.59
+930,8,Male,34.6,50,88,220.1,5.8,Mixed,Moderate,4,0.6
+931,9,Female,28.5,102,83,260.1,3.7,Aerobic,Vigorous,2,0.96
+932,13,Female,31.9,89,55,376,3.6,Strength,Vigorous,1,0.62
+933,11,Female,21.5,94,87,462.4,4.5,Mixed,Vigorous,3,0.66
+934,15,Male,28.5,117,99,152.3,1,Aerobic,Moderate,4,0.77
+935,17,Female,26.9,58,89,328.5,5.2,Aerobic,Low,1,0.95
+936,12,Male,27.1,71,57,201.5,5.4,Team Sports,Vigorous,1,0.89
+937,13,Male,28.7,67,57,420.5,8.8,Mixed,Moderate,2,0.52
+938,7,Male,26.5,92,89,128.1,5,Mixed,Moderate,1,0.85
+939,15,Female,23.6,88,82,375.6,4.3,Strength,Vigorous,4,0.75
+940,16,Female,20.5,55,83,170,10,Aerobic,Vigorous,4,0.74
+941,13,Female,30.4,97,93,338.6,6.1,Team Sports,Moderate,1,0.85
+942,8,Female,19.5,56,64,434.3,5.3,Aerobic,Vigorous,2,0.6
+943,12,Female,28.8,118,85,402,5.5,Aerobic,Moderate,4,0.99
+944,8,Male,19.7,65,84,401.2,8.3,Aerobic,Vigorous,3,0.82
+945,12,Male,27.5,50,95,307.1,4.1,Mixed,Low,5,0.68
+946,16,Male,29.9,86,71,456.3,4.5,Aerobic,Moderate,2,0.8
+947,17,Male,19.4,86,72,335.2,7.8,Strength,Low,2,0.61
+948,7,Female,16.2,113,89,467,1.7,Team Sports,Vigorous,5,0.82
+949,15,Female,17.6,111,94,318.6,8.8,Team Sports,Moderate,5,0.51
+950,11,Male,27.1,110,71,302.4,4.9,Aerobic,Vigorous,4,0.67
+951,8,Female,32,82,54,188.9,6.2,Team Sports,Moderate,1,0.87
+952,8,Female,15.9,115,80,317.9,7.8,Aerobic,Vigorous,1,0.9
+953,14,Male,29.7,79,62,156.2,3.4,Mixed,Low,3,0.63
+954,12,Male,21.8,69,77,447.9,9,Team Sports,Low,1,0.77
+955,10,Female,24.6,109,69,370.4,9.8,Mixed,Vigorous,3,0.76
+956,17,Female,33.6,73,82,497.5,5.4,Mixed,Low,3,0.71
+957,15,Male,21.6,53,65,136.8,9.4,Strength,Low,2,0.61
+958,12,Male,24.3,86,78,196.3,1,Strength,Vigorous,2,0.85
+959,14,Male,15.3,53,72,450.9,9,Team Sports,Moderate,4,0.63
+960,6,Female,16.6,67,73,258.1,3.8,Aerobic,Vigorous,5,0.96
+961,12,Male,20.2,115,83,286.5,3.8,Aerobic,Moderate,5,0.76
+962,11,Male,15.6,97,56,444.3,3.1,Aerobic,Low,3,0.94
+963,15,Female,27.6,82,87,308.7,3.9,Aerobic,Low,5,0.65
+964,17,Female,23.5,107,86,177.4,2.9,Strength,Low,3,0.9
+965,14,Female,26,77,53,456.8,9.2,Aerobic,Low,5,0.56
+966,6,Female,18.5,84,83,112.4,9.1,Aerobic,Low,4,0.88
+967,9,Female,20.9,59,91,458.2,1.9,Mixed,Moderate,2,0.69
+968,14,Male,28.3,114,71,120.2,2.3,Aerobic,Moderate,2,0.73
+969,9,Male,34.3,91,54,366.3,8.8,Aerobic,Moderate,3,0.58
+970,15,Female,16,58,99,128.7,4.6,Strength,Vigorous,5,0.51
+971,8,Female,32.8,109,91,382.5,2.5,Team Sports,Low,1,0.83
+972,14,Female,26.5,64,72,113.6,5.6,Mixed,Low,4,0.79
+973,7,Female,26.3,106,64,437,4.8,Mixed,Low,5,0.81
+974,9,Female,25,118,80,286.4,3,Team Sports,Vigorous,1,0.63
+975,11,Male,16.4,71,58,137.4,7.5,Mixed,Vigorous,4,0.62
+976,7,Male,16.8,113,92,382.7,6.7,Aerobic,Vigorous,4,0.92
+977,13,Male,27,90,74,295.7,1.9,Aerobic,Low,2,0.88
+978,13,Male,21.8,105,74,176.4,9.3,Team Sports,Moderate,3,0.67
+979,6,Female,33.3,72,98,106.3,6,Strength,Vigorous,5,0.82
+980,17,Male,23.1,74,70,267.2,3.3,Strength,Vigorous,4,0.91
+981,8,Female,17.9,55,58,134.3,2.9,Mixed,Moderate,5,0.94
+982,15,Female,29.3,83,97,137.7,2.2,Strength,Vigorous,4,0.5
+983,14,Female,20.9,112,87,206.9,4.8,Strength,Moderate,2,0.91
+984,10,Male,25.5,58,71,352.2,2.2,Strength,Low,3,0.68
+985,11,Female,29,109,92,312,4.7,Strength,Moderate,1,0.86
+986,9,Male,33,98,72,127.6,2.3,Strength,Moderate,1,0.69
+987,15,Male,30.8,100,98,487.4,6.9,Strength,Low,2,0.8
+988,7,Female,28.5,109,53,454.9,8.1,Strength,Vigorous,4,0.82
+989,16,Female,28.6,119,78,203.7,5.9,Mixed,Low,2,0.7
+990,13,Female,33.9,86,64,148.9,7.1,Aerobic,Vigorous,3,0.76
+991,16,Male,20.9,80,50,477,9.4,Strength,Vigorous,1,0.86
+992,11,Female,15,90,79,284.5,6.7,Aerobic,Moderate,5,0.74
+993,10,Male,20.4,111,78,224.5,4.3,Team Sports,Low,1,0.51
+994,14,Female,19.4,107,69,296.1,5,Aerobic,Moderate,3,0.51
+995,6,Female,28.2,63,82,409.1,8.7,Team Sports,Low,4,0.83
+996,10,Male,27.7,85,90,167.4,2.2,Mixed,Low,2,0.92
+997,11,Male,26.9,85,93,407,3.9,Aerobic,Moderate,1,0.89
+998,10,Male,15.3,57,85,399.8,6.2,Team Sports,Vigorous,1,0.66
+999,11,Male,29.6,75,71,315.7,7.1,Aerobic,Vigorous,5,0.74
+1000,11,Male,21.5,85,62,446.3,7.9,Mixed,Low,2,0.62
+1001,12,Male,28.3,97,56,152.9,3.9,Aerobic,Vigorous,5,0.99
+1002,9,Female,26.1,77,57,338.2,2.3,Team Sports,Moderate,5,0.63
+1003,16,Female,21.9,117,77,279.7,9.6,Strength,Moderate,4,0.71
+1004,13,Male,17.7,111,94,268.9,1.7,Strength,Moderate,1,0.84
+1005,12,Female,16.9,100,92,201,1.9,Strength,Low,2,0.94
+1006,14,Male,31.6,91,58,248.9,5.5,Mixed,Low,4,0.53
+1007,12,Female,33.4,78,74,143.3,8.4,Strength,Vigorous,4,0.65
+1008,8,Female,28,59,65,200.6,8,Mixed,Moderate,4,0.78
+1009,8,Male,17.1,88,59,208.8,9.4,Strength,Moderate,3,0.81
+1010,13,Male,23,50,60,388.3,2.3,Mixed,Low,3,0.54
+1011,10,Male,29.6,88,80,119.4,4.4,Mixed,Low,4,0.83
+1012,9,Female,30.6,70,61,360.5,3.5,Aerobic,Low,3,0.76
+1013,13,Male,17.4,114,80,188.6,8.7,Strength,Moderate,2,0.91
+1014,11,Female,15,64,63,132.7,5.4,Aerobic,Moderate,1,0.61
+1015,7,Male,29.2,53,93,220.3,1.2,Team Sports,Vigorous,2,0.6
+1016,9,Female,22.1,109,81,189.8,7.4,Strength,Moderate,1,0.9
+1017,17,Female,20.1,110,99,320.8,4.5,Strength,Vigorous,3,0.85
+1018,16,Male,15.3,69,66,243,5.8,Strength,Vigorous,2,0.9
+1019,9,Female,25.8,59,84,486.4,9,Strength,Moderate,5,0.89
+1020,11,Female,32,83,50,485.4,3.3,Aerobic,Vigorous,4,0.55
+1021,11,Male,34.2,97,78,277.5,3.2,Aerobic,Vigorous,1,0.64
+1022,6,Female,26.3,82,53,418,3.4,Mixed,Low,1,0.63
+1023,13,Male,25.3,110,72,105.3,4,Aerobic,Moderate,5,0.97
+1024,11,Male,16.7,59,77,319.1,2,Mixed,Vigorous,5,0.74
+1025,8,Male,26,103,65,397.3,7.3,Team Sports,Vigorous,4,0.56
+1026,14,Male,22.6,114,61,186.8,2.9,Aerobic,Vigorous,3,0.64
+1027,7,Female,27.1,50,70,124.5,9.3,Mixed,Moderate,2,0.94
+1028,16,Female,22.8,54,94,162.4,2.9,Strength,Low,2,0.92
+1029,13,Female,19.8,64,66,276.7,3.3,Team Sports,Low,2,0.95
+1030,15,Male,16.9,77,89,302.5,3.7,Mixed,Moderate,3,0.69
+1031,8,Female,21.3,72,62,252.4,7.9,Team Sports,Moderate,4,0.82
+1032,17,Female,16.9,66,81,276,4.8,Strength,Moderate,2,0.64
+1033,10,Male,18.5,62,86,288.1,8.4,Strength,Moderate,1,0.59
+1034,11,Male,34.7,63,99,407.8,8.1,Mixed,Low,1,0.51
+1035,15,Female,23.9,60,64,142.1,9.4,Mixed,Vigorous,1,0.61
+1036,11,Male,25.6,77,61,407.6,7.8,Strength,Vigorous,5,0.8
+1037,9,Male,32.5,91,98,375.5,1.5,Mixed,Moderate,5,0.95
+1038,8,Male,34.9,110,64,396.7,8.5,Strength,Moderate,3,0.57
+1039,9,Male,26.7,113,83,393.8,9.4,Aerobic,Vigorous,2,0.96
+1040,6,Female,31.2,80,55,288.2,9.9,Mixed,Low,5,0.67
+1041,9,Male,21.5,59,66,184.6,2.1,Team Sports,Moderate,1,0.71
+1042,6,Male,21.1,57,97,314.7,6.5,Strength,Moderate,5,0.68
+1043,17,Male,23.1,70,98,483.2,2.8,Aerobic,Low,1,0.7
+1044,6,Male,28.5,108,69,335.4,3.4,Mixed,Low,2,0.63
+1045,15,Male,28.6,99,58,104.4,7.7,Strength,Low,3,0.85
+1046,11,Male,21.3,118,54,123.9,9.8,Aerobic,Moderate,4,0.88
+1047,10,Male,17.7,119,72,497.1,6.4,Mixed,Low,4,0.91
+1048,16,Male,27.6,79,82,128.8,8.7,Strength,Moderate,1,0.67
+1049,9,Female,17.6,66,87,118.4,1.1,Strength,Moderate,5,0.88
+1050,16,Male,26.6,69,63,241.2,1.3,Strength,Low,5,0.82
+1051,8,Female,28.9,97,66,487.7,6.4,Mixed,Vigorous,1,0.98
+1052,6,Male,29,51,68,227.5,4.5,Aerobic,Low,2,0.71
+1053,11,Male,30.1,86,82,264,9,Strength,Vigorous,1,1
+1054,7,Male,32.5,50,50,353.6,3.7,Aerobic,Low,2,0.87
+1055,13,Male,25,53,62,109.6,4.9,Aerobic,Low,3,0.89
+1056,15,Female,29.6,103,95,459.1,5.8,Team Sports,Moderate,3,0.51
+1057,10,Male,27.4,74,76,307.8,3.5,Aerobic,Moderate,1,0.75
+1058,12,Male,18.7,52,55,286.7,9.2,Aerobic,Moderate,3,0.76
+1059,15,Female,15.5,58,55,444.3,5.2,Aerobic,Moderate,5,0.52
+1060,17,Female,20.7,83,82,481.2,4.8,Aerobic,Moderate,2,0.66
+1061,7,Male,23.9,92,79,269.4,8.6,Aerobic,Moderate,4,0.98
+1062,13,Female,27.3,71,95,169,3.8,Mixed,Moderate,4,0.71
+1063,7,Female,32,119,84,426.3,8.4,Team Sports,Vigorous,3,0.59
+1064,9,Female,18.9,51,72,261.3,2.1,Strength,Vigorous,2,0.76
+1065,6,Male,17.5,115,59,474.2,2.6,Team Sports,Moderate,5,0.52
+1066,10,Male,34.3,81,68,480,9.6,Team Sports,Vigorous,4,0.76
+1067,14,Male,17.2,65,77,145.9,8.6,Strength,Low,5,0.8
+1068,6,Female,24.6,50,72,482.6,4.5,Aerobic,Vigorous,5,0.68
+1069,14,Male,26.7,97,53,247.3,6.7,Strength,Moderate,4,0.88
+1070,16,Female,25.8,99,69,358.5,9.5,Aerobic,Vigorous,4,0.57
+1071,13,Male,16.7,62,68,113.9,2.9,Strength,Low,3,0.94
+1072,11,Male,16.1,64,91,455.6,1.5,Mixed,Vigorous,2,0.98
+1073,12,Female,17.1,102,76,356.6,5.8,Team Sports,Moderate,1,0.5
+1074,8,Male,26.7,93,83,357.4,2.3,Aerobic,Low,2,0.92
+1075,6,Female,25.9,57,53,460.9,2.7,Team Sports,Low,1,0.75
+1076,10,Female,19.7,95,87,303.3,9,Aerobic,Vigorous,4,0.73
+1077,17,Male,27.8,118,56,264.2,1.1,Strength,Low,5,0.62
+1078,17,Female,31.4,68,97,446.5,8.4,Strength,Low,2,0.72
+1079,7,Male,15.8,87,56,397,5.7,Strength,Low,5,0.98
+1080,10,Male,25,60,99,479.6,6,Mixed,Moderate,2,0.61
+1081,13,Female,28.8,92,75,476,7,Strength,Low,2,0.59
+1082,16,Male,20,69,75,252.9,4.9,Strength,Vigorous,5,0.62
+1083,14,Female,21.2,69,68,278.8,2,Mixed,Vigorous,3,0.78
+1084,7,Male,27.3,70,58,202.4,1.9,Team Sports,Low,4,0.97
+1085,17,Male,33,106,69,364.3,7.8,Team Sports,Vigorous,3,0.79
+1086,8,Male,31.2,99,91,245.8,3,Aerobic,Low,3,0.62
+1087,8,Male,26.7,75,94,414.4,1.3,Team Sports,Vigorous,2,0.72
+1088,6,Male,29.6,79,99,148.6,9.8,Aerobic,Low,4,0.7
+1089,13,Female,22.3,80,65,146.6,9.8,Aerobic,Low,2,0.52
+1090,11,Female,27.8,91,66,181.8,4.4,Team Sports,Low,1,0.76
+1091,17,Female,24.3,117,71,133.7,1.2,Team Sports,Moderate,2,0.56
+1092,13,Female,18.8,110,62,348,7.5,Mixed,Vigorous,5,0.92
+1093,16,Female,29,110,61,158.9,8.5,Aerobic,Low,2,0.77
+1094,14,Female,26.1,119,59,164,2.1,Team Sports,Moderate,1,0.92
+1095,10,Male,22.2,117,50,105.7,2.2,Team Sports,Moderate,2,0.98
+1096,17,Male,33.2,66,81,412.8,8.4,Mixed,Low,1,0.97
+1097,8,Female,15.4,68,79,424.9,9.3,Team Sports,Low,4,0.55
+1098,10,Female,21.3,100,57,164.8,8.1,Strength,Low,2,0.97
+1099,10,Male,16.1,119,70,395.8,2.8,Strength,Low,1,0.9
+1100,10,Male,30.3,112,71,273.4,4.7,Aerobic,Low,4,0.89
+1101,8,Male,29,79,67,195.8,6.4,Mixed,Vigorous,5,0.55
+1102,16,Female,21.6,74,51,348.6,2.4,Team Sports,Low,3,0.59
+1103,15,Female,28.5,75,97,171.4,2.9,Aerobic,Low,1,0.99
+1104,9,Female,22.9,105,93,402.8,3.5,Team Sports,Vigorous,5,0.61
+1105,14,Male,30.1,71,58,119,5.6,Strength,Moderate,4,0.58
+1106,15,Male,24.1,68,52,483.7,5.6,Team Sports,Vigorous,5,0.68
+1107,14,Female,23.2,80,75,128.8,8.3,Team Sports,Moderate,2,0.96
+1108,7,Female,33.7,75,70,331.8,7.8,Team Sports,Moderate,3,0.74
+1109,13,Male,20,91,79,460.9,9.2,Strength,Vigorous,1,0.96
+1110,13,Male,17.4,90,77,104.8,8.5,Strength,Low,4,0.67
+1111,12,Male,26.7,72,85,299.4,3.3,Mixed,Moderate,3,0.61
+1112,13,Male,34.4,96,75,240,4,Strength,Low,4,0.75
+1113,8,Female,22.6,62,83,332.1,5.5,Aerobic,Vigorous,5,0.81
+1114,11,Male,16.2,115,57,190.2,1.1,Team Sports,Moderate,4,0.7
+1115,6,Male,21.8,115,59,126,9.1,Strength,Low,4,0.67
+1116,12,Male,25.1,65,97,350.4,1.4,Aerobic,Moderate,5,0.61
+1117,6,Female,18.2,77,92,266.7,3.9,Strength,Moderate,5,0.64
+1118,14,Female,28.2,84,99,349,6.1,Team Sports,Vigorous,3,0.84
+1119,6,Male,35,90,63,184.2,5.7,Aerobic,Low,1,0.68
+1120,6,Male,24,80,89,235.5,6.9,Strength,Low,5,0.54
+1121,12,Male,22.1,81,64,324.7,5.7,Strength,Moderate,3,0.57
+1122,7,Female,23,103,66,337.2,3.1,Aerobic,Low,4,0.69
+1123,10,Female,17.3,108,67,248.9,2.8,Mixed,Moderate,4,0.96
+1124,13,Female,32.7,90,81,212,9.2,Aerobic,Vigorous,2,0.69
+1125,13,Male,23.3,115,87,209.5,3.4,Aerobic,Vigorous,5,0.53
+1126,8,Female,22.7,103,72,169.9,3.5,Aerobic,Low,3,0.71
+1127,12,Male,28.2,89,95,230.2,4.7,Aerobic,Vigorous,3,0.83
+1128,8,Male,23.8,77,72,179.8,2.3,Strength,Vigorous,1,0.8
+1129,11,Male,28,86,84,353.5,5.6,Aerobic,Low,3,0.64
+1130,11,Female,16.2,114,88,327.6,7,Aerobic,Moderate,5,0.84
+1131,8,Male,31.3,104,64,253,8.1,Team Sports,Vigorous,3,0.82
+1132,12,Female,33.8,53,73,230.3,7.4,Strength,Low,2,0.59
+1133,8,Female,28,59,77,195,2.3,Team Sports,Low,4,0.58
+1134,13,Male,34.1,96,65,314.2,5.1,Strength,Low,4,0.77
+1135,15,Male,18,63,65,467.6,1.3,Mixed,Vigorous,3,0.83
+1136,9,Female,24.5,87,89,374.3,1.2,Mixed,Vigorous,3,0.98
+1137,6,Male,27,61,88,397.8,5,Strength,Moderate,3,0.71
+1138,9,Female,26.6,94,55,433.8,3.3,Mixed,Moderate,3,0.88
+1139,12,Male,23,66,51,240.7,7.2,Mixed,Moderate,2,0.56
+1140,16,Female,21.8,84,62,125.2,7.5,Strength,Moderate,5,0.94
+1141,9,Female,17.5,115,93,349,9.1,Aerobic,Moderate,2,0.82
+1142,11,Female,22.8,90,96,175.5,7.8,Team Sports,Moderate,2,0.81
+1143,14,Female,18.3,116,58,327.6,1.4,Strength,Low,2,0.57
+1144,6,Male,29.7,78,83,395.8,4.3,Strength,Moderate,4,0.52
+1145,10,Male,19.2,67,66,413.5,3.5,Strength,Vigorous,2,0.85
+1146,16,Female,16.2,69,76,220.7,4.5,Team Sports,Moderate,3,0.56
+1147,12,Female,26,63,78,305,2.4,Strength,Vigorous,2,0.56
+1148,6,Male,26.9,83,86,348.4,1.9,Team Sports,Moderate,3,0.59
+1149,9,Male,32.4,98,92,427.8,5.7,Team Sports,Low,5,0.55
+1150,11,Male,26.5,103,71,404.6,7.5,Mixed,Low,4,0.81
+1151,7,Male,21.9,80,73,495.2,7.3,Aerobic,Vigorous,5,0.71
+1152,15,Male,31.1,107,56,103.2,5.1,Mixed,Moderate,5,0.63
+1153,10,Male,25.8,91,83,275,5.7,Strength,Low,4,0.72
+1154,16,Female,16.6,107,97,202.4,5.6,Strength,Low,3,0.92
+1155,15,Male,26.3,79,61,148,7.2,Team Sports,Moderate,3,0.96
+1156,6,Male,33.2,74,72,464.6,1.4,Mixed,Vigorous,3,0.74
+1157,11,Female,22.9,112,64,499.2,7.4,Team Sports,Vigorous,4,0.78
+1158,11,Male,20.9,68,82,172.2,6.2,Mixed,Vigorous,2,0.63
+1159,9,Male,17.9,57,62,115.4,2.8,Mixed,Low,1,0.76
+1160,13,Male,18,52,72,210,1.4,Mixed,Moderate,2,0.87
+1161,9,Male,23.7,116,87,433.9,2,Mixed,Low,2,0.75
+1162,13,Male,26.9,66,81,217.6,5.7,Mixed,Low,5,0.65
+1163,13,Female,16.6,63,94,122.8,7.8,Aerobic,Low,1,0.79
+1164,10,Male,33.8,58,99,121,4,Strength,Low,3,0.97
+1165,9,Female,30.1,111,84,271,4.4,Mixed,Moderate,2,0.94
+1166,17,Female,26.7,70,50,472.7,9.4,Mixed,Low,4,0.88
+1167,7,Male,31.6,86,96,214.4,2.9,Team Sports,Low,2,0.64
+1168,16,Female,16.6,60,94,270.9,1.9,Strength,Vigorous,3,0.62
+1169,8,Male,24.5,69,54,140.8,4.1,Strength,Low,2,0.92
+1170,8,Female,27.6,84,62,297.4,7.7,Strength,Moderate,5,0.59
+1171,9,Female,31.6,102,54,378.6,6.6,Mixed,Low,5,0.8
+1172,9,Male,30.7,96,81,208.5,4.7,Team Sports,Moderate,2,0.72
+1173,15,Male,20.5,101,70,218.7,9.7,Strength,Moderate,5,0.73
+1174,16,Male,33.8,57,73,436.8,7.6,Team Sports,Moderate,4,0.73
+1175,16,Male,17.5,53,67,104.1,1.6,Aerobic,Vigorous,1,0.95
+1176,10,Male,32.5,76,70,354.6,7.7,Aerobic,Vigorous,2,0.54
+1177,9,Female,34.4,93,59,257.6,1.2,Team Sports,Low,4,0.89
+1178,16,Female,18.5,89,73,219.4,6.9,Mixed,Low,4,0.92
+1179,15,Female,29.4,96,89,363,2.9,Strength,Low,4,0.97
+1180,13,Female,15.8,93,96,433.9,7.3,Aerobic,Moderate,3,0.73
+1181,11,Female,23.1,97,70,323.4,3.8,Aerobic,Moderate,2,0.75
+1182,11,Female,25.3,101,74,112.4,8.9,Team Sports,Moderate,2,0.98
+1183,13,Female,26.6,117,72,284.6,4,Mixed,Low,2,0.73
+1184,12,Male,33.7,60,71,285.1,6.6,Team Sports,Low,1,0.75
+1185,15,Male,28.4,53,53,317.5,3.6,Team Sports,Low,4,0.67
+1186,16,Female,24.6,97,83,368.4,9.3,Team Sports,Low,2,0.52
+1187,17,Female,31.2,75,55,107.7,8,Team Sports,Vigorous,5,0.72
+1188,15,Male,34,88,77,300.8,3.2,Team Sports,Vigorous,3,0.83
+1189,13,Male,15.4,107,80,335.3,9.5,Mixed,Vigorous,1,0.84
+1190,7,Male,34.7,68,84,237.3,4.2,Team Sports,Low,3,0.5
+1191,14,Male,16.7,107,88,367.3,6.9,Mixed,Vigorous,4,0.9
+1192,6,Female,31.3,77,91,191.3,7.7,Strength,Vigorous,5,0.75
+1193,13,Male,20.6,115,72,226.9,1.2,Strength,Low,4,0.76
+1194,17,Female,17.6,59,55,485.1,9.6,Strength,Vigorous,2,0.98
+1195,16,Female,23.8,107,65,239.2,4.1,Strength,Low,3,0.64
+1196,17,Female,27.9,63,51,238.6,2.7,Aerobic,Low,5,0.88
+1197,17,Male,22.6,64,73,338.3,8.7,Mixed,Low,3,0.79
+1198,9,Male,16.1,82,66,488.4,7.3,Strength,Moderate,1,0.85
+1199,9,Female,27,66,94,493.2,1.8,Aerobic,Low,5,0.71
+1200,10,Female,33,73,50,331.9,2.1,Mixed,Vigorous,1,0.64
+1201,13,Female,22.7,79,55,100.4,7.4,Aerobic,Vigorous,5,0.77
+1202,10,Male,19.3,111,54,460.3,1.7,Aerobic,Low,2,0.69
+1203,13,Female,23.9,62,94,328.1,9.3,Team Sports,Moderate,3,0.61
+1204,15,Male,16,111,99,246.4,7.7,Aerobic,Moderate,3,0.92
+1205,6,Female,31.4,96,78,431.7,4,Aerobic,Moderate,4,0.74
+1206,17,Female,31.5,65,61,259.9,4.3,Mixed,Vigorous,5,0.92
+1207,15,Female,26.8,115,88,113.6,5.6,Aerobic,Moderate,5,0.74
+1208,14,Male,22.1,92,96,428.4,4.2,Team Sports,Moderate,1,0.78
+1209,11,Male,31,57,52,318.3,8.1,Strength,Low,5,1
+1210,8,Female,26.1,52,97,235.3,9.8,Strength,Moderate,3,0.98
+1211,13,Male,31.5,61,50,200.4,6.3,Mixed,Moderate,5,0.64
+1212,14,Female,27.6,65,76,337.5,5,Mixed,Moderate,4,0.93
+1213,11,Male,30.7,108,97,183.2,3,Aerobic,Low,4,0.7
+1214,16,Male,27,98,73,229.5,6.9,Mixed,Low,3,0.54
+1215,12,Male,23.3,112,93,354.6,7.2,Aerobic,Moderate,3,0.79
+1216,6,Female,34.2,111,68,452.6,7.2,Mixed,Vigorous,3,0.99
+1217,10,Male,25.8,98,57,313.2,1.2,Strength,Vigorous,5,0.99
+1218,10,Male,27.1,100,93,403.6,9.1,Strength,Low,5,0.56
+1219,15,Female,19.4,82,96,405.2,4,Strength,Moderate,2,0.89
+1220,9,Female,27.5,79,51,365.7,7.7,Strength,Vigorous,1,0.9
+1221,11,Female,26.4,108,79,198.3,7.8,Aerobic,Moderate,5,0.68
+1222,12,Female,18.7,64,79,446.7,6.9,Aerobic,Low,2,0.83
+1223,14,Male,16.2,72,98,274.5,4.6,Aerobic,Vigorous,2,0.74
+1224,6,Male,27.1,94,88,117.7,6.5,Strength,Low,4,0.61
+1225,11,Male,30.3,111,94,197.8,1.4,Team Sports,Moderate,5,0.88
+1226,12,Male,25.5,64,81,406.2,7.9,Strength,Low,2,0.63
+1227,8,Male,19.5,95,50,127.7,1.9,Strength,Low,4,0.67
+1228,13,Female,28.3,113,87,158.9,4.6,Team Sports,Low,1,0.6
+1229,10,Male,16.6,95,62,377.7,1.9,Team Sports,Low,4,0.86
+1230,14,Male,23.8,105,60,457,8.5,Mixed,Vigorous,1,0.73
+1231,10,Male,18.3,93,59,353.5,6,Strength,Moderate,3,0.72
+1232,14,Female,18.7,78,97,188.9,7.2,Team Sports,Vigorous,3,0.8
+1233,15,Female,19,111,75,121.4,7.1,Mixed,Moderate,4,0.58
+1234,9,Male,22.7,101,69,346.1,8.6,Team Sports,Moderate,3,0.95
+1235,14,Female,16,103,66,119,2.2,Team Sports,Moderate,5,0.73
+1236,10,Female,23,106,66,345.1,6.9,Mixed,Moderate,4,0.68
+1237,15,Female,25.2,115,53,190.2,6.2,Strength,Moderate,2,0.56
+1238,14,Female,24.7,71,54,461.9,1.3,Mixed,Vigorous,5,0.58
+1239,8,Female,22.7,69,72,290,2.8,Strength,Moderate,4,0.96
+1240,9,Female,31.8,82,95,189.6,3.4,Team Sports,Low,1,0.73
+1241,14,Female,17.9,74,59,441.3,1.7,Mixed,Vigorous,3,0.86
+1242,15,Male,25.1,95,95,201.6,4.2,Aerobic,Vigorous,3,0.54
+1243,16,Male,16.2,106,77,222.6,1.2,Team Sports,Moderate,3,0.82
+1244,11,Female,16.4,54,82,433.7,6,Mixed,Low,4,0.96
+1245,7,Male,26.5,104,92,223.5,2.9,Team Sports,Low,5,0.65
+1246,12,Male,26.3,110,75,264.1,3.6,Mixed,Moderate,1,0.79
+1247,7,Female,32.6,57,99,239.1,9.2,Strength,Moderate,3,0.97
+1248,16,Male,26.2,65,97,146.6,5.5,Aerobic,Low,5,0.86
+1249,7,Female,34.2,97,78,115.6,3.4,Team Sports,Vigorous,2,0.53
+1250,16,Female,16,110,76,389.8,6.4,Aerobic,Vigorous,2,0.69
+1251,6,Female,17,64,67,358.1,2.8,Strength,Moderate,1,0.54
+1252,16,Male,15.9,114,89,212.9,1.7,Mixed,Vigorous,3,0.93
+1253,16,Male,18.7,71,59,218.2,1.2,Aerobic,Vigorous,2,0.81
+1254,17,Male,25.8,52,91,478,9.6,Mixed,Low,5,0.98
+1255,16,Male,27.9,103,54,495.1,7.5,Strength,Vigorous,5,0.51
+1256,8,Female,15.9,63,59,289.4,8.2,Team Sports,Low,2,0.71
+1257,11,Female,33.9,85,99,421,9.8,Strength,Moderate,3,0.55
+1258,13,Male,31.8,116,70,394.7,9.4,Aerobic,Moderate,1,0.68
+1259,14,Female,20.9,59,73,218.9,7.6,Aerobic,Low,3,0.58
+1260,12,Female,16.5,98,87,123.4,7.2,Aerobic,Low,4,0.66
+1261,9,Male,18.4,114,52,157,4,Mixed,Moderate,2,0.91
+1262,11,Female,17.5,106,89,435.3,1.9,Team Sports,Low,4,0.58
+1263,10,Male,17.5,76,80,392.5,6.2,Aerobic,Moderate,2,0.74
+1264,13,Female,25.4,54,90,365.7,6.2,Aerobic,Moderate,1,0.96
+1265,6,Male,19.9,106,86,152.3,9.6,Aerobic,Moderate,3,1
+1266,6,Female,22.2,64,51,356,5,Strength,Moderate,3,0.63
+1267,16,Female,34.8,79,51,408.9,7.2,Aerobic,Moderate,2,0.97
+1268,11,Male,28.7,69,88,444.2,6.2,Strength,Moderate,5,0.63
+1269,15,Male,34,86,98,105.3,2.6,Aerobic,Vigorous,4,0.71
+1270,17,Male,17.9,52,91,373.8,6.3,Strength,Vigorous,3,0.94
+1271,7,Male,22.6,90,93,107.6,5.9,Mixed,Moderate,3,0.89
+1272,10,Female,26.1,88,83,382.7,5.4,Mixed,Vigorous,2,0.93
+1273,6,Female,16.5,75,91,354.2,5.6,Strength,Low,5,0.9
+1274,12,Male,15.1,51,69,159.3,2.5,Team Sports,Low,4,0.62
+1275,6,Female,28.4,72,82,406.4,5.2,Team Sports,Moderate,5,0.78
+1276,9,Male,27.8,72,53,127.3,6.5,Strength,Vigorous,5,0.69
+1277,14,Male,23.2,65,94,430.6,5.4,Mixed,Low,2,0.73
+1278,6,Female,24.8,58,93,204.8,5.4,Strength,Low,5,0.58
+1279,9,Female,23.3,62,60,375.5,1.7,Team Sports,Low,4,0.66
+1280,11,Male,15.5,77,91,469.5,2.7,Strength,Low,1,0.93
+1281,11,Male,21.7,76,96,235.9,3.9,Mixed,Vigorous,1,0.95
+1282,17,Male,18.5,100,54,301.2,4.8,Team Sports,Low,4,0.81
+1283,13,Female,17,113,74,285.2,6.3,Team Sports,Low,2,0.75
+1284,6,Female,34.1,101,98,163,8.8,Aerobic,Low,3,0.86
+1285,12,Female,27,87,86,336.1,2.4,Aerobic,Moderate,2,0.8
+1286,6,Female,29.6,114,83,397.2,1.1,Team Sports,Low,4,0.99
+1287,12,Male,21.3,67,58,466.7,5,Team Sports,Low,5,0.6
+1288,8,Male,22.9,112,55,440.3,4.9,Strength,Vigorous,1,0.72
+1289,16,Male,19.7,100,67,304,6,Mixed,Low,5,0.96
+1290,13,Male,16.9,58,63,387.6,8.5,Team Sports,Low,2,0.96
+1291,8,Male,18.6,62,68,420.3,8.2,Mixed,Low,4,0.75
+1292,6,Male,31,89,63,297.4,1.9,Team Sports,Moderate,1,0.57
+1293,13,Female,28.6,104,89,146.2,9.4,Mixed,Vigorous,4,0.91
+1294,8,Female,25.9,92,66,275.2,2,Aerobic,Vigorous,1,0.79
+1295,7,Male,24.5,93,84,437,6.7,Team Sports,Moderate,1,0.89
+1296,6,Male,33.4,117,78,338.7,7.1,Strength,Moderate,1,0.73
+1297,8,Female,16.5,82,91,389.8,7.1,Mixed,Vigorous,2,0.6
+1298,7,Female,20.6,73,66,174.1,3.4,Team Sports,Low,4,0.51
+1299,7,Female,22,85,92,485.7,4,Aerobic,Vigorous,3,0.78
+1300,11,Female,30.6,59,57,261.6,5.9,Aerobic,Moderate,3,0.58
+1301,17,Male,34.9,69,50,361.5,2.8,Aerobic,Low,3,0.59
+1302,6,Male,19.8,61,94,107.5,1.2,Aerobic,Vigorous,4,0.72
+1303,7,Male,32.5,111,85,150.9,6.1,Team Sports,Low,5,0.72
+1304,11,Male,31.6,67,56,412.8,5.2,Strength,Low,4,0.64
+1305,8,Male,19.5,112,95,487.2,6.9,Mixed,Moderate,1,0.57
+1306,9,Female,23,74,54,228,2.3,Strength,Vigorous,5,0.97
+1307,6,Male,23.2,61,73,114.9,8.6,Mixed,Moderate,1,0.57
+1308,13,Female,34.6,70,77,244.3,2.3,Strength,Vigorous,1,0.68
+1309,12,Male,18.6,74,92,107,9,Team Sports,Vigorous,4,0.65
+1310,12,Male,31,60,66,176.9,5,Team Sports,Low,3,0.93
+1311,8,Male,21.7,113,86,401,5.9,Mixed,Low,5,0.71
+1312,15,Male,29.6,99,69,474.8,9.1,Team Sports,Low,2,0.56
+1313,15,Male,23.4,111,52,135,3.7,Mixed,Moderate,3,0.51
+1314,8,Female,26.6,98,86,323.2,2.6,Strength,Low,2,0.86
+1315,7,Female,31.7,63,75,201.6,5,Team Sports,Moderate,4,0.86
+1316,17,Female,31.1,50,64,155.6,3.2,Team Sports,Low,5,0.71
+1317,6,Male,32.3,74,97,187.6,5.8,Mixed,Moderate,4,0.56
+1318,12,Male,16.2,108,57,331.1,3.5,Mixed,Vigorous,2,0.69
+1319,12,Female,28.8,118,62,126.1,8.8,Mixed,Moderate,1,0.79
+1320,17,Male,17.8,54,97,273.7,6.5,Mixed,Moderate,4,0.85
+1321,7,Male,23.3,68,52,154.1,1,Aerobic,Moderate,5,0.54
+1322,12,Female,26,72,50,209.1,8.2,Mixed,Vigorous,4,0.78
+1323,13,Male,23.1,58,58,176.3,4,Aerobic,Moderate,3,0.64
+1324,6,Female,25.4,99,80,453.2,3.9,Strength,Vigorous,4,0.81
+1325,14,Male,34.9,65,90,383.2,4.4,Mixed,Low,2,0.82
+1326,12,Female,17.7,82,75,447.4,6.7,Aerobic,Low,4,0.96
+1327,8,Male,28.5,51,66,253.4,5,Aerobic,Vigorous,5,0.71
+1328,13,Male,22.9,63,83,225.4,6.7,Aerobic,Moderate,4,0.77
+1329,12,Female,17.7,50,58,252.2,2.3,Team Sports,Low,4,0.63
+1330,16,Male,18.2,107,62,107.4,9.7,Aerobic,Moderate,5,0.64
+1331,13,Male,34,65,54,389.9,7.6,Mixed,Moderate,4,0.52
+1332,11,Female,32.6,96,90,239.9,3.3,Mixed,Vigorous,5,0.64
+1333,14,Male,33.1,93,62,225.3,7.5,Mixed,Low,2,0.53
+1334,10,Female,34.8,63,50,339.3,6.2,Aerobic,Vigorous,5,0.98
+1335,8,Male,19.2,73,74,274.5,2,Aerobic,Vigorous,2,0.81
+1336,8,Male,22.1,104,96,492.3,2.6,Team Sports,Vigorous,2,0.59
+1337,6,Male,28.4,64,53,242.5,1.4,Strength,Vigorous,5,0.56
+1338,17,Male,24.7,83,85,345.6,8.3,Team Sports,Moderate,4,0.69
+1339,13,Female,23.4,51,59,224.7,6,Mixed,Low,3,0.65
+1340,7,Male,22.2,76,77,496.2,3.9,Mixed,Low,5,0.64
+1341,8,Female,26.9,72,55,278,2.1,Mixed,Low,4,0.73
+1342,13,Male,26.5,117,76,353.7,5.4,Team Sports,Moderate,2,0.96
+1343,13,Male,18.2,63,61,150.7,5.7,Mixed,Moderate,1,0.78
+1344,16,Male,24.4,112,97,393.2,7.3,Mixed,Vigorous,3,0.76
+1345,9,Male,26.1,114,52,207.7,9.7,Mixed,Vigorous,4,0.9
+1346,9,Female,26.4,117,95,279.4,4.9,Aerobic,Vigorous,3,0.5
+1347,10,Female,19.2,112,82,453.3,4.7,Strength,Vigorous,1,0.6
+1348,11,Female,29.8,113,59,488.2,4.3,Aerobic,Low,1,0.75
+1349,10,Female,15.5,81,80,269.8,8.4,Aerobic,Vigorous,1,0.85
+1350,12,Male,22.1,62,64,433.9,2.4,Strength,Moderate,5,0.74
+1351,7,Female,30.6,115,56,121.3,4.1,Strength,Moderate,3,0.58
+1352,12,Female,26.3,68,85,439,7.5,Team Sports,Moderate,5,0.96
+1353,15,Male,20.2,73,63,351.8,1.1,Strength,Vigorous,1,0.66
+1354,12,Male,28.9,60,97,295.5,3.6,Team Sports,Low,4,0.89
+1355,6,Male,26.3,108,63,456,6.8,Team Sports,Low,1,0.95
+1356,12,Male,30.9,64,52,438.1,2.7,Aerobic,Vigorous,5,0.67
+1357,10,Female,29.7,59,98,218.8,3.7,Mixed,Vigorous,1,0.92
+1358,8,Female,27.2,90,95,416.6,5.4,Aerobic,Moderate,1,0.86
+1359,8,Male,24.8,76,99,139.8,4.8,Aerobic,Moderate,5,0.95
+1360,9,Male,17.7,109,52,429.1,2,Strength,Low,5,0.63
+1361,17,Male,20.2,101,71,370.2,9.4,Strength,Moderate,4,0.97
+1362,7,Female,23.4,77,68,135.1,1.4,Team Sports,Moderate,5,0.53
+1363,7,Female,27,114,84,373.2,7.7,Team Sports,Vigorous,4,0.9
+1364,6,Male,25.3,66,61,332.2,1.6,Team Sports,Low,2,0.72
+1365,10,Male,20.8,93,54,337.8,5.2,Strength,Vigorous,2,0.59
+1366,9,Female,15.1,59,59,216.3,2.6,Team Sports,Low,5,0.54
+1367,16,Male,24.9,112,90,206.6,2.3,Team Sports,Vigorous,1,0.69
+1368,15,Male,20.7,96,82,405,2.1,Strength,Low,3,0.69
+1369,7,Female,29.7,87,62,202.7,5.1,Mixed,Moderate,1,0.61
+1370,8,Male,15.5,119,84,278.5,5.6,Aerobic,Low,5,0.61
+1371,12,Female,26.7,102,81,377.9,2.2,Strength,Low,4,0.7
+1372,12,Male,33.8,93,60,131.8,9.8,Team Sports,Vigorous,1,0.71
+1373,17,Male,18.5,103,97,337.8,3.3,Aerobic,Low,2,0.72
+1374,9,Female,24.4,69,87,335.8,5.1,Strength,Low,5,0.93
+1375,10,Female,16.8,80,73,373.7,2.9,Aerobic,Low,1,0.81
+1376,10,Male,27.5,56,84,248,5.4,Aerobic,Vigorous,1,0.51
+1377,11,Female,26,107,68,279.6,7.8,Mixed,Low,4,0.76
+1378,14,Male,23.1,59,55,232,5.7,Team Sports,Vigorous,4,0.88
+1379,7,Male,25.4,59,89,423.3,3.6,Strength,Moderate,4,0.53
+1380,10,Female,32.9,88,94,152.2,3.2,Team Sports,Vigorous,3,0.71
+1381,17,Male,18.9,77,93,485.2,7.8,Mixed,Low,5,0.73
+1382,8,Male,15.5,79,91,353.9,2.1,Mixed,Moderate,5,0.98
+1383,9,Female,32.2,86,84,454.8,4.3,Strength,Low,2,0.74
+1384,15,Female,26.5,116,53,270.5,2.4,Strength,Vigorous,2,0.87
+1385,11,Male,32.8,92,82,232.9,3.3,Mixed,Moderate,5,0.65
+1386,17,Female,26.9,101,62,460.3,2.4,Strength,Moderate,1,0.89
+1387,13,Female,31.2,105,85,139.5,9,Aerobic,Moderate,5,0.66
+1388,6,Female,23.6,117,92,146.8,7.6,Aerobic,Low,3,0.72
+1389,15,Female,30,58,68,219.7,6,Mixed,Moderate,2,0.74
+1390,13,Male,33.3,72,92,483.9,3,Team Sports,Moderate,2,0.96
+1391,16,Male,26.4,112,61,353.2,5.6,Strength,Moderate,2,0.53
+1392,12,Male,18.6,110,60,321.7,5.7,Strength,Moderate,5,0.6
+1393,6,Female,20.4,89,55,382.1,6.3,Aerobic,Vigorous,2,0.85
+1394,7,Female,19,93,61,267,1.5,Strength,Low,2,0.79
+1395,8,Female,19.9,73,76,403.2,9.8,Team Sports,Low,5,0.63
+1396,6,Female,21.1,100,90,257.3,5.2,Strength,Moderate,1,0.64
+1397,14,Female,26.1,107,74,430.5,9.3,Strength,Vigorous,2,0.68
+1398,13,Female,26.8,82,91,206.9,1.1,Aerobic,Moderate,2,0.73
+1399,7,Female,23.5,65,52,211,3.2,Strength,Low,2,0.91
+1400,14,Male,27.3,71,52,309,1.9,Mixed,Low,3,0.51
+1401,12,Male,16.6,106,69,272.3,7.9,Mixed,Low,5,0.95
+1402,14,Female,16.8,111,77,359.2,3.9,Team Sports,Moderate,2,0.71
+1403,11,Female,18.4,119,72,245.7,8.6,Team Sports,Moderate,3,0.62
+1404,11,Female,25.4,79,97,192.2,8.5,Team Sports,Vigorous,1,0.75
+1405,16,Male,19.3,72,52,287.9,7,Team Sports,Vigorous,1,0.83
+1406,9,Male,20.7,81,91,324.4,7,Aerobic,Low,3,0.52
+1407,15,Female,23,106,73,157,7.3,Strength,Low,1,0.86
+1408,15,Female,31.2,58,92,322.7,7.1,Aerobic,Vigorous,4,0.88
+1409,7,Male,15.3,80,89,227.7,4.5,Team Sports,Low,1,0.58
+1410,12,Male,28,58,55,257,7.1,Strength,Vigorous,4,0.58
+1411,10,Male,28.4,62,69,211.7,9.1,Mixed,Moderate,3,0.6
+1412,16,Male,31,107,60,472.6,4,Aerobic,Low,4,0.9
+1413,11,Female,33.7,52,81,373.3,9.5,Strength,Low,1,0.64
+1414,7,Male,15.4,84,76,205,1.1,Mixed,Vigorous,2,0.9
+1415,10,Male,18.1,70,70,358,4.1,Mixed,Moderate,4,0.77
+1416,15,Female,32.7,113,93,439.4,2.2,Team Sports,Low,1,0.88
+1417,9,Male,24.2,101,97,260.7,2.1,Mixed,Low,2,0.78
+1418,14,Male,26.3,83,99,432,8.3,Mixed,Vigorous,3,0.67
+1419,11,Male,28.3,84,62,161.8,9.3,Team Sports,Moderate,3,0.96
+1420,7,Female,28.6,64,71,429.1,8,Strength,Vigorous,5,0.86
+1421,6,Male,33.6,55,84,316.1,9.8,Strength,Moderate,3,0.74
+1422,10,Female,34.9,81,96,189.2,2.9,Team Sports,Moderate,5,0.82
+1423,14,Female,29.4,101,71,262.9,2.3,Aerobic,Vigorous,3,0.81
+1424,11,Male,20.7,77,77,495.2,5.7,Team Sports,Vigorous,3,0.68
+1425,15,Male,32.6,113,70,413.4,8.5,Strength,Moderate,3,0.71
+1426,17,Male,16,68,95,330,1.4,Aerobic,Vigorous,5,0.66
+1427,12,Male,19.6,64,67,146.1,10,Team Sports,Low,5,1
+1428,10,Female,32.9,55,80,267.1,6.4,Strength,Low,4,0.79
+1429,15,Male,20.1,87,95,205.2,9.8,Strength,Low,1,0.55
+1430,11,Male,19.4,75,86,128.4,4.3,Strength,Low,1,0.76
+1431,10,Male,17.8,100,70,316.9,5.1,Mixed,Low,1,0.52
+1432,16,Female,32.2,102,63,455.7,7.8,Mixed,Vigorous,3,0.64
+1433,14,Male,25,105,74,370.2,8.1,Aerobic,Moderate,1,0.72
+1434,11,Male,28.5,108,76,199.9,3.1,Aerobic,Vigorous,5,0.77
+1435,16,Female,19.8,119,89,329.4,9.4,Aerobic,Low,4,0.99
+1436,13,Female,30.2,107,72,477.3,8.8,Mixed,Low,2,0.99
+1437,7,Male,30.2,62,80,389.2,1.2,Aerobic,Vigorous,4,0.55
+1438,17,Male,21.3,92,96,375.8,2.2,Strength,Vigorous,1,0.77
+1439,14,Male,23.2,100,78,487.3,5.5,Strength,Moderate,1,0.91
+1440,10,Male,19.2,68,96,419.5,5.1,Aerobic,Low,5,0.62
+1441,12,Male,34.5,70,79,154.6,7.4,Aerobic,Vigorous,4,0.88
+1442,15,Female,27.9,73,75,239.1,1.8,Mixed,Moderate,5,0.94
+1443,6,Female,33.7,75,69,486.1,6.8,Strength,Low,5,0.83
+1444,15,Male,21.1,94,87,295.9,6.5,Team Sports,Low,2,0.66
+1445,10,Male,30.6,77,68,144.7,3.1,Team Sports,Low,5,0.96
+1446,17,Female,30.3,78,76,283.4,5.9,Mixed,Vigorous,5,0.94
+1447,15,Male,28.8,66,74,378.8,3,Mixed,Low,2,0.86
+1448,7,Male,34.3,117,89,499,2.3,Mixed,Low,3,0.68
+1449,17,Male,22.9,93,87,229.6,6.2,Strength,Moderate,3,0.9
+1450,11,Male,17.6,110,72,305.6,9.8,Aerobic,Vigorous,2,0.66
+1451,16,Male,28.4,117,78,451.9,3.1,Aerobic,Moderate,5,0.63
+1452,6,Female,29.6,74,64,242.1,4.2,Mixed,Vigorous,1,0.76
+1453,8,Male,26.5,116,52,143.7,3.3,Strength,Low,4,1
+1454,10,Male,19.1,51,59,479.6,3.4,Team Sports,Moderate,1,0.9
+1455,9,Male,25.1,98,64,295.4,4.6,Mixed,Vigorous,1,0.86
+1456,8,Female,21.2,119,65,301.1,7.3,Strength,Vigorous,5,0.73
+1457,15,Female,23.5,75,66,348.5,1.3,Mixed,Low,4,0.66
+1458,10,Female,27.9,76,68,101.4,9.6,Strength,Low,4,0.93
+1459,16,Female,29.9,67,60,472.5,1.4,Strength,Moderate,3,0.78
+1460,13,Male,19.6,103,97,244.6,8.9,Mixed,Moderate,2,0.91
+1461,16,Female,23.1,50,54,258.8,9,Aerobic,Vigorous,5,0.74
+1462,9,Male,20.4,110,54,169.6,5.7,Mixed,Moderate,4,0.88
+1463,6,Male,19,52,63,251.3,2.2,Aerobic,Low,5,0.93
+1464,16,Female,30.7,117,99,421.6,6.1,Aerobic,Moderate,3,0.7
+1465,12,Female,33.2,90,75,420,6.7,Team Sports,Moderate,1,0.51
+1466,13,Female,22.4,86,57,474.3,8.7,Strength,Vigorous,4,0.63
+1467,8,Female,30,100,54,261.3,6,Mixed,Low,3,0.96
+1468,11,Female,32.9,64,56,383.5,4.7,Strength,Vigorous,5,0.84
+1469,7,Male,31.9,57,65,302.9,8.5,Team Sports,Low,3,0.87
+1470,12,Female,18.7,87,63,421.6,9.8,Aerobic,Low,3,0.66
+1471,13,Female,34.1,105,86,385,6.8,Mixed,Vigorous,3,0.85
+1472,11,Female,22.5,96,90,247.2,8.9,Strength,Moderate,3,0.82
+1473,11,Male,21.8,59,53,234.7,6.4,Team Sports,Vigorous,3,0.59
+1474,10,Female,16.2,98,85,201,7.2,Aerobic,Moderate,3,0.98
+1475,13,Male,24.7,90,97,330.6,7.2,Aerobic,Vigorous,2,0.68
+1476,6,Female,17.2,79,66,485.5,7.3,Strength,Vigorous,5,0.66
+1477,15,Female,20,54,96,180,3.9,Aerobic,Moderate,1,0.68
+1478,9,Male,21.3,80,85,138.1,6.2,Team Sports,Moderate,5,0.55
+1479,9,Female,31.2,101,55,147.8,6.3,Aerobic,Moderate,4,0.81
+1480,8,Male,32.5,72,65,413.2,3.8,Mixed,Vigorous,4,0.62
+1481,8,Male,21,97,78,240,4.1,Mixed,Moderate,5,0.9
+1482,9,Male,32.2,89,85,189.7,7.9,Strength,Moderate,3,0.7
+1483,16,Female,32.1,55,87,241.1,6.2,Team Sports,Moderate,2,0.73
+1484,6,Female,30.3,87,86,358.1,2.3,Aerobic,Low,1,0.82
+1485,16,Female,17.9,90,97,318.7,8.5,Aerobic,Moderate,3,0.88
+1486,16,Male,28.8,76,97,397.4,8.9,Aerobic,Moderate,5,0.62
+1487,7,Female,33.9,118,59,235.6,5.2,Mixed,Moderate,5,0.98
+1488,14,Male,28.7,106,90,280.8,2.9,Team Sports,Low,2,0.81
+1489,15,Female,21.6,66,85,140.8,9.5,Aerobic,Low,2,0.5
+1490,7,Male,25,96,78,129.2,8.9,Strength,Moderate,5,0.71
+1491,10,Male,27.9,62,63,284.9,3.2,Team Sports,Moderate,3,0.72
+1492,14,Male,25.2,60,53,220.6,1.9,Team Sports,Moderate,3,0.9
+1493,14,Female,17.4,73,93,345.1,5,Aerobic,Moderate,3,0.65
+1494,13,Male,21.2,53,91,117.2,7.1,Mixed,Low,1,0.67
+1495,6,Male,31,95,85,148.7,2.6,Team Sports,Moderate,1,0.54
+1496,6,Male,32.2,67,99,446.1,5.6,Strength,Low,3,0.64
+1497,14,Male,17.7,92,94,326.5,4.8,Team Sports,Vigorous,5,0.86
+1498,16,Male,34,82,62,384.8,9,Mixed,Low,2,0.82
+1499,13,Male,21.6,59,95,436.8,4.9,Strength,Vigorous,4,0.54
+1500,15,Female,28.2,108,67,285.5,5.8,Mixed,Low,2,0.56
+1501,14,Female,30,80,82,404.4,9.6,Aerobic,Low,2,0.69
+1502,12,Male,31.2,77,70,309.8,3.7,Team Sports,Low,4,0.87
+1503,8,Female,33.9,109,65,189.1,3.6,Strength,Moderate,3,0.92
+1504,8,Female,21.3,52,64,235.1,8.2,Mixed,Low,2,0.51
+1505,7,Male,32.2,104,54,296.1,3.5,Aerobic,Moderate,4,0.66
+1506,10,Male,17.6,63,55,226.8,8.5,Strength,Low,5,0.71
+1507,17,Male,29.1,107,87,234.2,1.9,Team Sports,Low,5,0.96
+1508,17,Female,29.8,64,52,235,2,Team Sports,Vigorous,5,0.75
+1509,8,Male,28.6,51,97,149.1,9.1,Mixed,Low,3,0.63
+1510,11,Female,20,73,61,133.9,5.9,Strength,Moderate,2,0.7
+1511,7,Male,32.5,113,85,118.6,7.5,Aerobic,Vigorous,2,0.72
+1512,17,Female,18.4,73,82,144.4,3,Aerobic,Vigorous,1,0.83
+1513,8,Male,16.1,76,85,237.5,2.5,Aerobic,Low,5,0.52
+1514,10,Male,29.3,86,82,337.5,8.5,Mixed,Low,3,0.69
+1515,17,Female,24.5,88,80,175.3,4.2,Aerobic,Vigorous,4,0.82
+1516,16,Female,32,112,70,455.2,5.1,Strength,Moderate,3,0.64
+1517,16,Female,22.7,75,76,423.4,1.3,Mixed,Low,2,0.8
+1518,6,Female,18.4,114,76,308.2,4.5,Team Sports,Vigorous,5,0.68
+1519,6,Female,31.7,53,57,389.7,7.9,Mixed,Moderate,1,0.88
+1520,15,Female,26,78,86,246.5,8.4,Mixed,Low,3,0.53
+1521,14,Male,18.8,50,81,114.7,7.3,Mixed,Vigorous,1,0.96
+1522,12,Female,29.4,99,75,461.7,7.2,Strength,Vigorous,2,0.59
+1523,6,Male,25.2,60,51,151.1,5.6,Team Sports,Low,4,0.58
+1524,17,Male,27.1,108,61,479.2,5.8,Team Sports,Moderate,3,0.92
+1525,13,Female,24.2,111,71,328.8,7.7,Mixed,Moderate,2,0.93
+1526,8,Male,31.6,85,66,222.2,3.2,Mixed,Vigorous,5,0.55
+1527,13,Female,31.6,105,56,298.2,3.1,Mixed,Moderate,3,0.95
+1528,10,Female,29.2,70,92,300.7,9.5,Strength,Vigorous,1,0.64
+1529,6,Male,17.1,62,53,109.3,1.2,Strength,Low,3,0.81
+1530,12,Male,31.8,58,86,242.2,2.3,Aerobic,Moderate,2,0.53
+1531,10,Female,28.4,60,87,395.9,6.1,Team Sports,Low,2,0.69
+1532,11,Female,28.9,119,81,304,7.6,Aerobic,Vigorous,1,0.73
+1533,11,Male,22.3,50,60,197.7,5.8,Aerobic,Low,2,0.8
+1534,13,Male,32.6,119,50,234,4.2,Mixed,Moderate,3,0.76
+1535,14,Male,29.5,105,74,445.2,9.8,Strength,Low,1,0.73
+1536,7,Male,17.3,80,91,310.2,7.3,Aerobic,Moderate,2,0.98
+1537,14,Female,23.2,86,73,311.3,8.5,Aerobic,Moderate,2,0.59
+1538,17,Female,32.7,96,92,484.6,1.4,Aerobic,Moderate,3,0.58
+1539,16,Female,15.9,96,66,228.4,3.1,Mixed,Moderate,2,0.86
+1540,15,Female,34.2,118,57,291.8,4.4,Mixed,Moderate,3,0.54
+1541,14,Male,28.6,107,94,424.7,2.6,Strength,Vigorous,5,0.74
+1542,15,Male,27.6,85,76,403.6,1.7,Aerobic,Low,3,0.74
+1543,15,Female,20.4,81,67,206.3,3,Aerobic,Vigorous,4,0.66
+1544,12,Female,20,113,76,160.4,5.8,Strength,Low,2,0.97
+1545,6,Female,33.8,91,71,380.3,7.3,Strength,Low,5,0.64
+1546,12,Female,21,97,65,203.1,8,Strength,Low,1,0.64
+1547,15,Female,30.5,79,51,469.1,1.4,Team Sports,Vigorous,4,0.62
+1548,10,Female,22.9,70,54,151.7,4.9,Strength,Moderate,1,0.57
+1549,11,Female,17.8,109,67,227.3,2.1,Mixed,Moderate,4,0.68
+1550,15,Female,15.2,62,52,121.9,4.9,Team Sports,Vigorous,5,0.84
+1551,12,Female,25.9,50,76,381.3,4.9,Strength,Moderate,5,0.87
+1552,10,Male,34.5,114,66,456.5,5.5,Mixed,Low,5,0.91
+1553,12,Female,22.4,82,65,354.3,9,Strength,Moderate,4,0.6
+1554,14,Male,22.1,87,55,475.1,8.2,Strength,Moderate,3,0.52
+1555,8,Male,21.9,74,56,151.4,6.7,Team Sports,Moderate,1,0.99
+1556,13,Female,25.4,75,99,135.1,9,Mixed,Low,3,0.51
+1557,7,Female,23.8,108,63,435.4,7.1,Aerobic,Moderate,3,0.98
+1558,16,Male,32.6,82,87,442.2,8.4,Strength,Moderate,2,0.91
+1559,12,Male,25.1,90,89,432.4,6.1,Team Sports,Moderate,1,0.96
+1560,7,Female,25.2,79,64,419.6,5.7,Mixed,Vigorous,4,0.69
+1561,9,Male,17.8,106,96,244.9,7.5,Strength,Vigorous,2,0.6
+1562,12,Female,34.7,98,96,187,1.2,Aerobic,Moderate,2,0.8
+1563,8,Female,20,97,97,471.5,7.2,Mixed,Vigorous,5,0.87
+1564,7,Female,16.5,98,82,222.8,9.4,Mixed,Vigorous,4,0.57
+1565,16,Male,28.3,96,92,259.4,7.4,Team Sports,Low,3,0.9
+1566,15,Male,26.9,105,76,379.8,1.3,Strength,Vigorous,3,0.6
+1567,12,Female,23.3,114,78,217.3,4.4,Strength,Vigorous,3,0.75
+1568,6,Male,23.4,61,86,427.7,8.3,Mixed,Moderate,5,0.93
+1569,13,Male,30.7,118,54,128,9.6,Strength,Low,3,0.6
+1570,8,Male,18.9,55,78,416.5,4.3,Mixed,Low,1,0.62
+1571,17,Male,31.4,114,81,340.7,8.6,Aerobic,Low,3,0.53
+1572,17,Male,28,74,55,329.2,8.8,Team Sports,Vigorous,3,0.57
+1573,7,Male,23.4,50,51,283.4,2.1,Strength,Moderate,1,0.57
+1574,8,Male,24.2,81,55,210.8,8.6,Strength,Low,5,0.6
+1575,10,Female,20.1,52,95,285.6,3.9,Team Sports,Low,2,0.64
+1576,16,Male,30,98,92,280,6.3,Aerobic,Vigorous,4,0.91
+1577,13,Male,25.3,68,53,333.5,5.9,Aerobic,Low,5,0.96
+1578,15,Male,21.4,109,78,212.6,7,Aerobic,Moderate,3,0.7
+1579,12,Male,26.9,78,74,131,7.7,Aerobic,Low,2,0.56
+1580,12,Male,34.9,99,58,158,5,Aerobic,Moderate,4,0.61
+1581,17,Male,23.7,51,52,379.7,9,Mixed,Moderate,4,0.87
+1582,12,Male,33.4,105,75,109,8.3,Strength,Moderate,4,0.84
+1583,13,Male,21.9,66,97,442.6,8.1,Strength,Vigorous,1,0.98
+1584,6,Female,16.1,109,92,377.8,5.1,Strength,Vigorous,1,0.51
+1585,9,Male,19.1,85,76,407.2,1.3,Mixed,Moderate,2,0.88
+1586,11,Male,23.4,110,85,434.4,5.4,Team Sports,Moderate,3,0.75
+1587,14,Male,19.4,66,81,149.1,9.1,Aerobic,Low,2,0.95
+1588,7,Male,15,98,50,429,2.7,Team Sports,Low,3,0.79
+1589,6,Female,33.3,109,65,301.9,9.8,Aerobic,Low,5,0.72
+1590,15,Female,31.9,69,97,454.2,8.3,Aerobic,Vigorous,4,0.83
+1591,17,Female,29.8,99,60,454.6,7.4,Team Sports,Low,4,0.92
+1592,7,Female,18.4,52,75,109.7,7.1,Strength,Moderate,1,0.64
+1593,12,Female,17.4,92,89,253.1,6.3,Mixed,Moderate,5,0.55
+1594,8,Female,16.4,106,50,310.6,7.5,Team Sports,Vigorous,5,0.72
+1595,15,Female,29.5,99,75,371.3,4.8,Strength,Vigorous,3,0.61
+1596,7,Female,33.6,117,77,214.5,8.6,Aerobic,Low,5,0.71
+1597,16,Female,23.6,99,58,200.9,7.3,Strength,Vigorous,1,1
+1598,12,Female,17.4,86,93,252.5,7.9,Aerobic,Moderate,3,0.79
+1599,7,Female,25.2,95,71,300.4,8.1,Aerobic,Moderate,2,0.85
+1600,8,Female,22,91,57,480.5,1.8,Strength,Vigorous,3,0.84
+1601,16,Female,22.5,64,98,404.8,1.5,Aerobic,Moderate,2,0.91
+1602,12,Female,27.4,82,91,271.7,8.2,Mixed,Vigorous,3,0.97
+1603,9,Female,29.4,60,76,121.7,3.3,Strength,Moderate,4,0.83
+1604,6,Female,17.2,69,88,167.4,6.2,Team Sports,Low,2,0.74
+1605,10,Male,15.7,73,68,282.4,5,Aerobic,Vigorous,1,0.66
+1606,17,Female,34.9,113,74,425.5,1.2,Aerobic,Vigorous,2,0.68
+1607,14,Male,19.7,114,87,252.3,1.4,Mixed,Vigorous,2,0.67
+1608,13,Female,16.1,66,70,315.4,8.4,Mixed,Moderate,3,0.66
+1609,17,Female,18.8,110,73,456.7,6.5,Team Sports,Low,4,0.85
+1610,14,Male,15.8,64,73,465.5,5.7,Aerobic,Vigorous,3,0.79
+1611,15,Female,22.8,100,68,186.3,9.5,Team Sports,Moderate,3,0.6
+1612,14,Male,31,76,99,117.4,2.6,Team Sports,Vigorous,4,0.98
+1613,12,Male,21.8,110,96,222.2,3.3,Aerobic,Moderate,3,0.71
+1614,9,Male,23.9,107,51,378.3,7.8,Team Sports,Low,4,0.78
+1615,10,Female,28.5,80,63,480.4,8,Team Sports,Moderate,1,0.85
+1616,6,Female,25.2,61,81,130.8,4.6,Mixed,Moderate,4,0.81
+1617,6,Female,32.2,95,91,111.4,9.6,Mixed,Vigorous,5,0.66
+1618,8,Male,32.3,80,81,453.7,9.4,Team Sports,Moderate,4,0.9
+1619,13,Male,15.2,81,77,399.3,1.1,Aerobic,Vigorous,4,0.56
+1620,7,Female,30.6,81,97,496.9,2.6,Mixed,Moderate,5,0.78
+1621,9,Female,24.2,102,88,258.7,8.4,Team Sports,Low,4,0.64
+1622,7,Female,34.8,110,89,266.4,4,Strength,Moderate,2,0.81
+1623,10,Female,24.7,95,91,168.9,1.9,Strength,Vigorous,3,0.61
+1624,14,Female,34.7,56,96,146.3,8.1,Team Sports,Moderate,3,0.89
+1625,6,Male,30.1,53,89,331.5,5.1,Strength,Moderate,1,0.61
+1626,10,Male,20,101,62,245.7,5.4,Mixed,Low,1,0.95
+1627,14,Male,25.8,80,61,132.1,2.7,Aerobic,Vigorous,5,0.93
+1628,6,Female,34.8,85,57,454.8,6.9,Team Sports,Low,2,0.68
+1629,14,Male,32.2,103,64,179.3,6,Mixed,Moderate,1,0.69
+1630,13,Male,16.9,103,75,399.4,2.9,Aerobic,Low,3,0.85
+1631,9,Male,29.1,66,61,212.9,4.1,Strength,Moderate,1,0.55
+1632,17,Male,21.9,79,92,425.2,6.4,Strength,Moderate,1,0.54
+1633,16,Male,15.1,71,95,147.4,9.3,Strength,Low,4,0.57
+1634,15,Female,23.1,92,76,402.4,9.3,Strength,Low,1,0.78
+1635,10,Male,19.7,76,67,139.2,3.6,Mixed,Moderate,5,0.57
+1636,10,Female,31.4,86,94,278.8,7.6,Mixed,Low,3,0.64
+1637,16,Female,21.7,95,85,393.6,8,Aerobic,Low,5,0.82
+1638,17,Female,31.6,84,98,169.3,8.3,Team Sports,Moderate,5,0.51
+1639,11,Female,15,53,76,214.3,6.1,Aerobic,Vigorous,2,0.59
+1640,12,Female,21.2,75,58,445.9,1.1,Team Sports,Low,4,0.96
+1641,13,Male,19.8,68,88,454,7.9,Strength,Low,5,0.83
+1642,13,Male,19.7,94,50,118,2,Strength,Vigorous,2,0.65
+1643,16,Female,16.4,75,56,167.2,2.1,Strength,Low,3,0.52
+1644,7,Female,18.7,71,75,147,6.5,Strength,Moderate,3,0.79
+1645,14,Female,26.1,107,56,171.9,9.9,Mixed,Low,2,0.61
+1646,12,Male,20.8,112,56,488.1,3.2,Aerobic,Moderate,5,0.98
+1647,9,Female,23.3,77,57,320.7,6.8,Team Sports,Vigorous,5,0.84
+1648,9,Male,22.5,114,65,287.2,3.7,Team Sports,Vigorous,4,0.99
+1649,16,Female,32.5,93,52,493.8,9.1,Mixed,Vigorous,4,0.92
+1650,13,Male,33.1,92,94,322.8,6.3,Strength,Low,3,0.74
+1651,9,Female,24.9,86,59,364.4,2.9,Aerobic,Vigorous,4,0.83
+1652,11,Male,21.6,115,99,233.1,3.4,Strength,Low,2,0.91
+1653,10,Female,17.1,66,56,252.8,4.9,Mixed,Low,3,0.79
+1654,8,Male,34.1,89,70,337.8,2.1,Team Sports,Low,5,0.53
+1655,15,Male,16.2,87,86,127.9,1.7,Mixed,Vigorous,3,0.74
+1656,16,Male,21,110,80,202.4,7.1,Team Sports,Vigorous,1,0.57
+1657,7,Male,21,58,72,178.7,4.7,Aerobic,Low,3,0.86
+1658,14,Male,21.4,110,76,106.4,7.5,Team Sports,Vigorous,4,0.84
+1659,15,Male,18.3,65,71,314.8,2,Aerobic,Low,2,1
+1660,14,Male,30.7,51,88,324.4,6.5,Strength,Vigorous,5,0.81
+1661,6,Female,17.4,92,76,253.6,5,Strength,Moderate,5,0.9
+1662,15,Female,27.7,91,98,207.5,1.5,Mixed,Vigorous,4,0.63
+1663,8,Female,17.5,106,53,360.8,5.9,Aerobic,Vigorous,4,0.67
+1664,13,Female,16.4,116,73,153.9,1.7,Strength,Vigorous,4,0.96
+1665,11,Female,33.2,79,72,307.4,8.4,Aerobic,Low,1,0.88
+1666,10,Male,18.8,62,97,407.2,6.7,Strength,Low,2,0.83
+1667,10,Male,31.4,68,68,165.7,6,Strength,Moderate,1,0.63
+1668,11,Male,25.9,56,91,401.3,2.2,Team Sports,Moderate,4,0.85
+1669,12,Male,16.6,58,52,404.3,3.6,Mixed,Moderate,2,0.94
+1670,6,Male,34.1,103,76,124,5.4,Team Sports,Low,4,0.62
+1671,14,Female,19.9,110,52,107.5,6.7,Aerobic,Moderate,2,0.85
+1672,8,Female,32.2,51,77,489.6,2.6,Strength,Moderate,5,0.7
+1673,9,Female,18.4,99,66,177.4,1.1,Mixed,Vigorous,1,0.56
+1674,15,Female,32.1,80,80,428.9,4.1,Strength,Moderate,4,0.88
+1675,6,Male,15.3,82,59,324.7,5.3,Strength,Vigorous,4,0.58
+1676,16,Male,25.2,60,98,205.8,2.7,Team Sports,Low,3,0.63
+1677,15,Male,30.4,82,71,152,5.4,Aerobic,Low,5,0.89
+1678,8,Female,33.7,56,79,298.7,4,Mixed,Vigorous,4,0.87
+1679,7,Male,33.2,80,98,262.9,5.1,Mixed,Moderate,1,0.63
+1680,7,Female,31.4,97,70,379.6,4.1,Mixed,Low,5,0.97
+1681,6,Male,32.8,96,85,461.7,6.7,Aerobic,Vigorous,4,0.61
+1682,13,Male,19,102,72,422.1,1.4,Mixed,Low,1,1
+1683,8,Female,20.7,68,87,209.8,2.5,Aerobic,Low,3,0.87
+1684,8,Male,20.8,55,61,451.6,4.9,Mixed,Moderate,3,0.7
+1685,11,Male,22.5,98,74,433.4,4.2,Strength,Low,1,0.57
+1686,13,Female,22.9,99,69,471.7,4.5,Aerobic,Vigorous,5,0.66
+1687,14,Male,25.9,61,98,283.5,8.2,Team Sports,Moderate,1,0.6
+1688,14,Female,18.2,72,98,407.4,9,Mixed,Vigorous,1,0.81
+1689,9,Male,28.8,103,91,336.7,3.2,Team Sports,Vigorous,3,0.68
+1690,10,Male,18.4,118,56,224.2,8.5,Aerobic,Vigorous,3,0.65
+1691,7,Male,21.2,108,78,497.8,5.1,Strength,Moderate,3,0.88
+1692,16,Male,25.1,85,97,115.3,3.5,Team Sports,Low,4,0.62
+1693,14,Male,30.9,52,78,164.9,9.9,Team Sports,Vigorous,4,0.79
+1694,13,Male,29.8,107,62,457,8.4,Strength,Low,2,0.6
+1695,8,Male,27.9,104,52,124.2,9.9,Strength,Low,4,0.86
+1696,16,Male,18.1,106,51,454.7,2.5,Aerobic,Vigorous,5,0.81
+1697,17,Female,25.9,66,65,386.1,2.3,Mixed,Low,5,0.9
+1698,14,Female,16.7,88,79,114.7,5.5,Team Sports,Moderate,3,0.53
+1699,8,Male,22.5,117,87,271.7,6.7,Team Sports,Moderate,1,0.61
+1700,14,Male,23.3,104,55,401.8,2.5,Aerobic,Low,3,0.58
+1701,7,Female,15.8,94,94,333.2,8.7,Mixed,Low,1,0.6
+1702,17,Male,20.5,50,56,474.3,5.8,Aerobic,Moderate,3,0.55
+1703,15,Male,34.1,70,54,447.1,4.7,Team Sports,Low,3,0.78
+1704,14,Female,34.1,70,56,233.1,6.4,Team Sports,Low,5,0.8
+1705,13,Male,22,101,83,133.9,6.7,Strength,Low,1,0.92
+1706,14,Male,15.9,92,81,477.7,1.4,Strength,Low,2,0.71
+1707,10,Female,18.6,101,98,306.9,10,Mixed,Vigorous,2,0.77
+1708,16,Male,22.8,116,62,129.8,4.3,Team Sports,Low,3,1
+1709,16,Male,34,93,79,426.6,1.6,Team Sports,Moderate,3,0.77
+1710,7,Female,17.8,81,74,447.4,8.7,Strength,Vigorous,5,0.79
+1711,13,Male,30.3,59,70,355.8,9.9,Aerobic,Vigorous,1,1
+1712,17,Female,17.2,113,70,279,8.3,Aerobic,Moderate,3,1
+1713,11,Male,34.6,118,77,364.9,8.7,Team Sports,Low,2,0.71
+1714,13,Male,22.6,117,97,382.7,6.6,Team Sports,Vigorous,1,0.82
+1715,16,Female,30.5,77,69,457.2,9.3,Mixed,Vigorous,3,0.74
+1716,10,Female,21.9,102,83,482.3,1.3,Mixed,Low,1,0.86
+1717,15,Male,27.6,100,54,305.7,7.9,Strength,Low,5,0.97
+1718,7,Female,18.8,102,67,419.4,7,Team Sports,Moderate,2,0.65
+1719,11,Female,17.9,53,88,485.8,1.4,Aerobic,Vigorous,1,0.91
+1720,10,Male,33.8,66,92,160.5,5.9,Mixed,Low,2,0.83
+1721,17,Male,33.4,116,60,107.3,5.6,Strength,Low,3,0.64
+1722,17,Male,32.7,96,66,447.6,7.2,Strength,Moderate,4,0.9
+1723,10,Female,27.5,105,97,178.1,1.7,Aerobic,Vigorous,1,0.71
+1724,6,Female,31.2,72,94,117,8.2,Mixed,Low,2,0.56
+1725,7,Female,16.4,67,71,164,2.3,Aerobic,Moderate,1,1
+1726,13,Female,21.7,50,86,253.6,4.8,Strength,Vigorous,3,0.71
+1727,8,Male,21.3,84,69,187.7,8.9,Team Sports,Vigorous,3,0.77
+1728,15,Female,27.7,113,97,222.1,6,Aerobic,Vigorous,2,0.9
+1729,8,Male,22.1,107,97,490.1,4.4,Strength,Vigorous,5,0.98
+1730,13,Female,18,108,97,381.8,1.4,Team Sports,Moderate,1,0.94
+1731,13,Male,26.9,50,95,384.9,7.1,Team Sports,Low,1,0.76
+1732,7,Male,31.3,52,55,137.9,9.9,Mixed,Vigorous,3,0.77
+1733,13,Male,22.6,116,83,392.8,9.2,Mixed,Vigorous,1,0.64
+1734,16,Female,17.6,86,63,395.7,7.5,Strength,Low,2,0.73
+1735,6,Male,18.9,78,97,363.9,1.9,Aerobic,Vigorous,4,0.97
+1736,11,Male,19.7,82,72,191.4,3.2,Team Sports,Vigorous,3,0.86
+1737,13,Female,21,110,69,269.2,2.7,Mixed,Low,4,0.51
+1738,8,Male,27.9,53,62,438.5,4.2,Mixed,Low,1,0.56
+1739,13,Female,27,63,96,368.1,3.1,Aerobic,Vigorous,5,0.96
+1740,17,Female,28.9,82,93,393.1,3.2,Mixed,Low,2,0.92
+1741,6,Male,22.3,71,90,334.9,6.6,Strength,Moderate,1,0.74
+1742,16,Male,31.5,97,81,279.8,3.9,Aerobic,Moderate,2,0.81
+1743,16,Female,19.1,52,75,403.6,7.1,Team Sports,Vigorous,1,0.64
+1744,14,Male,24.4,72,99,127.2,9.5,Strength,Vigorous,1,0.9
+1745,16,Female,31,117,63,369.3,6.7,Team Sports,Low,1,0.8
+1746,14,Female,18.6,70,85,498.9,7.8,Team Sports,Low,3,0.85
+1747,10,Female,17.2,92,57,412.1,7.8,Mixed,Vigorous,4,0.69
+1748,15,Male,32.7,75,89,216.2,4,Strength,Vigorous,5,0.72
+1749,9,Female,21.9,90,71,211.1,1.1,Strength,Moderate,4,0.6
+1750,16,Male,28.7,87,71,366.9,1.5,Aerobic,Low,4,0.97
+1751,11,Male,15.5,60,65,458.3,3.5,Strength,Vigorous,2,0.97
+1752,17,Male,28.8,78,76,331.2,7.2,Aerobic,Vigorous,3,0.91
+1753,12,Male,21.3,109,59,311,9.2,Strength,Low,3,0.97
+1754,10,Female,16.1,116,74,164.2,9.6,Team Sports,Low,1,0.83
+1755,16,Male,27.2,114,80,386.2,1.2,Aerobic,Vigorous,4,0.62
+1756,15,Female,19.8,110,70,380.9,9.9,Strength,Vigorous,5,0.88
+1757,14,Female,22.7,68,76,486.8,3.9,Aerobic,Vigorous,2,0.66
+1758,8,Male,16.6,95,66,220.1,8.6,Mixed,Low,3,0.72
+1759,12,Female,17.9,98,82,402.6,2.6,Mixed,Vigorous,1,0.64
+1760,15,Female,21,71,80,273.6,1.6,Aerobic,Vigorous,5,0.71
+1761,15,Male,16.8,106,99,323.4,4.4,Aerobic,Vigorous,4,0.84
+1762,16,Female,33.2,63,91,426.6,8.7,Team Sports,Moderate,5,0.56
+1763,10,Female,15.1,93,75,188.8,3,Strength,Moderate,3,0.55
+1764,12,Female,24.7,65,70,237.1,2.4,Mixed,Low,2,0.84
+1765,7,Female,17.5,61,85,409.3,9.2,Mixed,Vigorous,4,0.89
+1766,9,Male,21.2,104,50,328.2,9.4,Strength,Vigorous,2,0.78
+1767,7,Female,33.5,100,53,137,1.1,Mixed,Low,5,0.59
+1768,17,Female,18.2,88,53,272.1,7.5,Mixed,Low,5,0.72
+1769,12,Female,34.3,82,75,334.7,3.8,Aerobic,Low,1,0.88
+1770,7,Female,19.1,82,53,463.8,4.4,Mixed,Vigorous,4,0.84
+1771,16,Male,29.8,78,98,175.4,5.2,Mixed,Moderate,5,0.55
+1772,6,Female,25.9,118,58,422.4,4.8,Mixed,Low,3,0.98
+1773,14,Male,32.7,119,79,152.2,5.6,Strength,Vigorous,3,0.61
+1774,6,Female,26.1,80,94,196.9,6.2,Team Sports,Low,2,0.61
+1775,13,Male,25.7,80,53,197.3,5.2,Aerobic,Vigorous,3,0.73
+1776,7,Male,18.9,95,54,451,7.3,Team Sports,Low,5,0.66
+1777,17,Male,18.3,101,94,179.6,7.5,Mixed,Vigorous,3,0.99
+1778,13,Male,33.3,59,72,414.8,5,Mixed,Low,4,0.54
+1779,8,Male,21.6,90,65,284.7,2.3,Mixed,Moderate,2,0.65
+1780,11,Female,22.4,52,71,499.6,6.8,Team Sports,Low,4,0.69
+1781,8,Female,30.2,108,86,435.6,8,Strength,Low,5,0.75
+1782,12,Female,21.8,101,57,395.9,6.7,Strength,Moderate,5,0.51
+1783,15,Male,34,83,97,448.3,6.3,Aerobic,Low,3,0.54
+1784,14,Female,29.8,98,82,353.6,3.1,Team Sports,Moderate,1,0.63
+1785,7,Male,26.9,77,87,437.5,6.8,Strength,Vigorous,1,0.78
+1786,17,Male,32.6,62,92,204.5,4,Aerobic,Moderate,5,0.88
+1787,17,Female,16,118,65,139.1,9.3,Mixed,Moderate,5,0.84
+1788,10,Female,20.1,116,54,346.4,6.9,Mixed,Vigorous,2,0.78
+1789,11,Male,24.3,110,65,273.9,3.5,Aerobic,Moderate,5,0.7
+1790,9,Male,19.5,109,56,270.6,5.3,Strength,Moderate,5,0.94
+1791,9,Female,29.9,73,50,310.7,8.6,Team Sports,Vigorous,2,0.73
+1792,9,Female,33.4,112,58,244.6,4,Aerobic,Low,4,0.65
+1793,7,Female,23.5,110,67,350.4,5.7,Strength,Low,4,0.81
+1794,9,Female,21.8,72,94,112.2,7.1,Aerobic,Moderate,2,0.85
+1795,16,Male,34.2,79,96,488,7.8,Strength,Low,2,0.7
+1796,6,Female,23.9,109,52,469.9,2.6,Mixed,Low,4,0.51
+1797,17,Female,24.8,67,73,474.1,6.1,Aerobic,Moderate,4,0.55
+1798,11,Female,22,105,77,246,9.2,Team Sports,Vigorous,4,0.92
+1799,6,Male,33.2,102,59,312.8,9.7,Aerobic,Low,4,0.53
+1800,15,Male,26.4,56,58,481.7,6.9,Mixed,Moderate,3,0.8
+1801,11,Male,30.2,118,62,460.9,9.9,Mixed,Vigorous,2,0.59
+1802,6,Male,31.2,101,97,416.1,6.1,Strength,Low,1,0.61
+1803,11,Female,21.8,53,84,262.9,5,Mixed,Vigorous,3,0.64
+1804,15,Male,23.7,83,72,325.7,6,Strength,Moderate,1,0.52
+1805,13,Female,32,118,96,417.2,2,Mixed,Vigorous,1,0.59
+1806,16,Female,22.3,82,66,209.2,4.6,Strength,Vigorous,5,0.83
+1807,7,Female,30.9,118,95,350.6,5.1,Team Sports,Moderate,2,0.75
+1808,7,Female,33.8,87,56,431.2,8.6,Strength,Low,3,0.9
+1809,17,Male,27.5,75,65,383,7.8,Strength,Low,2,0.53
+1810,9,Male,29.8,50,89,291.8,6.4,Team Sports,Vigorous,4,0.94
+1811,16,Male,31.1,53,85,333.8,4.1,Strength,Vigorous,2,1
+1812,8,Female,31.9,88,69,495.5,2.7,Strength,Vigorous,1,0.51
+1813,9,Female,22.9,103,73,340.8,4.1,Team Sports,Vigorous,4,0.98
+1814,17,Female,16,82,96,414.2,7.1,Mixed,Low,2,0.62
+1815,12,Female,23,82,54,390.6,3.4,Aerobic,Moderate,2,0.85
+1816,16,Female,28.5,69,94,380.6,4.8,Strength,Moderate,1,0.65
+1817,6,Male,24,65,55,386.5,4.5,Mixed,Moderate,4,0.76
+1818,11,Female,30,70,77,281.8,7.9,Aerobic,Vigorous,1,0.76
+1819,8,Male,22.1,94,54,289.7,9,Team Sports,Vigorous,2,0.68
+1820,16,Female,27.7,111,98,287.1,7.3,Strength,Moderate,3,0.86
+1821,15,Female,18.7,80,88,113.3,4.1,Strength,Low,3,0.8
+1822,12,Male,30,91,87,196.4,4.9,Team Sports,Moderate,5,0.75
+1823,15,Male,25.9,61,51,161.8,2.3,Strength,Low,3,0.99
+1824,7,Female,19.1,114,92,454.6,2.5,Aerobic,Vigorous,4,0.97
+1825,7,Female,20.8,52,88,210,2.5,Aerobic,Moderate,5,0.98
+1826,9,Female,30,58,70,155.4,2.2,Team Sports,Moderate,4,0.94
+1827,6,Female,24.7,100,89,147.9,2.6,Strength,Vigorous,3,0.63
+1828,8,Male,19.3,65,86,380,2.8,Mixed,Low,3,0.67
+1829,14,Female,34.3,52,67,102.4,2,Strength,Moderate,2,0.62
+1830,12,Male,29.3,73,97,288.5,6.8,Team Sports,Moderate,4,0.99
+1831,12,Female,34.1,62,95,147.5,9.9,Mixed,Low,1,0.58
+1832,16,Male,23.5,51,61,439.9,8.9,Aerobic,Moderate,2,0.68
+1833,9,Male,24.5,70,66,483.4,1.4,Aerobic,Moderate,4,0.6
+1834,7,Female,33,68,86,483.5,4.8,Mixed,Vigorous,5,0.61
+1835,9,Male,25.5,96,95,276.8,8.7,Mixed,Low,4,0.62
+1836,11,Female,29.1,71,87,357.8,2.2,Team Sports,Moderate,5,0.82
+1837,16,Male,20,82,64,339.9,8.6,Strength,Moderate,5,0.54
+1838,16,Female,23.9,81,56,240,6.3,Aerobic,Vigorous,3,0.79
+1839,8,Male,17.5,113,63,277.6,9.4,Strength,Moderate,1,0.91
+1840,6,Female,19.1,88,99,125.7,8.9,Aerobic,Vigorous,4,0.88
+1841,17,Female,15,91,50,418.3,7.1,Strength,Moderate,1,0.58
+1842,13,Male,15.8,58,87,196.3,6.9,Aerobic,Vigorous,5,0.96
+1843,17,Male,34.5,74,52,284.2,2.9,Strength,Low,3,0.89
+1844,10,Male,19.8,51,86,292.2,2.1,Team Sports,Low,1,0.5
+1845,10,Male,28.3,68,93,324.3,4.7,Aerobic,Moderate,2,0.87
+1846,16,Female,31.8,69,80,427.2,2.7,Team Sports,Moderate,5,0.87
+1847,9,Male,26,119,92,376.8,1.9,Aerobic,Vigorous,2,0.75
+1848,11,Female,18.1,66,62,365.2,3.7,Aerobic,Vigorous,1,0.52
+1849,8,Male,29.6,117,97,310.7,8.7,Aerobic,Low,1,0.79
+1850,14,Female,27,52,67,138.4,1.2,Strength,Moderate,1,0.88
+1851,10,Female,29.6,100,66,260.8,3.6,Aerobic,Vigorous,4,0.64
+1852,8,Female,30.4,75,66,482.9,4.8,Team Sports,Low,5,0.83
+1853,16,Female,34.5,105,60,498.2,5.6,Strength,Low,5,0.68
+1854,6,Male,26.5,113,69,392.2,2.6,Strength,Vigorous,5,0.79
+1855,15,Male,21.8,57,59,191,9.7,Aerobic,Moderate,4,0.69
+1856,17,Female,28,86,78,140.8,6.2,Mixed,Low,1,0.65
+1857,11,Male,16.4,76,97,265.9,5.7,Strength,Vigorous,1,0.93
+1858,7,Male,32.9,94,83,442.6,1.1,Aerobic,Low,2,0.88
+1859,8,Female,17.4,53,66,388.7,5.4,Team Sports,Moderate,4,0.67
+1860,6,Male,21.6,86,91,453.6,8.5,Mixed,Vigorous,3,0.72
+1861,14,Male,31.3,82,62,346.3,3,Strength,Moderate,4,0.85
+1862,13,Male,26.9,80,93,152.1,4.2,Mixed,Moderate,2,0.91
+1863,17,Female,22.9,104,96,145.9,1.2,Strength,Low,2,0.84
+1864,7,Male,24.5,61,88,119.2,9.8,Mixed,Moderate,2,0.77
+1865,17,Female,32.1,60,76,326.8,1.6,Mixed,Low,1,0.98
+1866,16,Male,21.8,81,75,197.2,9.1,Team Sports,Vigorous,3,0.89
+1867,13,Male,32.4,106,77,393.8,3.8,Mixed,Vigorous,2,0.56
+1868,17,Male,16.8,87,62,374.5,6.3,Team Sports,Low,5,0.78
+1869,14,Female,30.5,109,61,227.2,7.1,Aerobic,Low,1,0.7
+1870,6,Female,32,68,93,170.7,2.3,Strength,Low,3,0.9
+1871,10,Male,18.6,105,77,141,5,Team Sports,Moderate,5,0.52
+1872,13,Female,23.6,63,51,394.9,3.9,Strength,Vigorous,3,0.71
+1873,16,Male,18.3,82,86,280.2,1.5,Team Sports,Vigorous,3,0.66
+1874,7,Female,29.1,59,83,229.4,8.5,Strength,Moderate,5,0.57
+1875,9,Female,25.7,113,72,442.7,1.4,Team Sports,Low,4,0.69
+1876,12,Male,27.7,113,94,337.4,6.9,Strength,Vigorous,3,0.84
+1877,8,Male,18.9,111,78,307.2,3.8,Aerobic,Moderate,4,0.68
+1878,17,Male,19.2,117,84,397.4,2.7,Strength,Low,3,0.79
+1879,10,Male,15.8,92,60,426.2,7,Aerobic,Vigorous,5,0.8
+1880,13,Female,21.4,108,97,374.4,6.2,Aerobic,Low,3,0.79
+1881,17,Female,26.2,101,82,276,3.8,Aerobic,Moderate,2,0.76
+1882,15,Female,32.2,68,60,251.7,5.6,Mixed,Vigorous,2,0.56
+1883,8,Male,28.3,70,58,408.7,3.2,Strength,Low,3,0.61
+1884,9,Male,23.7,71,63,307.2,8.8,Mixed,Low,5,0.9
+1885,14,Female,34.1,58,58,381.8,3.8,Mixed,Low,5,0.75
+1886,12,Male,29.4,58,88,456.2,3.2,Strength,Moderate,1,0.85
+1887,6,Female,33.6,76,97,466.4,7.8,Aerobic,Low,5,0.78
+1888,17,Female,25.6,66,52,211.1,1.2,Mixed,Vigorous,4,0.52
+1889,9,Female,20.2,93,78,175.2,3.4,Mixed,Vigorous,3,0.9
+1890,9,Female,16.1,94,68,204.5,4.4,Team Sports,Low,2,0.53
+1891,14,Female,29.5,57,85,400.5,8.9,Strength,Moderate,5,0.97
+1892,11,Male,17.4,67,81,248,9.6,Mixed,Vigorous,2,0.61
+1893,14,Male,21.1,82,56,169.4,7.4,Strength,Vigorous,1,0.76
+1894,17,Male,25.6,50,77,139.4,5.4,Strength,Vigorous,3,0.53
+1895,11,Female,26.3,55,93,230.9,6.8,Mixed,Low,5,0.95
+1896,11,Female,27,90,67,154.5,4.7,Strength,Vigorous,2,0.99
+1897,10,Female,18.3,104,54,162.5,3.7,Aerobic,Low,5,0.57
+1898,10,Female,22.6,54,72,373.6,9.6,Mixed,Low,1,0.65
+1899,7,Male,27.3,108,71,107.9,2,Mixed,Low,2,0.51
+1900,13,Male,34.4,67,75,147,4.1,Mixed,Low,2,0.89
+1901,13,Female,29.6,98,91,437.7,9.1,Team Sports,Low,3,0.66
+1902,16,Female,33.5,114,61,438,7.5,Team Sports,Vigorous,3,0.79
+1903,6,Female,30.2,103,89,231.7,1.3,Team Sports,Low,2,0.52
+1904,13,Male,26.8,110,68,135.2,1.2,Team Sports,Low,3,0.86
+1905,10,Male,18.8,57,96,382,5.6,Mixed,Low,2,0.76
+1906,7,Male,28.3,52,50,244.1,5.4,Aerobic,Low,4,0.86
+1907,7,Female,27.5,74,52,118.2,5,Strength,Low,5,0.89
+1908,11,Female,27,118,76,163.1,3.7,Strength,Low,4,0.54
+1909,16,Male,24.8,104,67,154.9,9.9,Mixed,Vigorous,4,0.79
+1910,14,Female,25.6,89,99,335.6,3.4,Aerobic,Low,5,0.82
+1911,6,Male,21.7,99,79,459.2,5.4,Strength,Low,2,0.76
+1912,17,Female,25.4,82,51,417.2,4.6,Aerobic,Vigorous,2,0.59
+1913,11,Male,19,67,54,318.6,2.5,Mixed,Vigorous,3,0.9
+1914,14,Female,31.1,106,78,268.9,2.8,Team Sports,Moderate,1,1
+1915,13,Male,18.7,65,82,347.5,9.3,Aerobic,Vigorous,2,0.98
+1916,16,Male,16.7,87,91,277.5,8.7,Strength,Vigorous,5,0.89
+1917,11,Male,23.7,90,69,198.4,2.8,Strength,Low,1,0.71
+1918,8,Male,28.2,56,79,371.7,8.9,Strength,Moderate,5,0.67
+1919,13,Male,23.8,102,91,449.3,2.9,Team Sports,Low,5,0.53
+1920,14,Male,20.5,112,54,249.1,6.6,Aerobic,Moderate,5,0.71
+1921,6,Female,26.2,81,99,436.6,1.7,Aerobic,Low,1,0.58
+1922,17,Female,21.9,87,70,272.4,8.9,Strength,Vigorous,4,0.63
+1923,14,Female,33.7,71,64,260.5,1.5,Aerobic,Vigorous,5,0.95
+1924,11,Male,33.5,65,69,111.3,6,Strength,Moderate,3,0.98
+1925,11,Male,25,101,57,378.1,8,Aerobic,Low,2,0.97
+1926,17,Female,21.6,78,98,423,2.1,Team Sports,Low,2,0.6
+1927,9,Male,29.7,65,80,365.4,4.6,Team Sports,Vigorous,2,0.95
+1928,6,Male,15.7,66,61,160.5,1.4,Mixed,Vigorous,1,0.57
+1929,15,Male,24.5,113,70,141.3,7.1,Mixed,Moderate,3,0.75
+1930,13,Male,21.7,62,79,329.1,3.8,Mixed,Vigorous,3,0.82
+1931,7,Male,33.4,105,76,260.6,6,Aerobic,Moderate,3,0.73
+1932,17,Female,15.2,54,93,271.6,9.4,Team Sports,Moderate,3,0.98
+1933,6,Female,26.1,61,75,487.1,3.8,Team Sports,Moderate,3,0.67
+1934,7,Female,29.8,90,82,389.6,1.4,Team Sports,Moderate,4,0.76
+1935,6,Female,24.7,52,75,264.7,7.1,Strength,Vigorous,3,0.54
+1936,6,Female,16.7,82,75,107.6,8.1,Aerobic,Moderate,3,0.93
+1937,14,Male,34.4,99,85,113.6,9.6,Aerobic,Vigorous,1,0.71
+1938,6,Male,25.4,105,89,373.9,2.4,Mixed,Moderate,1,0.85
+1939,9,Male,27.3,58,50,435.1,4.5,Strength,Vigorous,3,0.84
+1940,15,Male,19.7,99,64,383.1,8.6,Strength,Moderate,4,0.84
+1941,11,Female,24.7,78,99,262.4,8.3,Team Sports,Vigorous,3,0.75
+1942,12,Female,23.6,88,50,112.5,6.6,Mixed,Low,3,0.64
+1943,7,Female,16.5,94,60,487,3.4,Aerobic,Moderate,3,0.81
+1944,11,Male,17.1,66,51,494.5,3.6,Strength,Moderate,5,0.98
+1945,12,Female,31.7,105,50,319.7,2.1,Team Sports,Low,4,0.92
+1946,15,Male,19.8,95,80,128.3,9.3,Aerobic,Low,2,0.55
+1947,15,Female,18.9,116,93,316.4,2.6,Team Sports,Moderate,3,0.51
+1948,7,Female,25.1,118,65,456.9,6.2,Aerobic,Vigorous,2,0.75
+1949,7,Male,30.4,63,71,372,6.3,Team Sports,Moderate,4,0.89
+1950,15,Male,16.2,116,91,388,4.3,Aerobic,Vigorous,3,0.66
+1951,12,Female,26.5,72,67,134,4.2,Mixed,Low,2,0.85
+1952,17,Female,17.4,110,96,142.6,7,Aerobic,Vigorous,2,0.97
+1953,6,Male,15.7,72,66,150.9,4.5,Aerobic,Moderate,4,0.73
+1954,13,Female,16.1,76,79,461.8,3.3,Aerobic,Low,3,0.62
+1955,16,Female,31.7,103,59,310.3,4.6,Team Sports,Low,5,0.96
+1956,8,Male,17.4,59,84,416.6,8.3,Strength,Moderate,4,0.74
+1957,16,Female,15.9,65,70,146.1,9.7,Aerobic,Moderate,5,0.7
+1958,11,Male,23.8,90,65,471.1,6.7,Aerobic,Low,3,0.68
+1959,14,Female,31.9,104,55,428.5,8,Mixed,Vigorous,2,0.71
+1960,11,Male,20.2,110,52,189.9,5.8,Aerobic,Vigorous,4,0.84
+1961,14,Female,23.4,98,90,449.7,6.6,Mixed,Vigorous,4,0.72
+1962,12,Male,15.8,101,92,205.4,9.9,Aerobic,Moderate,4,0.66
+1963,14,Female,24,51,70,182.1,4.9,Team Sports,Low,1,0.87
+1964,7,Male,26.6,99,62,205.7,1.6,Strength,Vigorous,3,0.6
+1965,17,Female,26.4,92,67,464,9.6,Strength,Low,1,0.6
+1966,13,Female,21.6,57,73,466.2,8.1,Strength,Vigorous,4,0.85
+1967,13,Female,21.3,108,76,231.6,4.6,Team Sports,Low,4,0.93
+1968,7,Female,17.1,114,53,382.2,9.8,Mixed,Moderate,5,0.62
+1969,17,Female,22.3,61,71,370.3,4.1,Strength,Moderate,1,0.6
+1970,9,Female,17,53,73,422.6,4.3,Team Sports,Moderate,2,0.84
+1971,16,Female,30.3,90,89,218.6,6.5,Team Sports,Vigorous,3,0.81
+1972,12,Female,34.3,56,94,304.1,3.5,Aerobic,Moderate,2,0.72
+1973,16,Female,34.4,118,59,367.1,7.3,Mixed,Moderate,2,0.55
+1974,9,Male,32.3,118,51,110.5,2.4,Team Sports,Moderate,3,0.55
+1975,9,Male,27,79,89,250.7,2,Mixed,Low,4,0.89
+1976,11,Female,29,55,55,378.4,5.8,Strength,Low,5,0.73
+1977,15,Male,20.7,68,97,201,6,Strength,Low,4,0.93
+1978,11,Female,27.6,115,67,483.1,2,Strength,Low,4,0.79
+1979,15,Female,24.1,59,66,112.1,9.7,Aerobic,Low,1,0.81
+1980,8,Male,24.6,65,87,483.2,6.2,Aerobic,Low,2,0.97
+1981,14,Female,30.2,86,94,186.7,2.4,Mixed,Low,2,0.58
+1982,17,Female,20.6,81,72,119.5,3.8,Mixed,Moderate,2,0.77
+1983,15,Male,21.4,96,95,217,8.2,Aerobic,Moderate,5,0.53
+1984,16,Male,33.5,92,79,414.5,5.7,Team Sports,Vigorous,5,0.68
+1985,7,Female,16.1,85,70,401,2.7,Mixed,Moderate,5,0.57
+1986,11,Male,24.7,75,59,183.5,1.9,Mixed,Low,3,0.59
+1987,17,Male,33.3,59,92,178.7,4.9,Strength,Low,5,0.97
+1988,12,Female,27.2,80,62,357,4,Mixed,Vigorous,1,0.81
+1989,17,Male,25.9,78,61,283.2,6.9,Mixed,Moderate,1,0.95
+1990,14,Male,20,54,58,416.9,9.3,Team Sports,Moderate,4,0.72
+1991,8,Female,21.9,50,53,109.7,3.2,Mixed,Vigorous,4,0.8
+1992,15,Male,32,52,88,344.2,8.7,Team Sports,Low,4,0.52
+1993,8,Male,26.2,116,73,392.3,9.3,Strength,Low,4,0.73
+1994,12,Female,25.3,84,83,497.4,9.1,Aerobic,Low,1,0.78
+1995,9,Female,17,64,88,371.5,9.6,Strength,Low,4,0.51
+1996,13,Female,15.3,116,90,192.7,8.6,Team Sports,Vigorous,1,0.89
+1997,12,Male,34.3,79,54,143.3,6.3,Team Sports,Moderate,5,0.65
+1998,10,Female,22.5,92,64,356.4,4.7,Mixed,Low,5,0.73
+1999,12,Female,27.1,109,99,309.3,5.4,Mixed,Moderate,3,0.77
+2000,8,Male,16.6,89,53,459.7,8.9,Aerobic,Moderate,4,1
+2001,17,Female,28.7,114,88,390.6,3.7,Team Sports,Low,5,0.55
+2002,7,Female,33.7,78,57,303.9,2.4,Team Sports,Low,5,0.78
+2003,11,Female,26.5,68,98,261.4,2.3,Strength,Low,2,0.77
+2004,7,Female,17.5,52,94,261.7,8.4,Aerobic,Moderate,2,0.53
+2005,8,Male,26.6,85,73,190.5,7.9,Strength,Vigorous,1,0.82
+2006,11,Female,30.3,92,77,106.9,5.5,Mixed,Low,3,0.64
+2007,10,Female,23.1,64,92,330,3.5,Mixed,Moderate,2,0.55
+2008,13,Male,32.6,90,76,185,7.1,Strength,Moderate,3,0.59
+2009,14,Female,28,85,50,183.3,1.3,Mixed,Low,5,0.91
+2010,16,Male,33,82,83,150.2,6.1,Strength,Vigorous,1,0.55
+2011,8,Male,27.5,54,66,175.8,4.6,Team Sports,Low,3,0.73
+2012,17,Male,17.6,63,86,112.7,9.8,Team Sports,Low,2,0.6
+2013,15,Female,21.2,117,87,369.7,5.6,Mixed,Vigorous,5,0.58
+2014,8,Male,19,96,75,260.6,6,Aerobic,Low,4,0.6
+2015,8,Male,33.2,103,73,324.6,7.4,Team Sports,Low,5,0.75
+2016,11,Male,30.2,53,88,354.8,5.4,Mixed,Vigorous,2,0.62
+2017,6,Female,28.5,58,70,489,3,Aerobic,Moderate,2,0.55
+2018,12,Female,21,102,79,127.3,5.8,Mixed,Moderate,4,0.9
+2019,17,Female,18.7,109,96,267.2,9.5,Strength,Moderate,5,0.77
+2020,6,Female,30.1,95,97,198.4,4.7,Mixed,Moderate,3,0.58
+2021,10,Female,24.5,103,62,290.7,7.1,Strength,Moderate,3,0.74
+2022,15,Female,19.5,86,86,468.2,9.8,Team Sports,Low,5,0.53
+2023,13,Female,27.3,72,52,389.6,8.5,Team Sports,Vigorous,3,0.79
+2024,9,Male,15.8,76,81,364.8,6.9,Mixed,Moderate,5,0.67
+2025,10,Male,21.5,119,84,276.5,7.6,Aerobic,Vigorous,5,0.55
+2026,9,Male,24.4,115,68,368.4,9.4,Mixed,Moderate,2,0.59
+2027,17,Male,18,110,63,113,9.6,Mixed,Low,1,0.67
+2028,17,Female,34.7,100,97,334.5,9.7,Team Sports,Moderate,2,0.9
+2029,9,Male,19.2,99,71,321.5,6.6,Team Sports,Moderate,3,0.59
+2030,17,Male,17.6,68,66,238.7,4.5,Mixed,Vigorous,1,0.55
+2031,13,Male,19.1,50,53,180.6,2.2,Team Sports,Vigorous,5,0.76
+2032,7,Male,30.4,89,94,423,4.5,Strength,Low,3,0.78
+2033,6,Female,23.5,81,89,121.5,9.5,Mixed,Vigorous,4,0.55
+2034,8,Female,26.3,71,68,127.9,9,Team Sports,Vigorous,3,0.64
+2035,14,Female,15.4,115,86,276.2,5.7,Mixed,Vigorous,1,0.63
+2036,9,Male,15.7,89,51,201,5.8,Team Sports,Low,1,0.59
+2037,15,Female,23.9,87,64,398.2,3.8,Strength,Low,5,0.66
+2038,10,Male,31.3,97,51,353.7,5.1,Strength,Low,4,0.52
+2039,7,Female,32.7,104,60,409,7.4,Mixed,Vigorous,5,0.83
+2040,9,Female,16.7,104,94,229.9,4.6,Strength,Vigorous,4,0.99
+2041,7,Female,25.8,100,72,396.2,2.7,Strength,Low,4,0.82
+2042,7,Female,33.3,109,59,444.9,5.9,Team Sports,Vigorous,5,0.68
+2043,9,Female,22.8,57,52,238.1,3,Mixed,Vigorous,3,0.83
+2044,11,Male,31.6,117,54,236,9.8,Team Sports,Moderate,2,0.79
+2045,12,Female,17.7,58,52,460,4.5,Team Sports,Low,4,0.92
+2046,15,Male,33.7,51,87,119.9,9.2,Aerobic,Low,1,0.81
+2047,8,Male,30,119,62,240.1,3,Strength,Vigorous,5,0.82
+2048,8,Male,33.8,108,91,147.5,2.7,Team Sports,Vigorous,3,0.61
+2049,15,Male,28.5,68,68,111.6,6.6,Team Sports,Moderate,4,0.71
+2050,11,Male,22.3,77,89,145.1,8,Team Sports,Low,3,0.67
+2051,17,Female,33.8,63,99,272.5,6.1,Strength,Low,5,0.51
+2052,8,Female,20.5,73,84,374.8,3.1,Strength,Vigorous,1,0.66
+2053,7,Female,21.6,93,73,215.7,1.3,Strength,Low,4,0.74
+2054,13,Female,29,105,73,439.9,6.6,Mixed,Vigorous,4,0.8
+2055,10,Male,30.3,100,66,275,2.2,Team Sports,Moderate,3,0.97
+2056,6,Female,33.6,81,89,487.3,4.1,Strength,Vigorous,5,0.62
+2057,8,Female,19.1,99,59,481.7,7.1,Team Sports,Moderate,2,0.58
+2058,15,Male,31,90,51,409.3,1.9,Mixed,Vigorous,4,0.93
+2059,13,Male,29.8,115,93,473,2.1,Aerobic,Moderate,1,0.97
+2060,9,Female,16.3,74,72,382.8,1.6,Mixed,Moderate,4,0.74
+2061,12,Female,22.7,110,55,458.2,10,Strength,Low,4,0.56
+2062,15,Male,20.7,115,51,194.6,4.5,Strength,Vigorous,2,0.74
+2063,17,Female,21.1,91,70,238.2,9.2,Mixed,Low,2,0.55
+2064,7,Female,34.7,114,84,401.2,3.6,Team Sports,Low,5,0.94
+2065,12,Female,27.9,85,98,269.8,7.8,Strength,Vigorous,4,0.85
+2066,10,Female,29.4,58,78,434.9,3,Strength,Low,4,0.62
+2067,10,Male,34.5,85,56,451.1,5.5,Mixed,Low,3,0.94
+2068,11,Male,22.5,87,78,219.9,8.4,Team Sports,Low,3,0.82
+2069,14,Male,31,82,86,429.4,8.3,Mixed,Vigorous,1,0.98
+2070,11,Female,23.7,91,72,161.7,8.1,Mixed,Low,1,0.99
+2071,17,Female,32.4,110,82,233.7,8.4,Team Sports,Low,3,0.5
+2072,13,Female,18.6,95,57,307.2,2.9,Team Sports,Low,1,0.56
+2073,12,Female,34,110,61,190.6,5.3,Aerobic,Vigorous,4,0.77
+2074,14,Female,19.4,67,95,331.7,5.4,Mixed,Moderate,2,0.98
+2075,9,Male,21.5,119,97,331.5,9,Team Sports,Moderate,4,1
+2076,7,Female,30.1,64,59,182.8,3.7,Strength,Moderate,3,0.78
+2077,12,Female,22.9,97,64,418.3,9.4,Aerobic,Moderate,5,0.59
+2078,11,Male,27.2,62,73,352.7,5.1,Mixed,Low,5,0.58
+2079,6,Female,23.9,92,75,227.1,7,Team Sports,Vigorous,3,0.88
+2080,16,Male,29.8,109,96,192.9,3.4,Aerobic,Low,4,0.8
+2081,14,Male,19.6,106,91,451.5,4.7,Aerobic,Vigorous,1,0.77
+2082,14,Male,16.2,66,88,434.3,7.4,Strength,Low,1,0.73
+2083,17,Male,21,99,52,191.9,5.6,Aerobic,Moderate,5,0.86
+2084,7,Male,24.5,81,51,114.2,9.4,Mixed,Moderate,3,0.93
+2085,8,Female,18.4,71,55,421.8,7.6,Team Sports,Vigorous,3,0.65
+2086,10,Male,22.1,104,70,346.2,6.1,Aerobic,Low,2,0.61
+2087,10,Male,23,106,58,140.4,9,Aerobic,Moderate,5,0.84
+2088,6,Female,16.1,62,59,334.9,7,Mixed,Vigorous,3,0.96
+2089,13,Female,26.7,96,85,280.9,6.8,Strength,Low,2,0.67
+2090,17,Male,32.7,111,52,409.8,3.2,Strength,Vigorous,1,0.64
+2091,13,Female,18,103,90,183.6,4.6,Team Sports,Low,5,0.61
+2092,9,Female,27,78,73,281.3,7.1,Mixed,Low,5,0.63
+2093,12,Male,28.3,71,71,162.5,9,Strength,Low,3,0.57
+2094,16,Male,23.4,114,98,483,3.8,Team Sports,Vigorous,3,0.8
+2095,15,Female,29,78,63,411.5,2.9,Team Sports,Vigorous,4,0.64
+2096,8,Male,23.2,97,91,394.7,6.3,Strength,Low,1,0.81
+2097,11,Male,25.1,54,94,376.1,1.6,Mixed,Moderate,1,0.54
+2098,15,Female,15.1,84,93,269.3,7.4,Aerobic,Low,2,0.56
+2099,15,Male,28.8,95,76,469.3,7.3,Strength,Vigorous,2,0.77
+2100,17,Male,28.2,84,82,129.2,4.2,Aerobic,Low,4,0.76
+2101,14,Male,15.8,94,71,421.3,9,Aerobic,Vigorous,1,0.64
+2102,6,Male,22.4,62,78,186.1,5.5,Mixed,Low,2,0.91
+2103,10,Male,34.6,59,68,229.6,6.8,Mixed,Low,1,0.59
+2104,9,Female,23.4,115,68,307.8,2.9,Team Sports,Moderate,1,0.68
+2105,13,Female,25,119,55,413.1,4.8,Mixed,Moderate,2,0.78
+2106,16,Male,33.2,74,94,435.4,8.8,Team Sports,Vigorous,3,0.93
+2107,17,Female,29.3,93,68,333.5,2.9,Strength,Low,3,0.71
+2108,6,Male,26.6,109,62,261.2,4.5,Aerobic,Vigorous,2,0.7
+2109,14,Male,31,96,75,478.6,3.9,Mixed,Low,4,0.79
+2110,11,Male,32.3,89,71,198.6,2.4,Strength,Low,5,0.66
+2111,9,Male,24.1,56,70,421.2,3.6,Team Sports,Low,1,0.85
+2112,17,Male,24.5,95,85,344.8,3.1,Mixed,Moderate,5,0.62
+2113,14,Female,22.7,72,51,250.8,9.3,Aerobic,Vigorous,2,0.91
+2114,16,Female,34.3,95,96,100.5,7.7,Strength,Low,1,0.64
+2115,10,Male,28.9,62,93,278.6,3.8,Mixed,Low,5,1
+2116,10,Female,16.7,70,79,210.7,7.9,Mixed,Vigorous,3,0.66
+2117,17,Male,32.3,50,76,141.7,1.2,Strength,Vigorous,4,0.94
+2118,10,Female,24.6,68,56,130.1,5.7,Team Sports,Low,5,0.7
+2119,6,Male,16.4,109,69,239,3.3,Team Sports,Moderate,4,0.62
+2120,6,Female,26,82,99,345.9,2,Mixed,Moderate,3,0.61
+2121,13,Male,23.3,53,80,435,9,Team Sports,Low,5,0.93
+2122,17,Male,32.6,52,72,173.4,2.8,Team Sports,Moderate,2,0.65
+2123,13,Female,19.1,101,62,269.9,8.4,Strength,Vigorous,1,0.67
+2124,17,Female,31.5,77,66,256.8,4.7,Team Sports,Moderate,3,0.6
+2125,11,Male,26.2,119,53,305.4,1.1,Team Sports,Vigorous,4,0.98
+2126,17,Female,16.1,119,63,423.8,7.6,Strength,Vigorous,4,0.62
+2127,16,Male,34.4,104,69,321.5,6.4,Mixed,Vigorous,3,0.62
+2128,9,Female,25.3,106,62,438.7,4.1,Mixed,Vigorous,2,0.97
+2129,7,Female,20.8,65,52,307.4,3.5,Strength,Moderate,2,0.95
+2130,7,Male,24.4,73,75,341.5,1.7,Aerobic,Vigorous,4,0.62
+2131,14,Female,32.2,118,75,275,9.5,Strength,Low,3,0.93
+2132,10,Female,21.1,90,67,429.2,5.4,Aerobic,Vigorous,3,0.62
+2133,9,Male,18.9,96,81,469.5,1.8,Team Sports,Low,1,0.54
+2134,15,Female,17.6,118,63,355.7,8.8,Mixed,Vigorous,4,0.91
+2135,6,Male,21,80,96,428.3,3.5,Aerobic,Vigorous,2,0.89
+2136,12,Male,30.6,79,52,123.6,2.8,Aerobic,Moderate,5,0.65
+2137,8,Male,24.4,67,50,462.4,3.5,Team Sports,Vigorous,2,0.55
+2138,11,Male,19.5,93,75,175.6,6.1,Mixed,Vigorous,2,0.6
+2139,10,Male,18.3,76,73,202.6,1.7,Team Sports,Moderate,5,0.89
+2140,10,Female,21.7,75,98,121.3,5.3,Mixed,Moderate,4,0.98
+2141,16,Male,33.8,109,84,486.2,9.1,Mixed,Low,1,0.63
+2142,10,Male,21.9,67,63,440.8,2.7,Team Sports,Moderate,2,0.91
+2143,6,Female,34.8,105,52,465.3,4,Aerobic,Low,2,0.61
+2144,6,Female,24.7,80,62,438.9,4.6,Strength,Vigorous,4,0.84
+2145,8,Female,18.6,108,96,291.8,6.3,Mixed,Low,4,0.54
+2146,17,Male,32.8,51,99,469.6,9.3,Mixed,Moderate,3,0.79
+2147,15,Male,24.2,88,63,487.8,4.6,Strength,Vigorous,4,0.63
+2148,9,Male,29.2,110,70,301,1.6,Strength,Low,4,0.96
+2149,10,Female,34.7,112,75,170.2,4.1,Team Sports,Low,2,0.64
+2150,7,Male,16,67,52,363.4,2.7,Mixed,Low,1,0.7
+2151,13,Female,16.9,66,89,490.2,6.9,Team Sports,Vigorous,2,0.92
+2152,16,Male,29.4,88,53,448.9,1.3,Strength,Low,4,0.72
+2153,16,Female,20.6,103,85,444.7,3.6,Team Sports,Low,3,0.62
+2154,7,Male,18.7,84,92,473.5,5.9,Mixed,Moderate,1,0.77
+2155,14,Male,15.8,60,50,457.6,3.5,Aerobic,Low,3,0.92
+2156,7,Male,15.4,110,89,410.5,6,Aerobic,Vigorous,5,0.72
+2157,14,Female,30.5,93,96,387.3,2,Mixed,Moderate,3,0.57
+2158,12,Female,17.7,117,82,205.9,9.5,Team Sports,Vigorous,3,0.69
+2159,13,Male,24.4,74,56,348.5,3.6,Strength,Moderate,4,0.98
+2160,16,Male,27.1,97,60,308.6,9.3,Strength,Moderate,4,0.54
+2161,7,Male,23.6,81,76,444.8,3.9,Aerobic,Low,4,0.7
+2162,12,Female,15.5,53,63,296.7,8,Team Sports,Vigorous,4,0.82
+2163,17,Male,30.7,87,71,151.1,3.2,Strength,Low,4,0.54
+2164,11,Male,15.2,112,65,102,7,Strength,Moderate,3,0.67
+2165,9,Male,30.2,96,95,371.1,3.9,Mixed,Low,5,0.97
+2166,12,Male,32.9,50,61,320,5.6,Team Sports,Moderate,4,0.52
+2167,9,Female,23.7,52,98,232.4,7.1,Team Sports,Moderate,5,0.88
+2168,7,Female,25.7,111,95,167.6,6.3,Strength,Vigorous,5,0.92
+2169,15,Male,24.5,113,59,286.7,6.2,Team Sports,Vigorous,2,0.64
+2170,17,Male,22.8,66,73,140.1,1.6,Team Sports,Vigorous,2,0.61
+2171,12,Female,32.7,111,95,234.4,3.2,Team Sports,Vigorous,1,0.96
+2172,13,Female,32.9,84,67,251.7,6.1,Mixed,Low,2,0.88
+2173,7,Male,21.7,62,71,286.2,1.2,Strength,Vigorous,4,0.56
+2174,10,Female,27.3,84,58,286.6,3.3,Aerobic,Vigorous,5,0.61
+2175,6,Female,33.5,92,66,202.8,3.1,Team Sports,Vigorous,1,0.81
+2176,12,Male,34.2,51,87,440.1,3.2,Strength,Moderate,2,0.71
+2177,13,Female,25.2,105,89,242.2,5.8,Aerobic,Moderate,3,0.75
+2178,11,Female,24.1,100,62,191.8,6.2,Mixed,Vigorous,1,0.98
+2179,10,Male,20.6,103,99,170.3,9.2,Strength,Moderate,4,0.71
+2180,11,Male,34.2,65,86,229,4.5,Mixed,Moderate,5,0.94
+2181,7,Female,17.9,67,55,127,9.3,Strength,Low,4,0.83
+2182,6,Male,26.6,56,70,113.2,6.9,Mixed,Moderate,4,0.56
+2183,12,Female,20.7,94,85,342.1,9.2,Strength,Low,3,0.87
+2184,12,Male,20.6,85,56,347.7,8.5,Mixed,Moderate,3,0.76
+2185,15,Female,23.1,90,85,311.8,7.2,Aerobic,Vigorous,5,0.61
+2186,16,Male,35,91,74,404.9,4.2,Strength,Moderate,2,0.64
+2187,15,Female,16.1,56,60,115.7,3.2,Aerobic,Moderate,4,0.78
+2188,7,Female,26.6,64,93,474.4,3,Team Sports,Low,2,0.8
+2189,7,Female,16.7,109,63,138,9.6,Aerobic,Vigorous,5,0.98
+2190,6,Male,18.1,89,94,369.6,9.6,Strength,Low,4,0.93
+2191,15,Male,23.8,86,78,153.4,7.5,Aerobic,Vigorous,2,0.6
+2192,13,Female,25.2,115,59,452,9,Strength,Vigorous,4,0.89
+2193,13,Female,20.2,104,99,304.3,9.3,Mixed,Low,3,0.5
+2194,6,Male,21.3,105,97,132.9,5.6,Team Sports,Moderate,3,0.56
+2195,17,Male,16.7,93,54,346.7,6.7,Aerobic,Vigorous,1,0.6
+2196,16,Male,21.1,106,57,103.6,4.8,Team Sports,Moderate,5,0.8
+2197,13,Male,34.3,55,95,410.4,4.8,Aerobic,Low,2,0.6
+2198,14,Male,33.9,81,54,360.2,1.3,Strength,Low,4,0.68
+2199,9,Male,21.7,67,73,185,4.9,Aerobic,Low,1,0.62
+2200,6,Female,26.4,117,89,249.9,7.1,Team Sports,Low,5,0.67
+2201,6,Male,33.2,56,75,103.1,4.8,Aerobic,Vigorous,5,0.97
+2202,8,Female,15.1,57,55,377.5,8.9,Team Sports,Low,5,1
+2203,10,Male,31.2,113,65,229.1,4,Team Sports,Moderate,2,0.84
+2204,10,Male,34,56,85,328.6,2.2,Strength,Moderate,3,0.79
+2205,14,Female,16.8,90,61,482.7,8.3,Mixed,Vigorous,1,0.85
+2206,15,Female,18.2,89,60,219.8,7.1,Mixed,Low,2,0.89
+2207,17,Male,34.2,52,52,496.1,3.2,Aerobic,Vigorous,4,0.87
+2208,7,Female,25.8,66,93,353.1,5.8,Team Sports,Vigorous,2,0.54
+2209,7,Female,15.3,115,86,196.8,4.6,Strength,Vigorous,4,0.66
+2210,11,Female,20.2,101,55,274.7,9.4,Mixed,Low,4,0.67
+2211,14,Female,24,71,68,396.2,6.5,Strength,Moderate,5,0.68
+2212,6,Male,28.9,53,67,278.6,2.4,Strength,Moderate,2,0.67
+2213,14,Female,29.7,55,65,127.4,5.5,Team Sports,Vigorous,3,0.89
+2214,14,Male,34.9,87,72,167.4,8.8,Aerobic,Vigorous,4,0.87
+2215,14,Male,20.8,75,92,416.5,7,Team Sports,Moderate,5,0.5
+2216,10,Male,25.8,60,86,359.3,8.6,Mixed,Moderate,3,0.65
+2217,14,Male,25.7,66,58,327.9,3.3,Mixed,Low,2,0.81
+2218,16,Female,23.1,80,52,167,9,Strength,Vigorous,3,0.56
+2219,9,Female,18.4,84,57,435.1,7.8,Team Sports,Low,2,0.54
+2220,7,Male,34.5,65,87,484.3,7.6,Team Sports,Moderate,4,0.91
+2221,11,Male,32.1,67,53,116.4,4.1,Strength,Moderate,1,0.73
+2222,9,Male,25,111,61,131.2,9,Aerobic,Moderate,1,0.93
+2223,11,Male,27.1,76,93,453.9,6.7,Strength,Moderate,4,0.91
+2224,8,Female,19.5,84,80,426.2,8.7,Strength,Low,3,0.95
+2225,11,Male,25.9,94,74,347.2,4.2,Mixed,Moderate,2,0.52
+2226,7,Female,28.9,84,65,478,2.3,Team Sports,Vigorous,1,0.59
+2227,7,Male,25.3,77,91,358.6,4,Mixed,Moderate,2,0.65
+2228,14,Male,34.8,58,63,186.4,5.1,Strength,Vigorous,4,0.57
+2229,12,Male,27.2,64,62,391.5,5.8,Team Sports,Moderate,3,0.74
+2230,8,Male,22.4,70,90,358.3,5.6,Strength,Low,2,0.9
+2231,16,Female,30.4,101,56,494.3,5.9,Strength,Vigorous,3,0.98
+2232,6,Female,18.4,84,61,185.6,8.6,Aerobic,Low,1,0.94
+2233,13,Female,22.7,100,86,339.2,2.5,Mixed,Moderate,2,0.73
+2234,11,Male,21.9,104,99,412.1,3.8,Mixed,Low,5,0.82
+2235,12,Male,23.6,93,53,235.6,9,Strength,Moderate,1,0.62
+2236,14,Female,30.6,114,51,251.9,6,Aerobic,Low,3,0.7
+2237,10,Female,24.7,74,84,455.2,6.3,Strength,Low,4,0.94
+2238,6,Male,30.9,96,93,261.7,5.3,Strength,Vigorous,5,0.51
+2239,17,Male,26.5,105,52,349.9,5.9,Strength,Moderate,2,0.77
+2240,15,Female,21.8,87,53,455.7,2.8,Aerobic,Low,1,0.94
+2241,12,Male,31.2,60,87,183.9,5.9,Team Sports,Moderate,2,0.56
+2242,10,Male,19.8,116,61,492.8,10,Aerobic,Vigorous,2,0.99
+2243,8,Female,19.5,64,68,380.8,6.1,Strength,Low,5,0.51
+2244,17,Male,25.1,50,59,298.4,1.4,Team Sports,Moderate,5,0.94
+2245,14,Female,20.2,56,50,272.4,8.2,Strength,Low,5,0.68
+2246,6,Male,15.2,50,66,481.7,4.6,Aerobic,Low,5,0.57
+2247,6,Female,28,98,65,182.3,2.4,Aerobic,Low,4,0.58
+2248,6,Male,25.2,78,58,224.7,8.8,Team Sports,Low,3,0.85
+2249,8,Female,23.9,75,58,223.1,2.8,Aerobic,Vigorous,5,0.94
+2250,17,Female,34.3,94,58,215.6,9.3,Strength,Vigorous,1,0.82
+2251,11,Female,26.4,61,61,287.4,5,Team Sports,Moderate,2,0.96
+2252,15,Female,32.3,81,90,495.7,7.7,Mixed,Moderate,5,0.92
+2253,16,Male,17.8,69,64,455.5,5.9,Strength,Low,1,0.5
+2254,8,Male,26.4,100,51,231.2,3.3,Mixed,Low,4,0.83
+2255,13,Female,32.4,85,60,269.1,7,Team Sports,Low,1,0.65
+2256,15,Male,26.7,116,60,367.8,9.6,Team Sports,Vigorous,1,0.73
+2257,7,Male,29.4,50,57,106.9,7.9,Strength,Low,4,0.55
+2258,14,Male,22.4,76,81,428.1,6.4,Aerobic,Moderate,4,0.64
+2259,8,Male,16.8,89,55,451.9,9.9,Strength,Low,2,0.82
+2260,10,Male,24.2,63,69,442.9,3.4,Aerobic,Vigorous,5,0.61
+2261,15,Female,22.9,118,88,250,1.6,Aerobic,Low,1,0.82
+2262,13,Female,32.3,55,84,284.8,1.3,Strength,Vigorous,3,0.96
+2263,7,Female,19.9,82,57,105,7.4,Team Sports,Vigorous,3,0.5
+2264,11,Female,34.3,104,99,259.8,8.5,Strength,Vigorous,2,0.89
+2265,17,Male,34.2,68,98,284.2,6.7,Mixed,Vigorous,3,0.82
+2266,10,Male,20,78,92,462.8,9.1,Team Sports,Moderate,2,0.52
+2267,15,Female,22,110,83,457.6,7.3,Aerobic,Vigorous,5,0.9
+2268,14,Male,32.9,119,68,486.4,4.3,Team Sports,Moderate,2,0.61
+2269,17,Male,34.3,73,56,454,2.6,Strength,Moderate,4,0.63
+2270,10,Female,23.9,72,80,103.3,9.3,Team Sports,Low,4,0.55
+2271,7,Male,21.4,59,67,356.6,1.9,Aerobic,Low,4,0.77
+2272,10,Female,25.5,103,89,127.3,5.9,Aerobic,Vigorous,4,0.75
+2273,17,Female,28.8,90,63,209,3.8,Team Sports,Low,4,0.67
+2274,9,Male,20.5,98,88,331.3,3.4,Mixed,Vigorous,4,0.58
+2275,16,Male,29.7,66,85,380.2,6.8,Aerobic,Low,4,0.92
+2276,12,Female,16,105,66,361.9,3.1,Mixed,Vigorous,4,0.94
+2277,11,Female,16,94,86,119.6,9.2,Aerobic,Low,4,0.77
+2278,7,Male,22.7,79,93,141.4,4.7,Team Sports,Low,5,0.62
+2279,17,Female,22.1,93,58,151.4,7.1,Aerobic,Moderate,4,0.55
+2280,16,Female,21.3,104,69,136.6,7.5,Mixed,Low,2,0.93
+2281,16,Female,24.8,68,94,171.3,7.1,Mixed,Low,5,0.55
+2282,10,Male,21.4,78,77,375.4,9.1,Team Sports,Vigorous,3,0.51
+2283,12,Female,18.8,51,99,432.3,3.1,Mixed,Moderate,1,0.73
+2284,16,Male,21.2,85,69,263.5,1.8,Mixed,Vigorous,5,0.87
+2285,12,Female,34.5,68,90,377.1,1.5,Team Sports,Low,4,0.73
+2286,10,Male,23.2,56,85,180,8.9,Aerobic,Vigorous,5,0.53
+2287,17,Female,23.9,75,76,489.3,9.8,Team Sports,Moderate,1,0.85
+2288,14,Male,26.5,87,57,240,3.7,Aerobic,Vigorous,1,0.82
+2289,9,Male,34.7,52,81,438.3,7.2,Aerobic,Low,4,0.84
+2290,16,Male,19.8,115,50,478.1,1.1,Aerobic,Vigorous,4,0.61
+2291,8,Female,28.6,92,66,445.9,2.7,Strength,Low,2,0.9
+2292,9,Female,29.3,111,58,126.8,7.2,Aerobic,Moderate,1,0.74
+2293,10,Female,27.1,73,69,360.1,1.6,Team Sports,Moderate,4,0.77
+2294,11,Male,16.8,88,94,148,5.2,Team Sports,Vigorous,1,0.77
+2295,8,Female,28.5,117,81,102.3,7,Team Sports,Moderate,2,0.64
+2296,7,Male,16.3,93,51,120.7,7.9,Strength,Vigorous,3,0.63
+2297,9,Female,26.9,54,81,466.5,5.1,Mixed,Low,1,0.5
+2298,10,Male,29.8,104,94,463.4,6.7,Strength,Vigorous,2,0.7
+2299,9,Male,19.2,79,58,190.3,5.9,Team Sports,Low,2,0.74
+2300,16,Male,31.8,78,79,318.8,1.5,Team Sports,Moderate,2,0.87
+2301,17,Female,15.6,75,69,482,7.7,Mixed,Low,5,0.53
+2302,8,Female,31.9,75,87,298.7,2.6,Strength,Low,4,0.96
+2303,13,Female,24.2,86,50,257.4,1.3,Team Sports,Low,1,0.63
+2304,15,Male,19.4,102,54,293.3,5.1,Aerobic,Low,5,0.68
+2305,9,Male,17.7,79,84,416.1,8.8,Aerobic,Low,1,0.52
+2306,7,Female,34.1,52,85,290.9,2.4,Team Sports,Vigorous,5,0.83
+2307,7,Female,16.5,92,50,413.3,1.1,Aerobic,Low,4,0.85
+2308,6,Female,19,56,63,272.7,2,Mixed,Low,2,0.96
+2309,9,Male,22,98,58,200.8,4.3,Team Sports,Low,1,0.67
+2310,15,Male,27.4,90,79,230.6,6.2,Strength,Low,2,0.63
+2311,14,Male,25.9,103,73,131.1,2.7,Team Sports,Low,4,0.86
+2312,16,Male,17.5,118,53,299,8.2,Mixed,Low,1,0.85
+2313,12,Male,20.8,76,99,159.2,7.8,Strength,Moderate,3,0.97
+2314,17,Female,19.8,57,63,424.6,7.3,Mixed,Vigorous,3,0.6
+2315,15,Male,19.3,81,74,268.2,5.4,Aerobic,Low,3,0.85
+2316,12,Male,23.2,113,53,406,4.3,Aerobic,Vigorous,4,0.53
+2317,12,Male,29.1,59,74,481.8,4.4,Aerobic,Moderate,3,0.74
+2318,13,Male,19.3,62,59,439.8,5.5,Mixed,Moderate,1,0.56
+2319,6,Male,22.3,112,84,480.6,1.7,Mixed,Low,3,0.83
+2320,15,Female,22.8,84,56,327.2,7.1,Team Sports,Vigorous,1,0.8
+2321,15,Male,34.5,110,91,166.1,4.2,Strength,Low,4,0.52
+2322,13,Male,34.1,103,62,474.2,3,Strength,Moderate,2,0.66
+2323,9,Male,31,57,53,447.4,3.5,Mixed,Moderate,5,0.7
+2324,9,Female,19.8,78,99,445.8,2.6,Mixed,Vigorous,3,0.62
+2325,9,Female,16.4,90,92,377.3,9.1,Aerobic,Low,5,0.52
+2326,11,Female,21.3,79,85,350,2.5,Mixed,Vigorous,2,0.66
+2327,12,Male,20.3,70,63,105.9,8.9,Aerobic,Vigorous,4,0.9
+2328,11,Female,25.1,60,67,399.2,6.2,Mixed,Moderate,4,0.68
+2329,6,Male,30.6,51,57,136.6,8.8,Strength,Vigorous,2,0.66
+2330,17,Male,32.2,99,81,203.9,5.3,Team Sports,Moderate,5,0.97
+2331,13,Female,31.9,90,76,320.6,9.3,Mixed,Low,3,0.52
+2332,15,Male,22.2,115,91,280.7,2.9,Aerobic,Vigorous,1,0.88
+2333,16,Male,28.7,52,86,106.3,6,Team Sports,Vigorous,4,0.74
+2334,12,Male,21.3,100,72,429.6,2.1,Aerobic,Low,2,0.97
+2335,11,Female,16.2,117,56,451.5,5,Aerobic,Vigorous,5,0.7
+2336,11,Male,29,74,61,372.7,6.1,Team Sports,Low,3,0.85
+2337,10,Male,15.2,79,74,316.4,6.5,Team Sports,Moderate,5,0.53
+2338,11,Female,23.2,60,52,484.3,4.3,Team Sports,Moderate,3,0.96
+2339,17,Male,21.6,66,75,148,1.7,Mixed,Vigorous,1,0.67
+2340,14,Male,28.9,75,53,395.2,6.9,Team Sports,Moderate,1,0.76
+2341,15,Female,30.3,72,91,151.3,5.4,Mixed,Moderate,2,0.57
+2342,14,Male,21.1,105,85,252.7,2.2,Strength,Low,2,0.97
+2343,15,Male,31.2,101,64,334.2,9.4,Strength,Moderate,3,0.84
+2344,13,Male,20.9,97,81,394.8,9.6,Aerobic,Moderate,3,0.53
+2345,15,Male,23.9,69,78,101.5,8.7,Aerobic,Moderate,3,0.58
+2346,14,Male,29.5,51,59,204.2,8.6,Mixed,Low,3,0.7
+2347,15,Female,28.9,80,70,315.3,1.9,Aerobic,Vigorous,1,0.61
+2348,13,Female,34.7,76,65,313.1,9.9,Strength,Low,2,0.65
+2349,13,Female,19.5,51,96,355.1,4.6,Mixed,Vigorous,2,1
+2350,6,Female,28.2,53,68,221.5,2.5,Mixed,Vigorous,4,0.83
+2351,15,Male,27.2,62,78,316.2,8.3,Team Sports,Moderate,2,0.96
+2352,16,Male,33.3,84,67,175.9,3,Mixed,Moderate,2,0.72
+2353,10,Male,18.1,115,93,174.7,5.7,Aerobic,Low,5,0.86
+2354,9,Male,30,55,65,330.6,2.2,Strength,Low,5,0.73
+2355,7,Male,26.4,80,50,374.2,5.3,Aerobic,Low,4,0.66
+2356,13,Female,20.5,59,97,148.2,6,Strength,Moderate,3,0.76
+2357,8,Female,24.5,70,51,149.1,5,Team Sports,Vigorous,4,0.71
+2358,9,Male,21.7,72,64,326.1,1.6,Strength,Low,4,0.99
+2359,17,Male,26.6,52,88,208,5.4,Team Sports,Vigorous,1,0.75
+2360,12,Male,32.8,81,77,257,5.2,Aerobic,Moderate,2,0.91
+2361,15,Female,26.4,69,50,260.3,3.4,Team Sports,Moderate,1,0.83
+2362,14,Male,27.6,78,54,171.4,9.3,Mixed,Moderate,2,0.74
+2363,7,Male,25.4,101,91,100.5,4.8,Mixed,Moderate,4,0.74
+2364,8,Male,16,95,71,441.3,8.8,Strength,Vigorous,2,0.67
+2365,9,Female,19.7,83,85,386,2,Aerobic,Vigorous,3,0.55
+2366,15,Male,24.8,110,95,376.2,3.9,Aerobic,Low,3,0.88
+2367,6,Female,21.2,119,62,318.6,2.6,Strength,Vigorous,4,0.96
+2368,12,Female,18.6,60,50,380.4,4.7,Mixed,Vigorous,5,0.61
+2369,7,Female,25.1,112,65,474.3,2,Team Sports,Vigorous,3,0.96
+2370,10,Female,21.5,70,90,366.3,5,Strength,Low,4,0.62
+2371,6,Female,20.2,52,71,206,4.2,Team Sports,Vigorous,1,0.77
+2372,8,Female,24.3,59,81,328.2,3,Team Sports,Vigorous,5,0.67
+2373,17,Male,17.7,76,65,276.9,6.8,Aerobic,Vigorous,3,0.56
+2374,7,Male,33.6,61,64,322.6,9.6,Mixed,Moderate,4,0.53
+2375,6,Male,32.4,56,95,307,2.9,Team Sports,Vigorous,4,0.68
+2376,12,Female,29.2,66,91,443.5,7.4,Mixed,Low,1,0.52
+2377,10,Male,17.1,114,61,360.7,7.7,Aerobic,Low,1,0.55
+2378,6,Female,30.5,113,50,175.5,5.5,Strength,Low,5,0.57
+2379,11,Female,31.2,75,66,125.2,9.1,Strength,Low,3,0.5
+2380,10,Female,30.4,64,90,269.7,9.7,Aerobic,Moderate,4,0.58
+2381,8,Male,17.3,82,99,106.2,4.3,Aerobic,Low,5,0.79
+2382,17,Female,27.9,111,77,227.3,6.9,Team Sports,Moderate,5,0.91
+2383,12,Female,31.7,96,56,247.2,7,Aerobic,Moderate,1,0.6
+2384,16,Male,26.5,84,58,250.2,4.6,Strength,Moderate,4,0.54
+2385,15,Male,27.9,114,71,491.7,3.9,Mixed,Low,2,0.86
+2386,14,Female,24.2,74,75,221.6,9.4,Mixed,Low,1,0.5
+2387,14,Female,25.6,106,61,206.1,8.1,Mixed,Moderate,4,0.87
+2388,14,Male,15.7,81,56,151.8,2,Mixed,Moderate,5,0.57
+2389,7,Male,27.8,112,95,304.4,2.1,Aerobic,Low,5,0.61
+2390,8,Male,16.6,61,96,161.5,9.3,Aerobic,Vigorous,3,0.56
+2391,12,Female,23.7,112,64,346.5,1.7,Mixed,Vigorous,2,0.62
+2392,10,Male,20.9,50,87,162.1,7.2,Aerobic,Vigorous,1,0.9
+2393,7,Male,25.9,100,70,330.7,3,Team Sports,Low,3,0.57
+2394,8,Male,17.7,119,63,430.5,1.3,Aerobic,Low,3,1
+2395,15,Female,28.8,57,51,117,1.5,Team Sports,Moderate,2,0.66
+2396,11,Male,30.9,117,57,267.9,4.4,Team Sports,Low,1,0.96
+2397,12,Male,18.3,54,94,284.4,1.7,Aerobic,Low,1,0.6
+2398,14,Male,17.1,88,55,416.4,6.4,Mixed,Low,5,0.59
+2399,6,Male,17.9,72,86,287.2,6.8,Team Sports,Moderate,1,0.78
+2400,16,Male,32.5,117,86,327,4.4,Aerobic,Moderate,3,0.53
+2401,12,Female,25.6,101,82,416.5,7.7,Strength,Vigorous,5,0.9
+2402,13,Female,24.3,53,90,323.9,5.4,Mixed,Vigorous,1,0.72
+2403,17,Female,17.1,96,55,243.3,4.9,Strength,Low,2,0.85
+2404,8,Male,28,70,75,134.3,4.7,Team Sports,Low,3,0.59
+2405,9,Female,32.4,105,88,392,4.9,Strength,Moderate,4,0.82
+2406,15,Female,31.6,115,90,448.5,9.7,Aerobic,Vigorous,2,0.8
+2407,11,Female,27.5,108,86,488,7.1,Mixed,Vigorous,2,0.88
+2408,15,Male,16.5,56,63,470.6,3.8,Team Sports,Vigorous,1,0.65
+2409,12,Male,17.2,98,86,419,7.6,Aerobic,Low,5,0.97
+2410,9,Female,16,65,57,357.4,4,Mixed,Low,5,0.98
+2411,13,Female,20.1,66,88,412.6,2.1,Team Sports,Low,3,0.93
+2412,10,Male,17.7,83,62,272.8,5.3,Team Sports,Moderate,1,0.79
+2413,6,Male,20.2,82,62,337.9,7.8,Team Sports,Vigorous,5,0.71
+2414,9,Female,22.7,75,89,239.5,4.4,Team Sports,Moderate,4,0.53
+2415,8,Male,33.9,115,92,230.7,8.8,Strength,Vigorous,1,0.97
+2416,14,Female,27.2,112,77,402.7,4.5,Strength,Low,1,0.98
+2417,13,Male,31.7,90,67,281.6,4.1,Strength,Moderate,5,0.51
+2418,6,Female,29.2,107,68,184.9,10,Team Sports,Moderate,2,0.68
+2419,16,Female,17.3,59,87,180.8,5.3,Strength,Low,1,0.94
+2420,11,Male,29.7,64,81,443.7,8.2,Mixed,Vigorous,2,0.54
+2421,14,Female,20.5,91,71,371.1,8.2,Team Sports,Vigorous,3,0.6
+2422,12,Female,27.8,106,51,318.4,9.3,Mixed,Vigorous,3,0.99
+2423,9,Female,21.8,66,62,260.4,1.8,Mixed,Vigorous,5,0.92
+2424,6,Male,35,109,72,272.3,3.4,Strength,Low,3,0.96
+2425,17,Male,20.3,58,74,123,7.9,Team Sports,Low,5,0.57
+2426,7,Male,20.6,85,77,282,6.1,Strength,Low,5,0.61
+2427,17,Female,33.6,85,60,418.2,6,Strength,Low,2,0.8
+2428,10,Male,15.5,97,82,255.2,2.5,Strength,Moderate,2,0.75
+2429,17,Female,28.9,100,73,253.4,3.5,Team Sports,Moderate,3,0.65
+2430,16,Female,29.5,119,51,106.3,5.7,Team Sports,Moderate,2,0.94
+2431,10,Male,31.7,117,79,283.1,3.5,Strength,Low,1,0.95
+2432,13,Male,34.5,71,66,110.1,2.9,Mixed,Vigorous,4,0.65
+2433,11,Female,34.5,55,89,328.1,1.8,Mixed,Moderate,1,0.58
+2434,13,Female,16.3,75,83,302.7,2.4,Team Sports,Moderate,1,0.57
+2435,7,Male,31.4,52,87,436,7.9,Aerobic,Low,5,0.74
+2436,8,Male,27.9,101,71,332.7,7.5,Strength,Vigorous,4,0.57
+2437,11,Male,27.9,109,54,229.4,1.4,Strength,Vigorous,5,0.74
+2438,17,Female,17.6,112,97,306.5,2.8,Aerobic,Vigorous,2,0.73
+2439,15,Female,28,114,89,379.9,6,Team Sports,Low,2,0.94
+2440,8,Female,34.6,101,65,137.6,3.9,Mixed,Vigorous,4,0.65
+2441,11,Female,33.2,63,62,348.4,8.4,Team Sports,Moderate,3,0.78
+2442,11,Female,23.8,117,75,466.7,8.1,Mixed,Moderate,2,0.87
+2443,7,Male,15.8,77,80,219.7,9,Mixed,Moderate,1,0.8
+2444,12,Male,22.2,59,88,350.7,6.1,Team Sports,Low,4,0.98
+2445,17,Female,31.5,106,97,428.5,4.2,Strength,Vigorous,4,0.8
+2446,7,Female,29,115,72,304.7,6.5,Strength,Low,2,0.95
+2447,11,Male,24.2,99,97,387.2,1.8,Strength,Vigorous,2,0.62
+2448,6,Male,16.1,63,61,224.4,1.1,Mixed,Low,5,0.78
+2449,8,Male,23.5,65,63,222.4,1.2,Strength,Moderate,5,0.77
+2450,7,Male,24.4,103,67,367,4.7,Mixed,Low,1,0.99
+2451,12,Female,33.6,92,76,382.2,3.1,Strength,Low,4,0.6
+2452,9,Male,27.8,91,77,474.8,2.4,Team Sports,Low,3,0.57
+2453,13,Female,21.2,71,67,189.9,6.5,Aerobic,Moderate,3,0.81
+2454,11,Male,25.5,117,65,287.3,10,Mixed,Low,4,0.61
+2455,17,Male,16.3,68,65,200.2,2.6,Team Sports,Low,1,0.82
+2456,15,Male,34.5,115,62,132,5.9,Mixed,Moderate,5,0.99
+2457,9,Female,22.2,88,78,261.3,2.1,Mixed,Vigorous,5,0.97
+2458,10,Female,24.6,68,58,249.6,9.4,Team Sports,Low,5,0.62
+2459,14,Male,22.1,65,75,208.2,3.6,Strength,Moderate,3,0.59
+2460,12,Female,28.7,103,77,218.8,8.9,Mixed,Low,3,0.78
+2461,15,Female,28.2,74,90,244.2,3.5,Aerobic,Moderate,1,0.79
+2462,14,Male,29.3,67,62,495.5,8.3,Aerobic,Vigorous,3,0.83
+2463,12,Male,20.4,72,85,413.2,2.9,Team Sports,Vigorous,2,0.87
+2464,17,Female,21.3,60,58,128.6,3.6,Aerobic,Low,3,0.8
+2465,6,Female,17.5,88,96,449,2.7,Team Sports,Moderate,5,0.56
+2466,17,Female,28.1,117,63,353.3,3.4,Team Sports,Vigorous,1,0.9
+2467,13,Male,15.8,74,61,456.2,8.5,Mixed,Vigorous,4,0.54
+2468,9,Male,27,112,81,236.7,6.8,Team Sports,Moderate,4,0.51
+2469,8,Female,32.4,79,87,285.8,4.7,Team Sports,Low,1,0.88
+2470,12,Male,32.8,94,52,458.5,9.7,Strength,Vigorous,2,0.77
+2471,17,Male,24,110,65,209,5.2,Mixed,Vigorous,4,0.85
+2472,8,Female,24.2,100,69,466.2,9.7,Aerobic,Vigorous,5,0.69
+2473,13,Female,16.5,58,81,431.4,2.8,Strength,Low,4,0.51
+2474,11,Male,28.4,51,72,492.2,9.1,Strength,Vigorous,4,0.67
+2475,10,Male,31.4,54,66,229.7,1.1,Mixed,Moderate,5,0.8
+2476,9,Female,19.9,111,65,194.3,5.9,Mixed,Low,3,0.61
+2477,13,Male,23.4,118,87,232.3,4.8,Strength,Vigorous,2,0.84
+2478,13,Male,31.8,101,57,481.9,5.7,Mixed,Moderate,5,0.9
+2479,17,Female,32.5,54,68,233.2,6,Mixed,Moderate,5,0.73
+2480,6,Female,19.9,108,79,326.1,4.5,Team Sports,Low,1,0.94
+2481,14,Male,26,117,83,261.5,10,Mixed,Moderate,2,0.93
+2482,10,Male,18.8,58,63,258.5,9.8,Team Sports,Low,3,0.94
+2483,9,Male,17,71,71,177.4,9.7,Strength,Low,5,0.83
+2484,11,Female,33.2,76,93,314.8,9.8,Strength,Low,3,0.65
+2485,11,Male,31.4,59,66,439.8,8.1,Aerobic,Moderate,5,0.74
+2486,7,Male,30.2,110,64,119.8,9.9,Mixed,Low,5,0.86
+2487,13,Female,16,100,99,455.7,9,Strength,Low,1,0.61
+2488,12,Female,31.9,59,97,366.2,4.7,Team Sports,Moderate,4,0.87
+2489,6,Male,23.8,55,81,346.7,8.1,Strength,Low,2,0.77
+2490,10,Female,21.8,111,62,350.4,9.2,Mixed,Vigorous,1,0.55
+2491,17,Female,25.9,54,70,218.5,7.4,Aerobic,Moderate,3,0.78
+2492,11,Male,16.8,119,98,266.1,4.8,Aerobic,Moderate,5,0.53
+2493,9,Female,30.1,112,89,419.7,1.6,Strength,Moderate,5,0.51
+2494,7,Female,26.6,105,82,222.6,8.3,Aerobic,Vigorous,2,0.94
+2495,9,Male,18.7,108,76,288,9.6,Mixed,Low,1,0.74
+2496,6,Female,18.8,112,84,107.9,4.3,Mixed,Moderate,1,0.77
+2497,12,Male,18.7,108,65,393.4,2.4,Aerobic,Moderate,3,0.64
+2498,7,Male,16.1,100,77,267.1,3.9,Team Sports,Moderate,1,0.77
+2499,7,Female,26.8,99,83,310.1,6.2,Aerobic,Vigorous,1,0.58
+2500,14,Female,31.8,53,96,145.9,3.9,Aerobic,Vigorous,4,0.87
+2501,10,Female,15.3,97,50,496.7,6.5,Strength,Vigorous,2,0.91
+2502,7,Male,16,81,90,221,9.7,Team Sports,Low,1,0.93
+2503,16,Female,26.5,100,97,354,7,Aerobic,Low,3,0.55
+2504,14,Male,31.4,101,80,332.5,4.3,Strength,Vigorous,5,0.78
+2505,14,Female,21.5,83,85,414,9.4,Strength,Low,1,0.9
+2506,6,Female,22,85,93,217.5,6.1,Strength,Vigorous,1,0.56
+2507,16,Female,26.9,119,82,402.4,2.2,Mixed,Low,5,0.55
+2508,8,Male,20.5,92,82,253,5.5,Strength,Low,4,0.91
+2509,9,Female,15.5,65,88,264.5,6.9,Strength,Vigorous,2,0.9
+2510,12,Female,29.7,108,67,369.1,8.5,Mixed,Moderate,4,0.72
+2511,15,Male,27.5,102,72,413.7,9.4,Mixed,Moderate,3,0.55
+2512,9,Male,26.6,68,72,366.7,3.9,Strength,Low,1,0.76
+2513,7,Female,29.8,90,64,460,2.4,Aerobic,Low,4,0.7
+2514,12,Female,28.5,96,75,214.1,1.7,Team Sports,Low,2,0.76
+2515,11,Female,19.1,103,79,460.2,7.6,Mixed,Low,3,0.72
+2516,8,Male,22,104,74,152.3,8.2,Team Sports,Low,4,0.78
+2517,11,Male,17.5,68,94,363.8,4.7,Mixed,Low,1,0.86
+2518,16,Male,17.6,111,65,319.1,4.6,Strength,Vigorous,2,0.89
+2519,11,Male,28.5,108,88,297.9,9.6,Mixed,Moderate,1,0.82
+2520,17,Female,32.2,114,97,224.4,9.3,Strength,Moderate,1,0.6
+2521,10,Male,34.3,117,94,301.5,3.1,Team Sports,Vigorous,3,0.7
+2522,9,Male,27.6,77,63,164.7,8,Aerobic,Vigorous,2,0.54
+2523,15,Male,18.7,67,66,247.7,6.6,Strength,Moderate,5,0.73
+2524,17,Female,17.1,75,61,139.5,2.4,Team Sports,Moderate,1,0.99
+2525,6,Female,31.3,68,78,328.7,4.2,Team Sports,Low,2,0.82
+2526,15,Male,26.6,104,81,138.3,2.6,Mixed,Moderate,1,0.58
+2527,11,Male,27.4,106,73,164.1,3.7,Strength,Low,4,0.63
+2528,7,Female,30.6,55,62,134.2,6.5,Team Sports,Low,4,0.53
+2529,8,Female,29.1,50,69,252.5,4.4,Aerobic,Moderate,2,0.59
+2530,13,Female,31.7,57,64,436.8,4.5,Mixed,Low,3,0.74
+2531,15,Female,16.1,100,53,462.8,5.9,Mixed,Low,5,0.67
+2532,11,Female,30,74,83,128.8,1.8,Team Sports,Vigorous,4,0.6
+2533,8,Female,32,96,77,353.8,7.6,Strength,Moderate,3,0.57
+2534,12,Female,20.7,104,99,373.8,4.6,Mixed,Vigorous,5,0.83
+2535,9,Female,27.8,113,51,313.5,5.3,Strength,Low,4,0.78
+2536,14,Male,21.3,59,96,366.8,9.8,Team Sports,Low,5,0.92
+2537,10,Male,34.2,105,79,193.5,4.1,Team Sports,Vigorous,1,0.59
+2538,8,Male,15.7,61,75,295.9,6.8,Strength,Vigorous,2,0.92
+2539,7,Male,26.6,82,96,256.4,4.5,Aerobic,Vigorous,4,0.79
+2540,16,Male,18.3,66,75,135.9,9,Mixed,Low,4,0.63
+2541,7,Male,29.2,110,69,350.2,8.6,Team Sports,Moderate,1,0.64
+2542,8,Female,18.5,59,91,298.1,3.2,Aerobic,Low,4,0.7
+2543,7,Female,19.7,80,77,210.1,7.2,Aerobic,Vigorous,4,0.73
+2544,9,Male,24.9,109,69,289.5,1.6,Strength,Moderate,4,0.54
+2545,7,Male,33.3,119,60,410.1,9.7,Strength,Vigorous,4,0.92
+2546,15,Female,19.2,66,59,420.7,4.1,Strength,Low,4,0.56
+2547,14,Female,17.9,99,72,359.8,8.5,Aerobic,Moderate,3,0.74
+2548,7,Female,30.2,86,86,287.1,3.9,Mixed,Moderate,4,0.69
+2549,14,Male,25,111,90,330.3,6.7,Strength,Low,1,0.76
+2550,11,Female,33.2,78,68,254,9.9,Mixed,Vigorous,4,0.94
+2551,6,Male,17.9,81,94,150.6,8.9,Strength,Vigorous,5,0.99
+2552,9,Male,27.9,60,67,254.2,2.4,Aerobic,Vigorous,5,0.51
+2553,6,Female,19.7,55,98,312.1,5.9,Mixed,Low,1,0.7
+2554,11,Female,18.1,84,76,339.5,4.1,Mixed,Vigorous,3,0.91
+2555,9,Male,28.7,82,55,474.3,4.9,Aerobic,Moderate,1,0.66
+2556,8,Female,26.9,67,59,410.9,4,Mixed,Vigorous,3,0.82
+2557,8,Female,30.1,86,51,160.8,4,Aerobic,Vigorous,2,1
+2558,14,Male,21.2,62,73,169.7,5.9,Aerobic,Moderate,5,0.82
+2559,11,Female,24,113,87,140.2,2.7,Team Sports,Moderate,5,0.56
+2560,14,Male,23.1,50,77,395.3,5.8,Strength,Vigorous,5,0.92
+2561,10,Male,34.7,112,77,382.4,3.5,Team Sports,Moderate,3,0.98
+2562,7,Female,20.8,83,94,494.5,3.6,Aerobic,Low,1,0.86
+2563,13,Male,20.9,59,99,308.8,7.6,Aerobic,Moderate,3,0.71
+2564,10,Male,22.1,56,88,430.6,1.3,Mixed,Low,5,0.97
+2565,7,Female,26.3,105,51,330.6,4.4,Aerobic,Moderate,5,0.98
+2566,9,Female,20,86,95,449.6,4.7,Aerobic,Low,5,0.97
+2567,14,Female,33.3,78,54,388.4,5.4,Aerobic,Low,5,0.71
+2568,9,Male,20.3,61,99,357.2,7,Strength,Vigorous,2,0.89
+2569,17,Male,32.9,66,60,326,4.3,Team Sports,Moderate,5,0.83
+2570,17,Female,17.1,97,59,389.2,2.9,Team Sports,Moderate,3,0.59
+2571,17,Male,28.1,75,92,267.9,9,Strength,Moderate,5,0.77
+2572,9,Female,33.1,61,51,138.6,9.8,Strength,Low,4,0.87
+2573,7,Female,18.4,70,64,116,1.2,Strength,Vigorous,2,0.95
+2574,17,Male,34.4,91,88,291.6,5.9,Team Sports,Moderate,5,0.93
+2575,11,Female,24.1,110,90,339.7,4.1,Team Sports,Vigorous,4,0.58
+2576,16,Male,33.9,107,86,131.5,3.5,Aerobic,Vigorous,3,0.74
+2577,7,Male,28.5,103,56,214.8,4,Team Sports,Low,2,0.74
+2578,17,Female,21,83,69,228.8,6.7,Mixed,Moderate,5,0.95
+2579,12,Male,18.8,56,83,325.1,2.7,Team Sports,Vigorous,3,0.5
+2580,8,Female,21.1,84,84,211.4,9.2,Strength,Moderate,4,0.87
+2581,8,Male,16.9,64,83,138.3,5.2,Team Sports,Moderate,2,0.81
+2582,10,Male,17.9,114,71,165.9,3.9,Aerobic,Moderate,5,0.96
+2583,8,Male,17.1,74,80,169.6,7.9,Team Sports,Vigorous,3,0.73
+2584,7,Female,23.5,108,72,437.1,1.1,Strength,Low,2,0.83
+2585,15,Male,30.9,55,68,213.7,4.9,Mixed,Low,4,0.99
+2586,14,Female,17.8,101,53,385.9,4.2,Strength,Vigorous,5,0.87
+2587,7,Male,17.6,70,73,327.1,4,Mixed,Moderate,2,0.53
+2588,16,Male,27.9,81,69,490.8,4,Aerobic,Moderate,4,0.58
+2589,7,Female,18.9,102,88,209.1,1.3,Aerobic,Low,4,0.91
+2590,13,Female,17,108,77,163.3,2.4,Team Sports,Vigorous,3,0.67
+2591,14,Female,18.3,118,88,120.8,2.3,Aerobic,Vigorous,4,0.85
+2592,12,Female,33.5,111,66,196.4,9.9,Aerobic,Low,4,0.85
+2593,8,Female,31.4,53,68,373.6,1.2,Strength,Vigorous,1,1
+2594,14,Male,22.1,67,97,134.1,2.5,Strength,Vigorous,4,0.73
+2595,8,Male,28.1,105,84,197.9,9.8,Team Sports,Low,5,0.87
+2596,10,Female,25.7,73,81,442.1,6.7,Team Sports,Low,2,0.52
+2597,14,Male,28.5,115,96,333.2,5.1,Team Sports,Vigorous,5,0.73
+2598,17,Male,28.7,62,95,127.8,1.7,Team Sports,Vigorous,5,0.59
+2599,8,Male,27.6,111,96,119.1,7,Strength,Low,3,0.92
+2600,12,Female,20.3,103,95,124.4,2.2,Team Sports,Low,1,0.92
+2601,17,Male,15.8,64,88,476.8,7,Team Sports,Moderate,1,0.62
+2602,6,Male,24.1,118,84,439.9,9.8,Aerobic,Vigorous,5,0.66
+2603,9,Male,32.8,52,79,438,5.8,Team Sports,Vigorous,2,0.85
+2604,9,Female,26.4,86,66,469.7,2.9,Mixed,Low,1,0.87
+2605,12,Male,31.6,86,91,302.1,6.6,Aerobic,Low,1,0.83
+2606,13,Male,34.8,52,96,198.9,5.6,Strength,Moderate,5,1
+2607,6,Female,18.3,112,78,260.5,5.8,Mixed,Moderate,1,0.93
+2608,10,Female,28.8,84,55,387.5,5.3,Team Sports,Low,3,0.71
+2609,12,Male,28.5,101,66,450.4,7.1,Aerobic,Vigorous,5,0.66
+2610,17,Male,34.6,77,66,274,6.1,Team Sports,Moderate,1,0.8
+2611,9,Female,34.7,67,63,314.2,9.9,Aerobic,Low,1,0.91
+2612,9,Female,28.7,85,73,472.7,8.4,Team Sports,Low,1,0.74
+2613,9,Female,19.9,82,99,143,3.4,Mixed,Low,5,0.87
+2614,17,Female,31,113,86,444.9,7.5,Strength,Vigorous,2,0.51
+2615,11,Female,17.1,75,89,163.7,2.9,Mixed,Low,4,0.96
+2616,12,Female,30.6,97,88,293.5,8,Mixed,Low,1,0.89
+2617,7,Female,33.2,89,81,187.4,2.3,Strength,Vigorous,4,0.7
+2618,10,Male,22.7,66,85,341.2,5.3,Aerobic,Low,4,0.69
+2619,9,Female,27.6,89,99,323.4,8.1,Aerobic,Low,1,0.55
+2620,8,Female,23.6,56,86,252,3.5,Strength,Moderate,1,0.91
+2621,12,Male,23.8,106,97,445.3,8.5,Team Sports,Low,4,0.88
+2622,16,Female,21.2,57,63,363.9,6.8,Aerobic,Vigorous,2,0.82
+2623,17,Female,30.2,105,76,388.5,4.6,Mixed,Moderate,4,0.55
+2624,11,Male,33.7,80,68,160.3,4.8,Strength,Low,2,0.63
+2625,12,Female,33.8,108,80,453.3,9.3,Mixed,Vigorous,3,0.73
+2626,10,Male,18.5,107,95,166.8,3,Aerobic,Low,2,0.63
+2627,11,Male,32.5,61,58,189.1,7.2,Strength,Moderate,5,0.72
+2628,10,Male,29.7,97,87,151.2,7.4,Strength,Vigorous,1,0.61
+2629,12,Male,20.1,80,66,276.1,9.3,Aerobic,Moderate,3,0.67
+2630,7,Female,16.3,112,68,455.1,7.4,Aerobic,Vigorous,4,0.83
+2631,16,Male,20.4,88,93,201,6.3,Strength,Vigorous,2,0.95
+2632,10,Male,33.2,69,53,249.5,9.1,Team Sports,Low,3,0.69
+2633,11,Female,27.7,97,97,438.4,8.5,Strength,Vigorous,5,0.85
+2634,11,Male,29.4,103,60,347.1,7.5,Team Sports,Vigorous,2,0.57
+2635,10,Male,20.1,78,71,400.6,1.3,Mixed,Low,4,0.77
+2636,15,Male,29.4,97,53,185.6,4.4,Team Sports,Vigorous,4,0.96
+2637,12,Male,15.6,105,66,386.6,6.7,Team Sports,Vigorous,2,0.51
+2638,15,Female,22.5,66,57,191,5.7,Aerobic,Vigorous,5,0.63
+2639,13,Male,27.5,58,95,494.9,3.9,Strength,Vigorous,1,0.57
+2640,12,Female,17.9,83,83,324,2.3,Mixed,Low,1,0.77
+2641,10,Female,31.5,94,60,378.3,6,Strength,Low,4,0.84
+2642,6,Male,19.7,58,80,147.4,3.6,Team Sports,Moderate,5,0.53
+2643,10,Male,28,56,60,200.3,3.1,Team Sports,Vigorous,4,0.54
+2644,15,Male,23.1,65,87,155.9,4.6,Team Sports,Low,1,0.93
+2645,7,Male,26.9,68,70,256.1,8.1,Strength,Vigorous,4,0.73
+2646,10,Female,17.1,55,95,213.7,5.4,Team Sports,Low,2,0.73
+2647,10,Female,15.3,60,79,393.2,2.9,Strength,Moderate,2,0.97
+2648,7,Female,33.2,110,59,143.5,2.1,Mixed,Vigorous,5,0.66
+2649,10,Male,20.4,91,75,400.8,5.5,Mixed,Moderate,1,0.95
+2650,9,Female,31.4,62,76,118.3,8.1,Strength,Moderate,5,0.99
+2651,6,Male,35,61,57,180.8,6.9,Mixed,Moderate,5,0.62
+2652,8,Male,19.2,69,88,416.8,3.1,Aerobic,Low,1,0.76
+2653,6,Male,20.3,99,57,397.1,4.9,Team Sports,Vigorous,3,0.77
+2654,17,Male,28.3,85,57,290.5,8.7,Team Sports,Low,3,0.93
+2655,16,Male,34.3,118,83,120,2.6,Team Sports,Low,4,0.65
+2656,10,Female,33.3,86,65,344,5.8,Aerobic,Vigorous,3,0.9
+2657,9,Female,25.1,61,90,262.7,4.2,Team Sports,Vigorous,2,0.99
+2658,12,Male,30.9,89,62,226.6,2.1,Strength,Vigorous,5,0.92
+2659,10,Female,17.7,103,72,356.2,1.4,Team Sports,Vigorous,4,0.95
+2660,15,Male,34.5,51,61,274.6,6,Strength,Low,5,0.85
+2661,9,Male,34.3,99,76,137,1.2,Mixed,Vigorous,1,0.95
+2662,7,Male,18.3,90,71,466.4,1.9,Strength,Vigorous,3,0.58
+2663,9,Female,21,94,81,411.4,4.1,Strength,Vigorous,1,0.86
+2664,17,Male,17,58,98,122.6,1.4,Strength,Moderate,4,0.87
+2665,7,Male,20.4,111,76,310,4.6,Team Sports,Vigorous,2,0.72
+2666,13,Female,31.3,96,51,133.4,2.2,Aerobic,Vigorous,3,0.54
+2667,8,Female,22.6,54,94,434.9,4.1,Aerobic,Low,1,0.81
+2668,14,Female,16.8,50,82,345.2,8.1,Strength,Moderate,3,0.53
+2669,9,Male,21.8,93,75,169,6.6,Team Sports,Low,5,0.69
+2670,11,Male,34.6,71,77,108.3,5,Aerobic,Moderate,2,0.7
+2671,15,Female,27.6,87,68,112.6,1.8,Mixed,Low,3,1
+2672,10,Male,23.3,68,92,302.9,6.6,Mixed,Low,2,0.65
+2673,15,Female,18.3,80,54,393.7,2.5,Team Sports,Vigorous,5,0.91
+2674,6,Female,34.7,116,82,148.3,1.7,Mixed,Vigorous,5,0.53
+2675,14,Male,31.4,91,69,188.5,7,Mixed,Moderate,1,0.76
+2676,6,Male,20.6,75,79,230.9,9.2,Mixed,Moderate,4,0.77
+2677,13,Female,16.4,62,94,187.2,5.1,Aerobic,Moderate,1,0.81
+2678,14,Female,16.1,107,57,256.5,1.4,Mixed,Vigorous,2,0.91
+2679,14,Female,17.4,67,87,323.8,8.9,Strength,Low,1,0.88
+2680,6,Female,26.6,116,66,374,1.6,Strength,Moderate,3,0.88
+2681,7,Male,33.6,52,93,485.5,8.8,Mixed,Vigorous,1,0.72
+2682,17,Female,24.9,104,50,472.3,4.5,Strength,Vigorous,4,0.86
+2683,6,Female,31.9,107,52,328.1,4.3,Aerobic,Low,4,0.75
+2684,15,Female,23.9,112,95,393.7,5.9,Team Sports,Low,2,0.53
+2685,7,Male,29.2,101,75,480.3,9.6,Strength,Vigorous,5,0.95
+2686,15,Male,29.6,73,80,133.4,9.1,Mixed,Low,4,0.95
+2687,17,Female,18.5,58,57,102.3,5.2,Team Sports,Low,2,0.66
+2688,13,Male,22.2,86,92,111.9,7.3,Team Sports,Vigorous,4,0.96
+2689,10,Male,27.7,102,95,325.3,6.2,Mixed,Moderate,4,0.88
+2690,17,Male,16.4,73,57,405.1,7.2,Strength,Moderate,5,0.7
+2691,16,Female,22.2,70,84,246.8,8.5,Aerobic,Vigorous,3,0.67
+2692,12,Female,25.7,89,88,318.1,1.3,Strength,Moderate,2,0.99
+2693,7,Male,34.9,111,77,306.5,3.9,Strength,Vigorous,4,0.86
+2694,13,Female,24.5,119,53,137.9,9.6,Aerobic,Vigorous,4,0.69
+2695,16,Female,31.3,118,65,228.6,9.5,Team Sports,Low,1,0.82
+2696,11,Male,23.6,63,62,107.8,1.1,Aerobic,Moderate,3,0.79
+2697,13,Male,30.9,91,69,144.3,2.8,Aerobic,Vigorous,5,0.76
+2698,6,Female,26.9,99,54,424.7,9.9,Mixed,Moderate,2,0.82
+2699,6,Male,32.7,110,86,431.8,5.4,Mixed,Moderate,4,0.77
+2700,17,Female,23.2,53,69,420.8,6.2,Strength,Moderate,2,0.83
+2701,12,Female,27.1,66,73,390.7,2.5,Mixed,Vigorous,5,0.95
